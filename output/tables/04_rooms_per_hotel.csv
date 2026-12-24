@@ -1,0 +1,81 @@
+hotel_id,hotel_name,city,country,rooms,room_types,listings,listings_per_room
+H012,Peridale Boutique Hotel,Amsterdam,Netherlands,17,7,54,3.2
+H015,Tavenor Inn,Rome,Italy,17,7,63,3.7
+H020,Ostrava Lane Boutique Hotel,Athens,Greece,17,6,67,3.9
+H023,Ambrelle Hotel,Paris,France,17,7,67,3.9
+H029,Zephyrine Hotel,Paris,France,17,8,70,4.1
+H033,Solmira Residence,Malaga,Spain,17,7,69,4.1
+H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,17,7,59,3.5
+H046,Corvane Suites,Milan,Italy,17,7,75,4.4
+H053,Quillhaven Inn,Barcelona,Spain,17,7,69,4.1
+H062,Zephyrine House,Porto,Portugal,17,7,67,3.9
+H064,Solmira Boutique Hotel,Madrid,Spain,17,7,67,3.9
+H076,Ambrelle Boutique Hotel,Munich,Germany,17,8,70,4.1
+H006,Lumeska Inn,London,United Kingdom,16,8,55,3.4
+H027,Lumeska Grand Hotel,Lisbon,Portugal,16,7,60,3.8
+H028,Marrowby Inn,Nice,France,16,6,65,4.1
+H030,Tavenor Grand Hotel,Berlin,Germany,16,7,57,3.6
+H044,Marrowby Residence,Heraklion,Greece,16,6,60,3.8
+H050,Tavenor Hotel,Madrid,Spain,16,6,54,3.4
+H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,16,5,60,3.8
+H007,Wrenfield Boutique Hotel,Lisbon,Portugal,15,6,57,3.8
+H045,Solmira Suites,Heraklion,Greece,15,5,64,4.3
+H047,Quillhaven Residence,Heraklion,Greece,15,6,66,4.4
+H049,Ostrava Lane Residence,Malaga,Spain,15,5,66,4.4
+H073,Peridale Hotel,Innsbruck,Austria,15,7,55,3.7
+H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,14,7,61,4.4
+H026,Zephyrine Boutique Hotel,Rome,Italy,14,7,56,4.0
+H036,Wrenfield Grand Hotel,Barcelona,Spain,14,6,59,4.2
+H038,Corvane Inn,Madrid,Spain,14,6,46,3.3
+H039,Zephyrine Suites,Brighton,United Kingdom,14,6,51,3.6
+H051,Corvane House,Nice,France,14,5,51,3.6
+H052,Quillhaven House,Milan,Italy,14,6,52,3.7
+H056,Marrowby House,Heraklion,Greece,14,6,53,3.8
+H072,Corvane Boutique Hotel,Jerusalem,Israel,14,5,51,3.6
+H031,Solmira House,Brighton,United Kingdom,13,5,51,3.9
+H037,Marrowby Boutique Hotel,Porto,Portugal,13,6,52,4.0
+H040,Tavenor Suites,Madrid,Spain,13,5,56,4.3
+H043,Lumeska House,Lisbon,Portugal,13,6,51,3.9
+H055,Tavenor Boutique Hotel,Vienna,Austria,13,8,53,4.1
+H058,Ostrava Lane Inn,Rome,Italy,13,6,58,4.5
+H063,Marrowby Suites,Naples,Italy,13,6,44,3.4
+H068,Ambrelle Grand Hotel,Nice,France,13,6,53,4.1
+H069,Wrenfield Inn,Paris,France,13,8,56,4.3
+H004,Tavenor Residence,Paris,France,12,6,43,3.6
+H011,Ostrava Lane Hotel,Athens,Greece,12,7,48,4.0
+H014,Zephyrine Inn,Rome,Italy,12,7,47,3.9
+H018,Corvane Grand Hotel,Paris,France,12,6,38,3.2
+H042,Quillhaven Hotel,Lisbon,Portugal,12,6,53,4.4
+H057,Velorin Residence,Munich,Germany,12,6,45,3.8
+H074,Wrenfield Suites,Vienna,Austria,12,6,44,3.7
+H077,Solmira Grand Hotel,Madrid,Spain,12,6,45,3.8
+H003,Velorin House,Eilat,Israel,11,6,42,3.8
+H005,Marrowby Grand Hotel,Heraklion,Greece,11,5,42,3.8
+H016,Peridale Residence,Lisbon,Portugal,11,5,48,4.4
+H017,Velorin Hotel,Heraklion,Greece,11,6,47,4.3
+H019,Peridale House,Rome,Italy,11,7,45,4.1
+H021,Ostrava Lane Suites,Barcelona,Spain,11,7,42,3.8
+H022,Corvane Residence,Heraklion,Greece,11,6,36,3.3
+H032,Velorin Boutique Hotel,Rome,Italy,11,5,52,4.7
+H066,Velorin Inn,Porto,Portugal,11,3,47,4.3
+H002,Wrenfield Hotel,Milan,Italy,10,7,38,3.8
+H025,Lumeska Hotel,Brighton,United Kingdom,10,7,38,3.8
+H034,Velorin Suites,Eilat,Israel,10,5,41,4.1
+H048,Ambrelle House,Malaga,Spain,10,7,38,3.8
+H071,Lumeska Suites,Brighton,United Kingdom,10,4,38,3.8
+H001,Velorin Grand Hotel,Madrid,Spain,9,5,34,3.8
+H009,Peridale Grand Hotel,Innsbruck,Austria,9,4,35,3.9
+H024,Solmira Inn,Barcelona,Spain,9,5,35,3.9
+H035,Zephyrine Residence,Malaga,Spain,9,5,34,3.8
+H059,Ostrava Lane House,Tel Aviv,Israel,9,6,34,3.8
+H061,Ambrelle Residence,Tel Aviv,Israel,9,5,37,4.1
+H065,Solmira Hotel,Amsterdam,Netherlands,9,7,35,3.9
+H070,Peridale Inn,Madrid,Spain,9,5,37,4.1
+H079,Ambrelle Inn,Madrid,Spain,9,5,33,3.7
+H008,Quillhaven Suites,Berlin,Germany,8,4,24,3.0
+H013,Lumeska Residence,Amsterdam,Netherlands,8,6,33,4.1
+H054,Quillhaven Grand Hotel,Berlin,Germany,8,5,27,3.4
+H060,Tavenor House,London,United Kingdom,8,6,31,3.9
+H067,Zephyrine Grand Hotel,Madrid,Spain,8,5,33,4.1
+H078,Corvane Hotel,Paris,France,8,6,32,4.0
+H080,Wrenfield Residence,Berlin,Germany,8,3,31,3.9

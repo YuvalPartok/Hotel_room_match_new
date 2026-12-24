@@ -1,0 +1,482 @@
+hotel_id,hotel_name,room_type,rooms
+H001,Velorin Grand Hotel,Standard,5
+H001,Velorin Grand Hotel,Deluxe,1
+H001,Velorin Grand Hotel,Executive,1
+H001,Velorin Grand Hotel,Family,1
+H001,Velorin Grand Hotel,Junior Suite,1
+H002,Wrenfield Hotel,Executive,3
+H002,Wrenfield Hotel,Superior,2
+H002,Wrenfield Hotel,Deluxe,1
+H002,Wrenfield Hotel,Family,1
+H002,Wrenfield Hotel,Junior Suite,1
+H002,Wrenfield Hotel,Standard,1
+H002,Wrenfield Hotel,Studio,1
+H003,Velorin House,Deluxe,3
+H003,Velorin House,Standard,3
+H003,Velorin House,Superior,2
+H003,Velorin House,Executive,1
+H003,Velorin House,Junior Suite,1
+H003,Velorin House,Studio,1
+H004,Tavenor Residence,Family,5
+H004,Tavenor Residence,Standard,2
+H004,Tavenor Residence,Superior,2
+H004,Tavenor Residence,Executive,1
+H004,Tavenor Residence,Junior Suite,1
+H004,Tavenor Residence,Studio,1
+H005,Marrowby Grand Hotel,Deluxe,4
+H005,Marrowby Grand Hotel,Standard,3
+H005,Marrowby Grand Hotel,Executive,2
+H005,Marrowby Grand Hotel,Suite,1
+H005,Marrowby Grand Hotel,Superior,1
+H006,Lumeska Inn,Standard,6
+H006,Lumeska Inn,Family,3
+H006,Lumeska Inn,Deluxe,2
+H006,Lumeska Inn,Executive,1
+H006,Lumeska Inn,Junior Suite,1
+H006,Lumeska Inn,Studio,1
+H006,Lumeska Inn,Suite,1
+H006,Lumeska Inn,Superior,1
+H007,Wrenfield Boutique Hotel,Standard,5
+H007,Wrenfield Boutique Hotel,Superior,4
+H007,Wrenfield Boutique Hotel,Family,3
+H007,Wrenfield Boutique Hotel,Deluxe,1
+H007,Wrenfield Boutique Hotel,Executive,1
+H007,Wrenfield Boutique Hotel,Suite,1
+H008,Quillhaven Suites,Standard,3
+H008,Quillhaven Suites,Deluxe,2
+H008,Quillhaven Suites,Studio,2
+H008,Quillhaven Suites,Superior,1
+H009,Peridale Grand Hotel,Deluxe,4
+H009,Peridale Grand Hotel,Family,2
+H009,Peridale Grand Hotel,Superior,2
+H009,Peridale Grand Hotel,Suite,1
+H010,Lumeska Boutique Hotel,Standard,4
+H010,Lumeska Boutique Hotel,Studio,3
+H010,Lumeska Boutique Hotel,Superior,3
+H010,Lumeska Boutique Hotel,Deluxe,1
+H010,Lumeska Boutique Hotel,Executive,1
+H010,Lumeska Boutique Hotel,Family,1
+H010,Lumeska Boutique Hotel,Junior Suite,1
+H011,Ostrava Lane Hotel,Deluxe,3
+H011,Ostrava Lane Hotel,Standard,3
+H011,Ostrava Lane Hotel,Superior,2
+H011,Ostrava Lane Hotel,Executive,1
+H011,Ostrava Lane Hotel,Family,1
+H011,Ostrava Lane Hotel,Studio,1
+H011,Ostrava Lane Hotel,Suite,1
+H012,Peridale Boutique Hotel,Deluxe,4
+H012,Peridale Boutique Hotel,Junior Suite,3
+H012,Peridale Boutique Hotel,Standard,3
+H012,Peridale Boutique Hotel,Superior,3
+H012,Peridale Boutique Hotel,Executive,2
+H012,Peridale Boutique Hotel,Studio,1
+H012,Peridale Boutique Hotel,Suite,1
+H013,Lumeska Residence,Deluxe,3
+H013,Lumeska Residence,Executive,1
+H013,Lumeska Residence,Standard,1
+H013,Lumeska Residence,Studio,1
+H013,Lumeska Residence,Suite,1
+H013,Lumeska Residence,Superior,1
+H014,Zephyrine Inn,Junior Suite,3
+H014,Zephyrine Inn,Deluxe,2
+H014,Zephyrine Inn,Standard,2
+H014,Zephyrine Inn,Studio,2
+H014,Zephyrine Inn,Executive,1
+H014,Zephyrine Inn,Suite,1
+H014,Zephyrine Inn,Superior,1
+H015,Tavenor Inn,Deluxe,4
+H015,Tavenor Inn,Standard,4
+H015,Tavenor Inn,Superior,4
+H015,Tavenor Inn,Studio,2
+H015,Tavenor Inn,Executive,1
+H015,Tavenor Inn,Family,1
+H015,Tavenor Inn,Junior Suite,1
+H016,Peridale Residence,Deluxe,4
+H016,Peridale Residence,Superior,4
+H016,Peridale Residence,Family,1
+H016,Peridale Residence,Junior Suite,1
+H016,Peridale Residence,Standard,1
+H017,Velorin Hotel,Standard,4
+H017,Velorin Hotel,Deluxe,2
+H017,Velorin Hotel,Superior,2
+H017,Velorin Hotel,Executive,1
+H017,Velorin Hotel,Family,1
+H017,Velorin Hotel,Studio,1
+H018,Corvane Grand Hotel,Family,3
+H018,Corvane Grand Hotel,Junior Suite,2
+H018,Corvane Grand Hotel,Standard,2
+H018,Corvane Grand Hotel,Studio,2
+H018,Corvane Grand Hotel,Superior,2
+H018,Corvane Grand Hotel,Executive,1
+H019,Peridale House,Deluxe,2
+H019,Peridale House,Family,2
+H019,Peridale House,Junior Suite,2
+H019,Peridale House,Standard,2
+H019,Peridale House,Executive,1
+H019,Peridale House,Studio,1
+H019,Peridale House,Superior,1
+H020,Ostrava Lane Boutique Hotel,Standard,4
+H020,Ostrava Lane Boutique Hotel,Suite,4
+H020,Ostrava Lane Boutique Hotel,Superior,3
+H020,Ostrava Lane Boutique Hotel,Deluxe,2
+H020,Ostrava Lane Boutique Hotel,Family,2
+H020,Ostrava Lane Boutique Hotel,Junior Suite,2
+H021,Ostrava Lane Suites,Standard,5
+H021,Ostrava Lane Suites,Deluxe,1
+H021,Ostrava Lane Suites,Executive,1
+H021,Ostrava Lane Suites,Family,1
+H021,Ostrava Lane Suites,Junior Suite,1
+H021,Ostrava Lane Suites,Studio,1
+H021,Ostrava Lane Suites,Superior,1
+H022,Corvane Residence,Deluxe,3
+H022,Corvane Residence,Standard,3
+H022,Corvane Residence,Executive,2
+H022,Corvane Residence,Junior Suite,1
+H022,Corvane Residence,Studio,1
+H022,Corvane Residence,Superior,1
+H023,Ambrelle Hotel,Superior,6
+H023,Ambrelle Hotel,Deluxe,4
+H023,Ambrelle Hotel,Standard,3
+H023,Ambrelle Hotel,Executive,1
+H023,Ambrelle Hotel,Family,1
+H023,Ambrelle Hotel,Studio,1
+H023,Ambrelle Hotel,Suite,1
+H024,Solmira Inn,Standard,3
+H024,Solmira Inn,Junior Suite,2
+H024,Solmira Inn,Superior,2
+H024,Solmira Inn,Deluxe,1
+H024,Solmira Inn,Family,1
+H025,Lumeska Hotel,Deluxe,4
+H025,Lumeska Hotel,Executive,1
+H025,Lumeska Hotel,Family,1
+H025,Lumeska Hotel,Junior Suite,1
+H025,Lumeska Hotel,Standard,1
+H025,Lumeska Hotel,Studio,1
+H025,Lumeska Hotel,Superior,1
+H026,Zephyrine Boutique Hotel,Standard,4
+H026,Zephyrine Boutique Hotel,Executive,3
+H026,Zephyrine Boutique Hotel,Deluxe,2
+H026,Zephyrine Boutique Hotel,Family,2
+H026,Zephyrine Boutique Hotel,Studio,1
+H026,Zephyrine Boutique Hotel,Suite,1
+H026,Zephyrine Boutique Hotel,Superior,1
+H027,Lumeska Grand Hotel,Deluxe,5
+H027,Lumeska Grand Hotel,Standard,3
+H027,Lumeska Grand Hotel,Family,2
+H027,Lumeska Grand Hotel,Junior Suite,2
+H027,Lumeska Grand Hotel,Superior,2
+H027,Lumeska Grand Hotel,Executive,1
+H027,Lumeska Grand Hotel,Studio,1
+H028,Marrowby Inn,Standard,5
+H028,Marrowby Inn,Family,3
+H028,Marrowby Inn,Superior,3
+H028,Marrowby Inn,Executive,2
+H028,Marrowby Inn,Junior Suite,2
+H028,Marrowby Inn,Deluxe,1
+H029,Zephyrine Hotel,Superior,5
+H029,Zephyrine Hotel,Studio,4
+H029,Zephyrine Hotel,Deluxe,3
+H029,Zephyrine Hotel,Executive,1
+H029,Zephyrine Hotel,Family,1
+H029,Zephyrine Hotel,Junior Suite,1
+H029,Zephyrine Hotel,Standard,1
+H029,Zephyrine Hotel,Suite,1
+H030,Tavenor Grand Hotel,Deluxe,5
+H030,Tavenor Grand Hotel,Superior,4
+H030,Tavenor Grand Hotel,Junior Suite,2
+H030,Tavenor Grand Hotel,Standard,2
+H030,Tavenor Grand Hotel,Family,1
+H030,Tavenor Grand Hotel,Studio,1
+H030,Tavenor Grand Hotel,Suite,1
+H031,Solmira House,Superior,4
+H031,Solmira House,Deluxe,3
+H031,Solmira House,Family,2
+H031,Solmira House,Junior Suite,2
+H031,Solmira House,Standard,2
+H032,Velorin Boutique Hotel,Superior,4
+H032,Velorin Boutique Hotel,Executive,3
+H032,Velorin Boutique Hotel,Standard,2
+H032,Velorin Boutique Hotel,Family,1
+H032,Velorin Boutique Hotel,Suite,1
+H033,Solmira Residence,Deluxe,3
+H033,Solmira Residence,Executive,3
+H033,Solmira Residence,Family,3
+H033,Solmira Residence,Standard,3
+H033,Solmira Residence,Superior,3
+H033,Solmira Residence,Junior Suite,1
+H033,Solmira Residence,Studio,1
+H034,Velorin Suites,Superior,4
+H034,Velorin Suites,Family,2
+H034,Velorin Suites,Suite,2
+H034,Velorin Suites,Deluxe,1
+H034,Velorin Suites,Standard,1
+H035,Zephyrine Residence,Standard,3
+H035,Zephyrine Residence,Studio,2
+H035,Zephyrine Residence,Suite,2
+H035,Zephyrine Residence,Deluxe,1
+H035,Zephyrine Residence,Family,1
+H036,Wrenfield Grand Hotel,Standard,5
+H036,Wrenfield Grand Hotel,Deluxe,4
+H036,Wrenfield Grand Hotel,Superior,2
+H036,Wrenfield Grand Hotel,Executive,1
+H036,Wrenfield Grand Hotel,Family,1
+H036,Wrenfield Grand Hotel,Studio,1
+H037,Marrowby Boutique Hotel,Deluxe,3
+H037,Marrowby Boutique Hotel,Standard,3
+H037,Marrowby Boutique Hotel,Studio,3
+H037,Marrowby Boutique Hotel,Superior,2
+H037,Marrowby Boutique Hotel,Executive,1
+H037,Marrowby Boutique Hotel,Junior Suite,1
+H038,Corvane Inn,Standard,5
+H038,Corvane Inn,Deluxe,3
+H038,Corvane Inn,Studio,3
+H038,Corvane Inn,Executive,1
+H038,Corvane Inn,Suite,1
+H038,Corvane Inn,Superior,1
+H039,Zephyrine Suites,Deluxe,5
+H039,Zephyrine Suites,Standard,4
+H039,Zephyrine Suites,Superior,2
+H039,Zephyrine Suites,Executive,1
+H039,Zephyrine Suites,Junior Suite,1
+H039,Zephyrine Suites,Suite,1
+H040,Tavenor Suites,Deluxe,4
+H040,Tavenor Suites,Standard,4
+H040,Tavenor Suites,Studio,2
+H040,Tavenor Suites,Superior,2
+H040,Tavenor Suites,Family,1
+H041,Ostrava Lane Grand Hotel,Standard,4
+H041,Ostrava Lane Grand Hotel,Superior,4
+H041,Ostrava Lane Grand Hotel,Deluxe,3
+H041,Ostrava Lane Grand Hotel,Executive,2
+H041,Ostrava Lane Grand Hotel,Family,2
+H041,Ostrava Lane Grand Hotel,Junior Suite,1
+H041,Ostrava Lane Grand Hotel,Studio,1
+H042,Quillhaven Hotel,Standard,6
+H042,Quillhaven Hotel,Family,2
+H042,Quillhaven Hotel,Deluxe,1
+H042,Quillhaven Hotel,Executive,1
+H042,Quillhaven Hotel,Suite,1
+H042,Quillhaven Hotel,Superior,1
+H043,Lumeska House,Family,3
+H043,Lumeska House,Junior Suite,3
+H043,Lumeska House,Superior,3
+H043,Lumeska House,Deluxe,2
+H043,Lumeska House,Executive,1
+H043,Lumeska House,Standard,1
+H044,Marrowby Residence,Deluxe,4
+H044,Marrowby Residence,Standard,4
+H044,Marrowby Residence,Executive,3
+H044,Marrowby Residence,Superior,3
+H044,Marrowby Residence,Junior Suite,1
+H044,Marrowby Residence,Studio,1
+H045,Solmira Suites,Superior,6
+H045,Solmira Suites,Deluxe,4
+H045,Solmira Suites,Standard,3
+H045,Solmira Suites,Executive,1
+H045,Solmira Suites,Family,1
+H046,Corvane Suites,Superior,5
+H046,Corvane Suites,Deluxe,2
+H046,Corvane Suites,Executive,2
+H046,Corvane Suites,Family,2
+H046,Corvane Suites,Junior Suite,2
+H046,Corvane Suites,Standard,2
+H046,Corvane Suites,Studio,2
+H047,Quillhaven Residence,Standard,6
+H047,Quillhaven Residence,Deluxe,2
+H047,Quillhaven Residence,Executive,2
+H047,Quillhaven Residence,Family,2
+H047,Quillhaven Residence,Superior,2
+H047,Quillhaven Residence,Studio,1
+H048,Ambrelle House,Standard,4
+H048,Ambrelle House,Deluxe,1
+H048,Ambrelle House,Executive,1
+H048,Ambrelle House,Family,1
+H048,Ambrelle House,Studio,1
+H048,Ambrelle House,Suite,1
+H048,Ambrelle House,Superior,1
+H049,Ostrava Lane Residence,Deluxe,6
+H049,Ostrava Lane Residence,Standard,5
+H049,Ostrava Lane Residence,Superior,2
+H049,Ostrava Lane Residence,Executive,1
+H049,Ostrava Lane Residence,Studio,1
+H050,Tavenor Hotel,Executive,4
+H050,Tavenor Hotel,Family,3
+H050,Tavenor Hotel,Standard,3
+H050,Tavenor Hotel,Studio,3
+H050,Tavenor Hotel,Superior,2
+H050,Tavenor Hotel,Deluxe,1
+H051,Corvane House,Standard,5
+H051,Corvane House,Superior,4
+H051,Corvane House,Deluxe,2
+H051,Corvane House,Junior Suite,2
+H051,Corvane House,Family,1
+H052,Quillhaven House,Superior,4
+H052,Quillhaven House,Deluxe,3
+H052,Quillhaven House,Standard,3
+H052,Quillhaven House,Studio,2
+H052,Quillhaven House,Executive,1
+H052,Quillhaven House,Suite,1
+H053,Quillhaven Inn,Standard,6
+H053,Quillhaven Inn,Superior,4
+H053,Quillhaven Inn,Studio,3
+H053,Quillhaven Inn,Deluxe,1
+H053,Quillhaven Inn,Executive,1
+H053,Quillhaven Inn,Family,1
+H053,Quillhaven Inn,Junior Suite,1
+H054,Quillhaven Grand Hotel,Superior,3
+H054,Quillhaven Grand Hotel,Standard,2
+H054,Quillhaven Grand Hotel,Deluxe,1
+H054,Quillhaven Grand Hotel,Executive,1
+H054,Quillhaven Grand Hotel,Suite,1
+H055,Tavenor Boutique Hotel,Superior,4
+H055,Tavenor Boutique Hotel,Executive,2
+H055,Tavenor Boutique Hotel,Junior Suite,2
+H055,Tavenor Boutique Hotel,Deluxe,1
+H055,Tavenor Boutique Hotel,Family,1
+H055,Tavenor Boutique Hotel,Standard,1
+H055,Tavenor Boutique Hotel,Studio,1
+H055,Tavenor Boutique Hotel,Suite,1
+H056,Marrowby House,Deluxe,3
+H056,Marrowby House,Standard,3
+H056,Marrowby House,Superior,3
+H056,Marrowby House,Executive,2
+H056,Marrowby House,Junior Suite,2
+H056,Marrowby House,Studio,1
+H057,Velorin Residence,Standard,4
+H057,Velorin Residence,Deluxe,2
+H057,Velorin Residence,Suite,2
+H057,Velorin Residence,Superior,2
+H057,Velorin Residence,Family,1
+H057,Velorin Residence,Junior Suite,1
+H058,Ostrava Lane Inn,Deluxe,5
+H058,Ostrava Lane Inn,Executive,2
+H058,Ostrava Lane Inn,Standard,2
+H058,Ostrava Lane Inn,Superior,2
+H058,Ostrava Lane Inn,Family,1
+H058,Ostrava Lane Inn,Studio,1
+H059,Ostrava Lane House,Deluxe,2
+H059,Ostrava Lane House,Executive,2
+H059,Ostrava Lane House,Superior,2
+H059,Ostrava Lane House,Family,1
+H059,Ostrava Lane House,Junior Suite,1
+H059,Ostrava Lane House,Standard,1
+H060,Tavenor House,Executive,3
+H060,Tavenor House,Family,1
+H060,Tavenor House,Junior Suite,1
+H060,Tavenor House,Standard,1
+H060,Tavenor House,Studio,1
+H060,Tavenor House,Superior,1
+H061,Ambrelle Residence,Deluxe,3
+H061,Ambrelle Residence,Studio,2
+H061,Ambrelle Residence,Superior,2
+H061,Ambrelle Residence,Family,1
+H061,Ambrelle Residence,Standard,1
+H062,Zephyrine House,Standard,5
+H062,Zephyrine House,Superior,4
+H062,Zephyrine House,Family,3
+H062,Zephyrine House,Studio,2
+H062,Zephyrine House,Deluxe,1
+H062,Zephyrine House,Executive,1
+H062,Zephyrine House,Junior Suite,1
+H063,Marrowby Suites,Deluxe,4
+H063,Marrowby Suites,Junior Suite,3
+H063,Marrowby Suites,Executive,2
+H063,Marrowby Suites,Family,2
+H063,Marrowby Suites,Studio,1
+H063,Marrowby Suites,Superior,1
+H064,Solmira Boutique Hotel,Standard,6
+H064,Solmira Boutique Hotel,Deluxe,3
+H064,Solmira Boutique Hotel,Executive,3
+H064,Solmira Boutique Hotel,Family,2
+H064,Solmira Boutique Hotel,Junior Suite,1
+H064,Solmira Boutique Hotel,Studio,1
+H064,Solmira Boutique Hotel,Superior,1
+H065,Solmira Hotel,Standard,3
+H065,Solmira Hotel,Executive,1
+H065,Solmira Hotel,Family,1
+H065,Solmira Hotel,Junior Suite,1
+H065,Solmira Hotel,Studio,1
+H065,Solmira Hotel,Suite,1
+H065,Solmira Hotel,Superior,1
+H066,Velorin Inn,Standard,6
+H066,Velorin Inn,Superior,3
+H066,Velorin Inn,Family,2
+H067,Zephyrine Grand Hotel,Standard,3
+H067,Zephyrine Grand Hotel,Superior,2
+H067,Zephyrine Grand Hotel,Executive,1
+H067,Zephyrine Grand Hotel,Family,1
+H067,Zephyrine Grand Hotel,Suite,1
+H068,Ambrelle Grand Hotel,Deluxe,4
+H068,Ambrelle Grand Hotel,Executive,2
+H068,Ambrelle Grand Hotel,Standard,2
+H068,Ambrelle Grand Hotel,Suite,2
+H068,Ambrelle Grand Hotel,Superior,2
+H068,Ambrelle Grand Hotel,Studio,1
+H069,Wrenfield Inn,Studio,3
+H069,Wrenfield Inn,Junior Suite,2
+H069,Wrenfield Inn,Standard,2
+H069,Wrenfield Inn,Superior,2
+H069,Wrenfield Inn,Deluxe,1
+H069,Wrenfield Inn,Executive,1
+H069,Wrenfield Inn,Family,1
+H069,Wrenfield Inn,Suite,1
+H070,Peridale Inn,Standard,4
+H070,Peridale Inn,Superior,2
+H070,Peridale Inn,Executive,1
+H070,Peridale Inn,Family,1
+H070,Peridale Inn,Suite,1
+H071,Lumeska Suites,Deluxe,4
+H071,Lumeska Suites,Standard,3
+H071,Lumeska Suites,Family,2
+H071,Lumeska Suites,Executive,1
+H072,Corvane Boutique Hotel,Deluxe,7
+H072,Corvane Boutique Hotel,Superior,3
+H072,Corvane Boutique Hotel,Standard,2
+H072,Corvane Boutique Hotel,Executive,1
+H072,Corvane Boutique Hotel,Junior Suite,1
+H073,Peridale Hotel,Deluxe,4
+H073,Peridale Hotel,Standard,4
+H073,Peridale Hotel,Suite,2
+H073,Peridale Hotel,Superior,2
+H073,Peridale Hotel,Executive,1
+H073,Peridale Hotel,Family,1
+H073,Peridale Hotel,Studio,1
+H074,Wrenfield Suites,Deluxe,3
+H074,Wrenfield Suites,Standard,3
+H074,Wrenfield Suites,Superior,3
+H074,Wrenfield Suites,Executive,1
+H074,Wrenfield Suites,Family,1
+H074,Wrenfield Suites,Junior Suite,1
+H075,Quillhaven Boutique Hotel,Standard,7
+H075,Quillhaven Boutique Hotel,Deluxe,4
+H075,Quillhaven Boutique Hotel,Executive,3
+H075,Quillhaven Boutique Hotel,Studio,1
+H075,Quillhaven Boutique Hotel,Superior,1
+H076,Ambrelle Boutique Hotel,Executive,4
+H076,Ambrelle Boutique Hotel,Standard,3
+H076,Ambrelle Boutique Hotel,Superior,3
+H076,Ambrelle Boutique Hotel,Deluxe,2
+H076,Ambrelle Boutique Hotel,Suite,2
+H076,Ambrelle Boutique Hotel,Family,1
+H076,Ambrelle Boutique Hotel,Junior Suite,1
+H076,Ambrelle Boutique Hotel,Studio,1
+H077,Solmira Grand Hotel,Family,3
+H077,Solmira Grand Hotel,Deluxe,2
+H077,Solmira Grand Hotel,Executive,2
+H077,Solmira Grand Hotel,Junior Suite,2
+H077,Solmira Grand Hotel,Standard,2
+H077,Solmira Grand Hotel,Superior,1
+H078,Corvane Hotel,Deluxe,3
+H078,Corvane Hotel,Executive,1
+H078,Corvane Hotel,Junior Suite,1
+H078,Corvane Hotel,Standard,1
+H078,Corvane Hotel,Studio,1
+H078,Corvane Hotel,Superior,1
+H079,Ambrelle Inn,Executive,3
+H079,Ambrelle Inn,Suite,3
+H079,Ambrelle Inn,Deluxe,1
+H079,Ambrelle Inn,Standard,1
+H079,Ambrelle Inn,Superior,1
+H080,Wrenfield Residence,Standard,4
+H080,Wrenfield Residence,Deluxe,2
+H080,Wrenfield Residence,Executive,2

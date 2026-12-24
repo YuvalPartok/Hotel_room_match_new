@@ -1,0 +1,1017 @@
+canonical_room_id,hotel_id,hotel_name,city,country,stars,room_type,room_size_sqm,num_beds,bed_size,view,meals,refundable,rating,base_price_usd
+R0001,H001,Velorin Grand Hotel,Madrid,Spain,4,Standard,25.9,1,Queen,City,Room only,Refundable,7.4,147.63
+R0002,H001,Velorin Grand Hotel,Madrid,Spain,4,Standard,26.0,1,Double,Pool,Room only,Refundable,7.5,158.35
+R0003,H001,Velorin Grand Hotel,Madrid,Spain,4,Executive,39.2,2,Double,City,Half board,Refundable,7.5,244.24
+R0004,H001,Velorin Grand Hotel,Madrid,Spain,4,Junior Suite,48.1,2,Queen,Pool,Half board,Refundable,7.3,304.97
+R0005,H001,Velorin Grand Hotel,Madrid,Spain,4,Standard,21.5,2,Twin,Pool,Breakfast,Non-refundable,7.3,141.04
+R0006,H001,Velorin Grand Hotel,Madrid,Spain,4,Family,33.9,2,Queen,Garden,Breakfast,Non-refundable,7.2,191.6
+R0007,H001,Velorin Grand Hotel,Madrid,Spain,4,Standard,22.8,1,Double,City,Full board,Non-refundable,7.6,136.48
+R0008,H001,Velorin Grand Hotel,Madrid,Spain,4,Standard,18.0,2,Twin,Courtyard,Breakfast,Non-refundable,7.4,119.23
+R0009,H001,Velorin Grand Hotel,Madrid,Spain,4,Deluxe,26.9,1,King,Courtyard,Room only,Refundable,7.6,170.84
+R0010,H002,Wrenfield Hotel,Milan,Italy,4,Junior Suite,37.5,2,Queen,Garden,Breakfast,Refundable,8.5,284.55
+R0011,H002,Wrenfield Hotel,Milan,Italy,4,Standard,19.1,2,Twin,City,Breakfast,Non-refundable,8.2,148.71
+R0012,H002,Wrenfield Hotel,Milan,Italy,4,Superior,24.9,1,Queen,Courtyard,Breakfast,Refundable,8.1,185.69
+R0013,H002,Wrenfield Hotel,Milan,Italy,4,Superior,25.7,1,Queen,City,Breakfast,Refundable,8.1,189.51
+R0014,H002,Wrenfield Hotel,Milan,Italy,4,Executive,37.1,1,King,Pool,Half board,Refundable,8.0,302.47
+R0015,H002,Wrenfield Hotel,Milan,Italy,4,Executive,33.0,1,King,Courtyard,Breakfast,Non-refundable,8.3,258.91
+R0016,H002,Wrenfield Hotel,Milan,Italy,4,Deluxe,31.8,1,Queen,Garden,Room only,Non-refundable,8.3,232.32
+R0017,H002,Wrenfield Hotel,Milan,Italy,4,Studio,25.8,2,Twin,City,Room only,Refundable,8.3,186.03
+R0018,H002,Wrenfield Hotel,Milan,Italy,4,Family,30.3,3,Twin,Garden,Half board,Refundable,8.3,217.55
+R0019,H002,Wrenfield Hotel,Milan,Italy,4,Executive,29.7,2,Double,Pool,All inclusive,Non-refundable,8.3,256.57
+R0020,H003,Velorin House,Eilat,Israel,3,Superior,28.3,1,Queen,Sea,Breakfast,Non-refundable,7.0,151.05
+R0021,H003,Velorin House,Eilat,Israel,3,Standard,21.8,2,Twin,City,Room only,Non-refundable,7.3,100.01
+R0022,H003,Velorin House,Eilat,Israel,3,Deluxe,35.9,2,Queen,Mountain,Room only,Refundable,7.0,171.11
+R0023,H003,Velorin House,Eilat,Israel,3,Standard,24.3,1,Double,Pool,Breakfast,Refundable,6.9,114.24
+R0024,H003,Velorin House,Eilat,Israel,3,Junior Suite,35.8,2,Queen,Garden,Room only,Refundable,7.2,171.43
+R0025,H003,Velorin House,Eilat,Israel,3,Deluxe,26.1,1,King,Garden,Half board,Non-refundable,7.0,125.91
+R0026,H003,Velorin House,Eilat,Israel,3,Executive,38.7,2,Double,City,Breakfast,Refundable,7.1,182.0
+R0027,H003,Velorin House,Eilat,Israel,3,Studio,32.2,1,Double,Sea,Half board,Refundable,7.0,159.73
+R0028,H003,Velorin House,Eilat,Israel,3,Deluxe,36.1,1,Queen,Pool,Breakfast,Refundable,6.9,170.24
+R0029,H003,Velorin House,Eilat,Israel,3,Superior,31.0,2,Twin,Courtyard,Room only,Refundable,7.1,133.91
+R0030,H003,Velorin House,Eilat,Israel,3,Standard,26.2,1,Queen,Pool,Room only,Refundable,7.0,119.74
+R0031,H004,Tavenor Residence,Paris,France,4,Family,42.7,3,Twin,Pool,Breakfast,Refundable,7.5,203.37
+R0032,H004,Tavenor Residence,Paris,France,4,Junior Suite,47.3,2,Queen,Garden,Half board,Non-refundable,7.7,243.64
+R0033,H004,Tavenor Residence,Paris,France,4,Family,38.8,2,Double,Pool,Breakfast,Non-refundable,7.4,191.93
+R0034,H004,Tavenor Residence,Paris,France,4,Superior,28.8,2,Twin,Courtyard,Room only,Refundable,7.4,146.59
+R0035,H004,Tavenor Residence,Paris,France,4,Family,39.8,4,Twin,Courtyard,Breakfast,Non-refundable,7.6,182.12
+R0036,H004,Tavenor Residence,Paris,France,4,Family,31.7,2,Double,City,Half board,Non-refundable,7.7,159.92
+R0037,H004,Tavenor Residence,Paris,France,4,Standard,20.1,2,Twin,Courtyard,Room only,Non-refundable,7.3,109.81
+R0038,H004,Tavenor Residence,Paris,France,4,Family,47.3,2,Queen,Pool,Half board,Refundable,7.5,216.85
+R0039,H004,Tavenor Residence,Paris,France,4,Executive,40.0,2,Double,Garden,Breakfast,Non-refundable,7.6,214.88
+R0040,H004,Tavenor Residence,Paris,France,4,Superior,30.7,1,Queen,Pool,Room only,Non-refundable,7.8,163.81
+R0041,H004,Tavenor Residence,Paris,France,4,Studio,29.5,2,Twin,Pool,Breakfast,Refundable,7.5,155.02
+R0042,H004,Tavenor Residence,Paris,France,4,Standard,16.9,2,Twin,Pool,Breakfast,Non-refundable,7.9,106.83
+R0043,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Superior,24.9,2,Twin,City,Breakfast,Non-refundable,7.1,112.32
+R0044,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Deluxe,30.1,1,Queen,Mountain,Breakfast,Refundable,7.5,145.86
+R0045,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Standard,18.2,2,Twin,City,Breakfast,Non-refundable,7.4,87.59
+R0046,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Deluxe,37.5,2,Queen,Sea,Breakfast,Refundable,7.2,190.66
+R0047,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Standard,19.6,1,Queen,Mountain,Breakfast,Non-refundable,7.4,98.56
+R0048,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Executive,32.2,2,Double,Garden,Room only,Refundable,7.6,153.81
+R0049,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Deluxe,35.3,1,Queen,Sea,Breakfast,Refundable,7.4,182.16
+R0050,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Executive,39.4,2,Double,Mountain,Half board,Refundable,7.4,193.37
+R0051,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Standard,23.2,1,Double,Mountain,Breakfast,Refundable,7.4,108.77
+R0052,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Suite,51.8,1,King,City,Room only,Refundable,7.1,237.38
+R0053,H005,Marrowby Grand Hotel,Heraklion,Greece,3,Deluxe,29.1,1,King,City,Room only,Refundable,7.4,131.83
+R0054,H006,Lumeska Inn,London,United Kingdom,4,Standard,19.3,1,Queen,Garden,Breakfast,Refundable,8.2,147.29
+R0055,H006,Lumeska Inn,London,United Kingdom,4,Studio,25.0,1,Double,City,Breakfast,Refundable,8.2,179.8
+R0056,H006,Lumeska Inn,London,United Kingdom,4,Family,46.8,4,Twin,Pool,Room only,Refundable,7.8,295.61
+R0057,H006,Lumeska Inn,London,United Kingdom,4,Executive,31.2,1,King,Pool,All inclusive,Refundable,7.9,261.81
+R0058,H006,Lumeska Inn,London,United Kingdom,4,Family,33.0,3,Twin,Pool,Room only,Non-refundable,8.1,240.08
+R0059,H006,Lumeska Inn,London,United Kingdom,4,Standard,16.3,1,Double,City,Breakfast,Refundable,8.2,134.47
+R0060,H006,Lumeska Inn,London,United Kingdom,4,Deluxe,36.0,1,King,Garden,Half board,Non-refundable,8.1,250.79
+R0061,H006,Lumeska Inn,London,United Kingdom,4,Family,47.1,2,Queen,Garden,Full board,Refundable,8.4,277.4
+R0062,H006,Lumeska Inn,London,United Kingdom,4,Suite,61.4,1,King,Pool,Room only,Non-refundable,8.1,450.02
+R0063,H006,Lumeska Inn,London,United Kingdom,4,Standard,20.6,1,Queen,Pool,Room only,Refundable,7.8,163.54
+R0064,H006,Lumeska Inn,London,United Kingdom,4,Standard,17.8,1,Double,Pool,Breakfast,Non-refundable,8.3,150.74
+R0065,H006,Lumeska Inn,London,United Kingdom,4,Junior Suite,45.1,2,Queen,City,Room only,Non-refundable,8.1,322.22
+R0066,H006,Lumeska Inn,London,United Kingdom,4,Standard,25.9,1,Double,City,Breakfast,Non-refundable,8.0,175.49
+R0067,H006,Lumeska Inn,London,United Kingdom,4,Standard,22.5,1,Queen,City,Breakfast,Non-refundable,8.0,160.96
+R0068,H006,Lumeska Inn,London,United Kingdom,4,Deluxe,28.0,1,King,Courtyard,Room only,Non-refundable,7.9,208.85
+R0069,H006,Lumeska Inn,London,United Kingdom,4,Superior,28.1,1,King,Pool,Breakfast,Non-refundable,7.9,211.75
+R0070,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Superior,26.2,1,King,City,Half board,Refundable,8.4,293.72
+R0071,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Standard,25.8,2,Twin,Garden,Breakfast,Refundable,8.3,272.11
+R0072,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Standard,18.2,1,Queen,Sea,Full board,Refundable,8.2,265.96
+R0073,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Family,47.6,4,Twin,Garden,Breakfast,Non-refundable,8.1,434.11
+R0074,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Family,41.4,3,Twin,City,Full board,Non-refundable,8.3,397.87
+R0075,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Standard,18.2,2,Twin,Courtyard,Room only,Non-refundable,8.5,221.63
+R0076,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Superior,27.2,2,Twin,Sea,Breakfast,Refundable,8.5,361.24
+R0077,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Superior,21.6,1,Queen,City,Breakfast,Refundable,8.6,260.11
+R0078,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Superior,21.2,2,Twin,Courtyard,Full board,Refundable,8.6,257.19
+R0079,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Standard,21.7,1,Double,Pool,Room only,Refundable,8.3,262.02
+R0080,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Suite,72.1,3,Queen,Pool,Room only,Refundable,8.4,762.81
+R0081,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Family,47.5,2,Double,Sea,All inclusive,Non-refundable,8.3,520.23
+R0082,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Standard,17.5,1,Queen,Garden,Breakfast,Refundable,8.2,216.98
+R0083,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Executive,35.6,2,Double,City,Room only,Refundable,8.6,419.36
+R0084,H007,Wrenfield Boutique Hotel,Lisbon,Portugal,5,Deluxe,34.6,2,Queen,Garden,Breakfast,Refundable,8.5,378.41
+R0085,H008,Quillhaven Suites,Berlin,Germany,3,Standard,26.4,1,Queen,Garden,Full board,Refundable,6.8,105.19
+R0086,H008,Quillhaven Suites,Berlin,Germany,3,Studio,27.7,1,Queen,Pool,Breakfast,Refundable,6.9,121.16
+R0087,H008,Quillhaven Suites,Berlin,Germany,3,Studio,38.1,1,Double,Pool,Breakfast,Refundable,6.5,149.04
+R0088,H008,Quillhaven Suites,Berlin,Germany,3,Standard,26.3,2,Twin,City,Half board,Refundable,7.1,104.93
+R0089,H008,Quillhaven Suites,Berlin,Germany,3,Deluxe,32.0,2,Queen,Courtyard,Room only,Refundable,6.8,136.09
+R0090,H008,Quillhaven Suites,Berlin,Germany,3,Deluxe,37.4,1,Queen,City,Breakfast,Refundable,6.8,152.86
+R0091,H008,Quillhaven Suites,Berlin,Germany,3,Standard,17.3,1,Double,City,Room only,Non-refundable,7.0,82.16
+R0092,H008,Quillhaven Suites,Berlin,Germany,3,Superior,26.4,1,King,Pool,All inclusive,Non-refundable,6.2,120.33
+R0093,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Deluxe,27.0,2,Queen,Mountain,Room only,Refundable,8.4,212.92
+R0094,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Family,42.5,2,Queen,Courtyard,Half board,Refundable,8.2,251.85
+R0095,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Deluxe,33.3,2,Queen,City,All inclusive,Refundable,8.1,229.13
+R0096,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Deluxe,26.7,1,Queen,City,Breakfast,Refundable,8.3,195.62
+R0097,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Superior,28.7,1,King,Pool,Breakfast,Refundable,8.2,207.95
+R0098,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Suite,60.7,2,King,City,Breakfast,Non-refundable,8.3,404.83
+R0099,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Deluxe,36.6,2,Queen,Courtyard,All inclusive,Refundable,8.1,245.88
+R0100,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Superior,31.4,1,King,Garden,Breakfast,Refundable,8.2,206.64
+R0101,H009,Peridale Grand Hotel,Innsbruck,Austria,4,Family,40.2,4,Twin,Mountain,Breakfast,Non-refundable,8.1,262.95
+R0102,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Deluxe,26.6,1,Queen,Courtyard,Breakfast,Non-refundable,8.1,166.84
+R0103,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Standard,19.6,1,Double,Courtyard,Half board,Non-refundable,7.8,123.01
+R0104,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Executive,29.8,1,King,Courtyard,Room only,Refundable,8.0,195.97
+R0105,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Junior Suite,38.4,1,King,Courtyard,Breakfast,Non-refundable,7.6,236.11
+R0106,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Superior,27.5,2,Twin,City,All inclusive,Refundable,7.9,161.51
+R0107,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Standard,20.4,1,Double,Pool,Breakfast,Refundable,8.1,134.65
+R0108,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Studio,29.8,2,Twin,Courtyard,Breakfast,Non-refundable,7.9,165.68
+R0109,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Superior,31.0,2,Twin,Courtyard,Half board,Non-refundable,7.8,175.13
+R0110,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Family,45.3,2,Double,City,Breakfast,Refundable,8.0,224.07
+R0111,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Superior,23.1,2,Twin,Garden,Breakfast,Refundable,7.9,144.39
+R0112,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Studio,27.5,1,Double,Garden,Room only,Non-refundable,8.2,157.62
+R0113,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Standard,20.7,1,Double,Garden,All inclusive,Non-refundable,8.0,126.9
+R0114,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Standard,24.7,2,Twin,City,Full board,Non-refundable,7.8,141.05
+R0115,H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,4,Studio,27.6,1,Queen,City,Breakfast,Refundable,8.1,157.97
+R0116,H011,Ostrava Lane Hotel,Athens,Greece,4,Executive,41.9,1,King,Mountain,Breakfast,Refundable,7.6,232.54
+R0117,H011,Ostrava Lane Hotel,Athens,Greece,4,Suite,59.8,1,King,Pool,Breakfast,Refundable,7.6,312.62
+R0118,H011,Ostrava Lane Hotel,Athens,Greece,4,Superior,29.4,1,King,Mountain,Half board,Refundable,7.6,155.15
+R0119,H011,Ostrava Lane Hotel,Athens,Greece,4,Family,46.0,2,Queen,Pool,Full board,Refundable,7.5,205.9
+R0120,H011,Ostrava Lane Hotel,Athens,Greece,4,Standard,17.7,1,Double,Pool,Room only,Refundable,7.5,105.83
+R0121,H011,Ostrava Lane Hotel,Athens,Greece,4,Deluxe,35.1,1,King,City,Breakfast,Non-refundable,7.5,173.28
+R0122,H011,Ostrava Lane Hotel,Athens,Greece,4,Standard,25.5,1,Double,Mountain,Breakfast,Non-refundable,7.7,132.17
+R0123,H011,Ostrava Lane Hotel,Athens,Greece,4,Superior,28.9,2,Twin,Garden,Half board,Refundable,7.5,142.01
+R0124,H011,Ostrava Lane Hotel,Athens,Greece,4,Deluxe,29.8,1,Queen,Garden,Room only,Non-refundable,7.6,153.71
+R0125,H011,Ostrava Lane Hotel,Athens,Greece,4,Standard,17.9,1,Double,City,Half board,Refundable,7.6,99.51
+R0126,H011,Ostrava Lane Hotel,Athens,Greece,4,Studio,27.9,1,Double,Garden,Breakfast,Refundable,7.3,135.25
+R0127,H011,Ostrava Lane Hotel,Athens,Greece,4,Deluxe,32.2,1,Queen,Mountain,Breakfast,Refundable,7.4,175.58
+R0128,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Deluxe,28.4,1,Queen,Garden,Half board,Non-refundable,8.3,327.0
+R0129,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Superior,23.2,2,Twin,City,Room only,Refundable,8.3,271.07
+R0130,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Standard,16.0,2,Twin,City,Full board,Non-refundable,8.5,206.46
+R0131,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Junior Suite,43.0,1,King,Courtyard,All inclusive,Refundable,8.7,481.5
+R0132,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Deluxe,27.3,2,Queen,City,Half board,Refundable,8.3,318.06
+R0133,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Standard,19.9,1,Double,Garden,Breakfast,Refundable,8.4,232.29
+R0134,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Junior Suite,36.7,1,King,Courtyard,Room only,Non-refundable,8.2,427.49
+R0135,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Studio,36.3,1,Queen,City,Breakfast,Non-refundable,8.2,352.82
+R0136,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Superior,23.9,1,King,Garden,Breakfast,Non-refundable,8.3,276.17
+R0137,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Suite,66.4,3,Queen,Pool,All inclusive,Refundable,8.4,727.11
+R0138,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Deluxe,26.7,1,Queen,Pool,Room only,Refundable,8.6,335.1
+R0139,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Deluxe,29.7,1,King,Pool,Breakfast,Non-refundable,8.3,361.19
+R0140,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Executive,35.8,1,King,Garden,Room only,Refundable,8.6,419.99
+R0141,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Standard,24.0,1,Double,Courtyard,Room only,Refundable,8.4,259.45
+R0142,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Superior,29.9,2,Twin,Courtyard,Breakfast,Non-refundable,8.6,319.89
+R0143,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Junior Suite,41.7,2,Queen,City,Breakfast,Refundable,8.3,470.35
+R0144,H012,Peridale Boutique Hotel,Amsterdam,Netherlands,5,Executive,35.9,2,Double,City,Breakfast,Non-refundable,8.1,420.88
+R0145,H013,Lumeska Residence,Amsterdam,Netherlands,5,Deluxe,25.1,1,Queen,Courtyard,Room only,Non-refundable,9.3,271.62
+R0146,H013,Lumeska Residence,Amsterdam,Netherlands,5,Deluxe,28.5,2,Queen,City,Half board,Refundable,9.0,296.62
+R0147,H013,Lumeska Residence,Amsterdam,Netherlands,5,Suite,83.7,3,Queen,Courtyard,Room only,Refundable,9.0,701.21
+R0148,H013,Lumeska Residence,Amsterdam,Netherlands,5,Superior,21.2,2,Twin,Courtyard,Breakfast,Refundable,8.6,232.09
+R0149,H013,Lumeska Residence,Amsterdam,Netherlands,5,Executive,33.9,2,Double,Garden,Breakfast,Refundable,9.1,364.82
+R0150,H013,Lumeska Residence,Amsterdam,Netherlands,5,Studio,29.3,2,Twin,Garden,Full board,Refundable,9.0,277.71
+R0151,H013,Lumeska Residence,Amsterdam,Netherlands,5,Deluxe,34.0,1,Queen,City,Breakfast,Refundable,8.7,337.07
+R0152,H013,Lumeska Residence,Amsterdam,Netherlands,5,Standard,21.1,1,Queen,Pool,Room only,Refundable,9.1,232.6
+R0153,H014,Zephyrine Inn,Rome,Italy,5,Standard,26.4,2,Twin,City,Half board,Non-refundable,9.1,215.98
+R0154,H014,Zephyrine Inn,Rome,Italy,5,Executive,40.2,1,King,Courtyard,Breakfast,Refundable,9.1,359.98
+R0155,H014,Zephyrine Inn,Rome,Italy,5,Deluxe,37.9,1,Queen,Garden,Room only,Non-refundable,9.1,317.06
+R0156,H014,Zephyrine Inn,Rome,Italy,5,Junior Suite,35.8,2,Queen,Garden,Half board,Refundable,9.1,329.27
+R0157,H014,Zephyrine Inn,Rome,Italy,5,Studio,27.3,2,Twin,Pool,Full board,Refundable,9.0,246.59
+R0158,H014,Zephyrine Inn,Rome,Italy,5,Deluxe,25.8,1,Queen,City,Room only,Refundable,9.1,239.92
+R0159,H014,Zephyrine Inn,Rome,Italy,5,Suite,51.5,3,Queen,Pool,Breakfast,Non-refundable,9.1,501.38
+R0160,H014,Zephyrine Inn,Rome,Italy,5,Studio,39.2,2,Twin,Pool,Half board,Refundable,9.0,312.09
+R0161,H014,Zephyrine Inn,Rome,Italy,5,Junior Suite,51.5,1,King,Garden,Breakfast,Refundable,9.0,434.84
+R0162,H014,Zephyrine Inn,Rome,Italy,5,Superior,24.7,1,King,City,Room only,Non-refundable,8.9,221.2
+R0163,H014,Zephyrine Inn,Rome,Italy,5,Junior Suite,45.4,1,King,City,Room only,Refundable,9.3,393.82
+R0164,H014,Zephyrine Inn,Rome,Italy,5,Standard,21.7,1,Double,Pool,All inclusive,Refundable,8.9,204.97
+R0165,H015,Tavenor Inn,Rome,Italy,4,Standard,16.7,1,Double,City,Breakfast,Non-refundable,7.9,93.79
+R0166,H015,Tavenor Inn,Rome,Italy,4,Executive,30.8,2,Double,Courtyard,Breakfast,Non-refundable,8.0,166.95
+R0167,H015,Tavenor Inn,Rome,Italy,4,Superior,21.1,2,Twin,City,Breakfast,Non-refundable,7.8,113.64
+R0168,H015,Tavenor Inn,Rome,Italy,4,Family,40.8,3,Twin,City,Room only,Non-refundable,7.7,174.74
+R0169,H015,Tavenor Inn,Rome,Italy,4,Deluxe,28.0,2,Queen,Pool,Room only,Non-refundable,7.7,153.91
+R0170,H015,Tavenor Inn,Rome,Italy,4,Standard,21.5,2,Twin,Pool,Breakfast,Refundable,7.3,115.47
+R0171,H015,Tavenor Inn,Rome,Italy,4,Deluxe,31.2,2,Queen,Garden,Room only,Refundable,8.0,155.39
+R0172,H015,Tavenor Inn,Rome,Italy,4,Standard,25.0,1,Queen,Pool,Half board,Refundable,7.8,126.49
+R0173,H015,Tavenor Inn,Rome,Italy,4,Studio,34.5,1,Queen,Garden,Breakfast,Non-refundable,7.7,151.51
+R0174,H015,Tavenor Inn,Rome,Italy,4,Superior,25.1,2,Twin,Courtyard,Breakfast,Non-refundable,7.6,126.59
+R0175,H015,Tavenor Inn,Rome,Italy,4,Standard,24.2,2,Twin,City,Room only,Non-refundable,7.5,115.86
+R0176,H015,Tavenor Inn,Rome,Italy,4,Junior Suite,39.6,2,Queen,City,All inclusive,Refundable,8.0,200.98
+R0177,H015,Tavenor Inn,Rome,Italy,4,Superior,26.4,1,Queen,Courtyard,Half board,Non-refundable,7.7,130.79
+R0178,H015,Tavenor Inn,Rome,Italy,4,Superior,25.7,1,King,City,Room only,Refundable,7.8,128.53
+R0179,H015,Tavenor Inn,Rome,Italy,4,Deluxe,34.2,1,King,City,Breakfast,Non-refundable,7.6,166.23
+R0180,H015,Tavenor Inn,Rome,Italy,4,Studio,31.7,1,Double,Courtyard,Room only,Refundable,7.8,143.36
+R0181,H015,Tavenor Inn,Rome,Italy,4,Deluxe,30.1,2,Queen,City,Half board,Refundable,7.8,151.42
+R0182,H016,Peridale Residence,Lisbon,Portugal,4,Deluxe,28.9,1,King,Sea,Room only,Non-refundable,7.9,305.51
+R0183,H016,Peridale Residence,Lisbon,Portugal,4,Deluxe,33.4,1,Queen,City,All inclusive,Non-refundable,8.0,282.71
+R0184,H016,Peridale Residence,Lisbon,Portugal,4,Junior Suite,48.5,2,Queen,Garden,Room only,Refundable,7.7,406.53
+R0185,H016,Peridale Residence,Lisbon,Portugal,4,Deluxe,30.3,1,Queen,Pool,Breakfast,Non-refundable,8.3,281.77
+R0186,H016,Peridale Residence,Lisbon,Portugal,4,Standard,24.7,2,Twin,City,All inclusive,Non-refundable,8.0,203.09
+R0187,H016,Peridale Residence,Lisbon,Portugal,4,Superior,24.8,1,King,Courtyard,Breakfast,Non-refundable,7.7,217.42
+R0188,H016,Peridale Residence,Lisbon,Portugal,4,Deluxe,28.9,1,King,Garden,Room only,Refundable,7.9,254.59
+R0189,H016,Peridale Residence,Lisbon,Portugal,4,Superior,30.0,1,Queen,City,Room only,Refundable,8.1,246.56
+R0190,H016,Peridale Residence,Lisbon,Portugal,4,Superior,31.0,1,King,Courtyard,Breakfast,Non-refundable,7.9,252.16
+R0191,H016,Peridale Residence,Lisbon,Portugal,4,Superior,31.6,1,Queen,Pool,Breakfast,Refundable,8.0,273.41
+R0192,H016,Peridale Residence,Lisbon,Portugal,4,Family,45.4,3,Twin,Pool,Half board,Refundable,8.0,345.68
+R0193,H017,Velorin Hotel,Heraklion,Greece,3,Deluxe,37.9,2,Queen,City,Room only,Refundable,7.3,147.17
+R0194,H017,Velorin Hotel,Heraklion,Greece,3,Standard,20.3,2,Twin,Sea,Breakfast,Refundable,7.1,102.65
+R0195,H017,Velorin Hotel,Heraklion,Greece,3,Superior,25.8,1,King,Mountain,Breakfast,Non-refundable,7.3,114.04
+R0196,H017,Velorin Hotel,Heraklion,Greece,3,Superior,24.8,1,Queen,Mountain,Room only,Non-refundable,7.3,111.17
+R0197,H017,Velorin Hotel,Heraklion,Greece,3,Standard,21.2,1,Double,Garden,Room only,Refundable,7.3,87.71
+R0198,H017,Velorin Hotel,Heraklion,Greece,3,Family,48.2,4,Twin,Sea,Room only,Refundable,7.3,190.68
+R0199,H017,Velorin Hotel,Heraklion,Greece,3,Standard,26.4,2,Twin,Pool,Room only,Non-refundable,7.3,107.27
+R0200,H017,Velorin Hotel,Heraklion,Greece,3,Standard,17.8,1,Queen,Courtyard,Half board,Refundable,7.3,79.51
+R0201,H017,Velorin Hotel,Heraklion,Greece,3,Studio,37.7,1,Queen,Garden,Room only,Non-refundable,7.1,131.8
+R0202,H017,Velorin Hotel,Heraklion,Greece,3,Executive,38.6,2,Double,City,Half board,Non-refundable,7.0,161.93
+R0203,H017,Velorin Hotel,Heraklion,Greece,3,Deluxe,36.4,1,King,Courtyard,Breakfast,Non-refundable,6.9,142.73
+R0204,H018,Corvane Grand Hotel,Paris,France,3,Standard,21.5,1,Double,Pool,Breakfast,Refundable,7.6,73.43
+R0205,H018,Corvane Grand Hotel,Paris,France,3,Junior Suite,39.2,2,Queen,Courtyard,Breakfast,Refundable,7.5,126.84
+R0206,H018,Corvane Grand Hotel,Paris,France,3,Family,49.2,4,Twin,City,Full board,Non-refundable,7.5,124.95
+R0207,H018,Corvane Grand Hotel,Paris,France,3,Executive,34.6,2,Double,City,Room only,Refundable,7.7,115.66
+R0208,H018,Corvane Grand Hotel,Paris,France,3,Superior,29.5,1,King,Pool,All inclusive,Non-refundable,7.8,95.83
+R0209,H018,Corvane Grand Hotel,Paris,France,3,Family,36.7,3,Twin,City,Breakfast,Non-refundable,7.7,104.37
+R0210,H018,Corvane Grand Hotel,Paris,France,3,Standard,23.8,2,Twin,Garden,Breakfast,Refundable,7.8,72.93
+R0211,H018,Corvane Grand Hotel,Paris,France,3,Studio,25.5,1,Double,Courtyard,All inclusive,Refundable,7.5,79.67
+R0212,H018,Corvane Grand Hotel,Paris,France,3,Studio,36.2,1,Double,Pool,Room only,Refundable,7.6,106.47
+R0213,H018,Corvane Grand Hotel,Paris,France,3,Superior,22.8,1,King,Garden,All inclusive,Non-refundable,7.7,75.76
+R0214,H018,Corvane Grand Hotel,Paris,France,3,Family,40.6,2,Queen,City,Breakfast,Non-refundable,7.9,110.79
+R0215,H018,Corvane Grand Hotel,Paris,France,3,Junior Suite,48.8,1,King,City,Breakfast,Refundable,7.6,150.09
+R0216,H019,Peridale House,Rome,Italy,5,Junior Suite,50.7,2,Queen,Garden,Room only,Refundable,8.7,457.44
+R0217,H019,Peridale House,Rome,Italy,5,Standard,16.8,1,Double,Courtyard,Room only,Refundable,8.4,176.92
+R0218,H019,Peridale House,Rome,Italy,5,Deluxe,35.1,1,King,Pool,Full board,Non-refundable,8.5,341.01
+R0219,H019,Peridale House,Rome,Italy,5,Family,38.9,4,Twin,Garden,Breakfast,Refundable,8.4,319.34
+R0220,H019,Peridale House,Rome,Italy,5,Superior,21.8,1,King,City,Half board,Refundable,8.7,217.95
+R0221,H019,Peridale House,Rome,Italy,5,Studio,26.2,2,Twin,Courtyard,Room only,Refundable,8.4,239.44
+R0222,H019,Peridale House,Rome,Italy,5,Junior Suite,40.0,2,Queen,Pool,Room only,Refundable,8.8,407.45
+R0223,H019,Peridale House,Rome,Italy,5,Executive,36.7,2,Double,City,Breakfast,Non-refundable,8.5,357.55
+R0224,H019,Peridale House,Rome,Italy,5,Standard,20.9,1,Double,Garden,Room only,Refundable,8.4,199.61
+R0225,H019,Peridale House,Rome,Italy,5,Family,34.7,2,Double,Courtyard,Breakfast,Non-refundable,8.4,298.88
+R0226,H019,Peridale House,Rome,Italy,5,Deluxe,33.1,2,Queen,Courtyard,Breakfast,Refundable,8.4,305.12
+R0227,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Standard,21.7,1,Queen,Courtyard,All inclusive,Refundable,8.5,276.59
+R0228,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Suite,64.7,2,King,Pool,Room only,Refundable,8.3,812.15
+R0229,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Deluxe,35.0,1,King,Pool,Room only,Refundable,8.3,461.28
+R0230,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Junior Suite,37.8,2,Queen,Pool,Room only,Non-refundable,8.3,529.49
+R0231,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Family,34.6,4,Twin,Garden,Breakfast,Non-refundable,8.5,404.5
+R0232,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Suite,56.3,3,Queen,Courtyard,Room only,Refundable,8.3,706.56
+R0233,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Suite,84.6,1,King,City,Breakfast,Non-refundable,8.5,883.31
+R0234,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Standard,21.8,2,Twin,Courtyard,Room only,Refundable,8.6,277.35
+R0235,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Suite,81.5,3,Queen,Pool,Room only,Refundable,8.4,924.42
+R0236,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Deluxe,31.6,2,Queen,Pool,Breakfast,Non-refundable,8.2,427.79
+R0237,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Superior,21.5,2,Twin,Pool,Half board,Refundable,8.0,313.48
+R0238,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Family,41.1,2,Queen,City,Room only,Refundable,8.4,447.41
+R0239,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Superior,20.8,1,Queen,City,Breakfast,Refundable,8.5,287.2
+R0240,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Standard,22.7,1,Double,Garden,Breakfast,Refundable,8.5,284.1
+R0241,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Junior Suite,35.2,1,King,Pool,Full board,Refundable,8.4,502.47
+R0242,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Standard,23.3,1,Double,City,Breakfast,Non-refundable,8.1,288.6
+R0243,H020,Ostrava Lane Boutique Hotel,Athens,Greece,5,Superior,25.7,1,King,Courtyard,Room only,Refundable,8.6,327.64
+R0244,H021,Ostrava Lane Suites,Barcelona,Spain,4,Family,30.4,3,Twin,Pool,Breakfast,Non-refundable,9.0,221.06
+R0245,H021,Ostrava Lane Suites,Barcelona,Spain,4,Studio,35.7,1,Queen,City,Breakfast,Non-refundable,8.7,216.67
+R0246,H021,Ostrava Lane Suites,Barcelona,Spain,4,Standard,18.5,2,Twin,Pool,Breakfast,Refundable,8.9,148.2
+R0247,H021,Ostrava Lane Suites,Barcelona,Spain,4,Junior Suite,38.4,2,Queen,Sea,Room only,Non-refundable,8.8,329.44
+R0248,H021,Ostrava Lane Suites,Barcelona,Spain,4,Standard,24.4,1,Queen,Sea,Full board,Non-refundable,9.1,195.33
+R0249,H021,Ostrava Lane Suites,Barcelona,Spain,4,Standard,25.3,1,Double,Courtyard,Breakfast,Refundable,9.2,166.48
+R0250,H021,Ostrava Lane Suites,Barcelona,Spain,4,Standard,24.1,1,Queen,City,Breakfast,Non-refundable,9.2,161.54
+R0251,H021,Ostrava Lane Suites,Barcelona,Spain,4,Deluxe,29.1,2,Queen,Sea,Breakfast,Refundable,9.1,247.93
+R0252,H021,Ostrava Lane Suites,Barcelona,Spain,4,Standard,21.1,2,Twin,Sea,Breakfast,Refundable,9.3,179.04
+R0253,H021,Ostrava Lane Suites,Barcelona,Spain,4,Superior,30.2,1,King,Garden,Breakfast,Non-refundable,9.0,200.02
+R0254,H021,Ostrava Lane Suites,Barcelona,Spain,4,Executive,41.8,2,Double,City,Room only,Non-refundable,8.9,293.8
+R0255,H022,Corvane Residence,Heraklion,Greece,3,Deluxe,34.8,1,King,City,Room only,Non-refundable,6.9,123.08
+R0256,H022,Corvane Residence,Heraklion,Greece,3,Studio,31.7,1,Queen,Sea,Breakfast,Refundable,6.9,125.74
+R0257,H022,Corvane Residence,Heraklion,Greece,3,Deluxe,26.8,2,Queen,Garden,Breakfast,Refundable,7.0,101.97
+R0258,H022,Corvane Residence,Heraklion,Greece,3,Standard,20.9,1,Double,Sea,Breakfast,Refundable,6.9,93.1
+R0259,H022,Corvane Residence,Heraklion,Greece,3,Executive,33.2,1,King,Garden,Room only,Refundable,7.2,128.92
+R0260,H022,Corvane Residence,Heraklion,Greece,3,Deluxe,30.1,1,Queen,Sea,Breakfast,Refundable,6.8,132.81
+R0261,H022,Corvane Residence,Heraklion,Greece,3,Standard,21.7,1,Queen,Sea,Breakfast,Refundable,7.0,95.17
+R0262,H022,Corvane Residence,Heraklion,Greece,3,Junior Suite,35.4,1,King,Mountain,Half board,Refundable,7.0,146.02
+R0263,H022,Corvane Residence,Heraklion,Greece,3,Executive,41.0,2,Double,Mountain,Room only,Refundable,7.0,163.44
+R0264,H022,Corvane Residence,Heraklion,Greece,3,Standard,19.7,1,Queen,City,Room only,Refundable,7.1,75.0
+R0265,H022,Corvane Residence,Heraklion,Greece,3,Superior,25.8,1,King,City,Breakfast,Refundable,6.9,94.18
+R0266,H023,Ambrelle Hotel,Paris,France,3,Deluxe,26.2,1,Queen,Garden,All inclusive,Refundable,7.5,111.28
+R0267,H023,Ambrelle Hotel,Paris,France,3,Superior,26.1,1,King,Courtyard,Breakfast,Refundable,7.2,105.19
+R0268,H023,Ambrelle Hotel,Paris,France,3,Superior,22.4,1,King,Pool,Room only,Non-refundable,7.6,102.17
+R0269,H023,Ambrelle Hotel,Paris,France,3,Superior,24.2,1,Queen,Pool,Breakfast,Refundable,7.4,107.22
+R0270,H023,Ambrelle Hotel,Paris,France,3,Deluxe,27.8,1,King,Courtyard,Room only,Refundable,7.4,115.96
+R0271,H023,Ambrelle Hotel,Paris,France,3,Standard,18.6,1,Queen,Pool,Room only,Non-refundable,7.5,86.16
+R0272,H023,Ambrelle Hotel,Paris,France,3,Executive,37.9,1,King,Pool,All inclusive,Refundable,7.6,168.93
+R0273,H023,Ambrelle Hotel,Paris,France,3,Deluxe,31.9,2,Queen,City,Breakfast,Refundable,7.7,127.95
+R0274,H023,Ambrelle Hotel,Paris,France,3,Superior,20.5,1,King,City,Room only,Refundable,7.6,90.5
+R0275,H023,Ambrelle Hotel,Paris,France,3,Standard,20.2,2,Twin,Garden,Room only,Refundable,7.6,84.34
+R0276,H023,Ambrelle Hotel,Paris,France,3,Standard,18.2,1,Double,Courtyard,All inclusive,Non-refundable,7.6,79.57
+R0277,H023,Ambrelle Hotel,Paris,France,3,Deluxe,35.0,2,Queen,Courtyard,Room only,Non-refundable,7.3,137.02
+R0278,H023,Ambrelle Hotel,Paris,France,3,Suite,76.5,1,King,City,Breakfast,Refundable,7.5,264.67
+R0279,H023,Ambrelle Hotel,Paris,France,3,Family,42.0,4,Twin,Courtyard,Room only,Refundable,7.6,144.1
+R0280,H023,Ambrelle Hotel,Paris,France,3,Superior,30.7,1,King,Garden,Room only,Refundable,7.5,117.25
+R0281,H023,Ambrelle Hotel,Paris,France,3,Superior,26.0,1,Queen,City,Breakfast,Refundable,7.6,104.92
+R0282,H023,Ambrelle Hotel,Paris,France,3,Studio,28.9,2,Twin,Courtyard,Half board,Non-refundable,7.5,109.54
+R0283,H024,Solmira Inn,Barcelona,Spain,3,Deluxe,27.2,1,King,Garden,Breakfast,Refundable,7.0,109.95
+R0284,H024,Solmira Inn,Barcelona,Spain,3,Standard,22.2,1,Queen,Garden,Room only,Refundable,7.2,85.79
+R0285,H024,Solmira Inn,Barcelona,Spain,3,Junior Suite,38.2,1,King,Garden,Breakfast,Non-refundable,6.9,152.62
+R0286,H024,Solmira Inn,Barcelona,Spain,3,Standard,17.1,1,Double,Courtyard,Breakfast,Non-refundable,7.1,74.08
+R0287,H024,Solmira Inn,Barcelona,Spain,3,Junior Suite,36.5,2,Queen,Sea,All inclusive,Non-refundable,6.9,177.08
+R0288,H024,Solmira Inn,Barcelona,Spain,3,Superior,25.4,1,Queen,Courtyard,Room only,Non-refundable,7.0,99.5
+R0289,H024,Solmira Inn,Barcelona,Spain,3,Family,31.3,3,Twin,Pool,Breakfast,Refundable,7.1,125.31
+R0290,H024,Solmira Inn,Barcelona,Spain,3,Standard,26.4,1,Double,Sea,Full board,Refundable,7.0,114.52
+R0291,H024,Solmira Inn,Barcelona,Spain,3,Superior,26.4,1,King,Pool,Room only,Refundable,7.0,109.17
+R0292,H025,Lumeska Hotel,Brighton,United Kingdom,4,Superior,22.4,1,King,Garden,Breakfast,Refundable,8.2,139.74
+R0293,H025,Lumeska Hotel,Brighton,United Kingdom,4,Deluxe,35.0,1,King,Garden,Breakfast,Non-refundable,8.3,200.54
+R0294,H025,Lumeska Hotel,Brighton,United Kingdom,4,Junior Suite,48.5,1,King,City,Breakfast,Non-refundable,8.5,278.52
+R0295,H025,Lumeska Hotel,Brighton,United Kingdom,4,Deluxe,26.2,1,Queen,Pool,Room only,Non-refundable,8.3,174.26
+R0296,H025,Lumeska Hotel,Brighton,United Kingdom,4,Family,47.4,4,Twin,Courtyard,Breakfast,Non-refundable,8.2,227.47
+R0297,H025,Lumeska Hotel,Brighton,United Kingdom,4,Studio,25.5,1,Queen,Pool,Room only,Non-refundable,8.4,158.97
+R0298,H025,Lumeska Hotel,Brighton,United Kingdom,4,Deluxe,27.4,2,Queen,Garden,Breakfast,Refundable,8.2,168.0
+R0299,H025,Lumeska Hotel,Brighton,United Kingdom,4,Executive,32.3,2,Double,Garden,Room only,Non-refundable,8.2,204.96
+R0300,H025,Lumeska Hotel,Brighton,United Kingdom,4,Standard,24.0,1,Queen,Sea,Half board,Refundable,8.0,164.03
+R0301,H025,Lumeska Hotel,Brighton,United Kingdom,4,Deluxe,29.2,2,Queen,Pool,Breakfast,Refundable,8.4,188.0
+R0302,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Standard,20.2,1,Queen,City,Breakfast,Refundable,8.8,116.48
+R0303,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Family,39.9,2,Queen,Pool,Room only,Refundable,8.8,206.43
+R0304,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Standard,18.9,1,Queen,Garden,Room only,Refundable,8.7,112.2
+R0305,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Deluxe,32.5,2,Queen,City,Half board,Refundable,8.8,179.14
+R0306,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Executive,40.2,1,King,Courtyard,Breakfast,Refundable,8.8,228.16
+R0307,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Standard,24.0,2,Twin,Courtyard,Breakfast,Refundable,9.1,128.99
+R0308,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Studio,26.3,1,Queen,Garden,Room only,Non-refundable,8.3,142.81
+R0309,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Deluxe,30.5,1,King,Garden,Breakfast,Refundable,8.9,171.06
+R0310,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Standard,25.1,1,Queen,Courtyard,Breakfast,Non-refundable,8.8,132.61
+R0311,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Executive,31.7,1,King,Courtyard,Breakfast,Refundable,8.8,190.77
+R0312,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Superior,23.7,2,Twin,Courtyard,Breakfast,Refundable,8.4,136.58
+R0313,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Executive,29.9,1,King,Garden,Half board,Refundable,8.8,182.85
+R0314,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Suite,57.5,3,Queen,Garden,Room only,Refundable,8.8,313.45
+R0315,H026,Zephyrine Boutique Hotel,Rome,Italy,4,Family,45.1,2,Queen,Garden,Half board,Refundable,8.8,207.99
+R0316,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Superior,24.0,2,Twin,Sea,Breakfast,Non-refundable,7.5,124.62
+R0317,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Deluxe,31.3,1,Queen,City,Room only,Refundable,7.4,131.48
+R0318,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Junior Suite,37.1,1,King,City,Half board,Refundable,7.5,161.62
+R0319,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Family,31.4,2,Queen,Courtyard,Breakfast,Non-refundable,7.5,126.96
+R0320,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Family,41.7,3,Twin,Garden,Breakfast,Non-refundable,7.3,149.47
+R0321,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Executive,34.1,2,Double,Courtyard,All inclusive,Refundable,7.3,151.88
+R0322,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Deluxe,31.3,2,Queen,Pool,Room only,Refundable,7.4,140.69
+R0323,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Deluxe,33.5,1,Queen,Courtyard,Breakfast,Non-refundable,7.4,138.19
+R0324,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Standard,19.0,1,Queen,Pool,Full board,Non-refundable,7.4,90.83
+R0325,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Deluxe,27.9,1,King,Courtyard,Half board,Refundable,7.4,121.12
+R0326,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Superior,25.4,1,King,Sea,Breakfast,Refundable,7.8,129.21
+R0327,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Standard,17.6,2,Twin,City,Breakfast,Non-refundable,7.5,81.41
+R0328,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Standard,17.2,1,Double,Garden,Half board,Refundable,7.5,80.42
+R0329,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Studio,26.7,2,Twin,Courtyard,All inclusive,Refundable,7.7,108.72
+R0330,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Junior Suite,50.0,2,Queen,Pool,Breakfast,Refundable,7.6,217.31
+R0331,H027,Lumeska Grand Hotel,Lisbon,Portugal,3,Deluxe,25.4,1,Queen,Courtyard,All inclusive,Non-refundable,7.4,113.5
+R0332,H028,Marrowby Inn,Nice,France,5,Junior Suite,50.9,1,King,City,Breakfast,Refundable,8.8,541.68
+R0333,H028,Marrowby Inn,Nice,France,5,Standard,17.1,2,Twin,Sea,Half board,Refundable,8.7,252.97
+R0334,H028,Marrowby Inn,Nice,France,5,Deluxe,27.8,1,King,Pool,Breakfast,Refundable,8.9,339.94
+R0335,H028,Marrowby Inn,Nice,France,5,Junior Suite,37.6,1,King,Mountain,Full board,Non-refundable,8.9,463.57
+R0336,H028,Marrowby Inn,Nice,France,5,Executive,36.9,2,Double,Courtyard,Room only,Non-refundable,8.7,423.82
+R0337,H028,Marrowby Inn,Nice,France,5,Family,37.5,4,Twin,Garden,Breakfast,Refundable,9.0,368.92
+R0338,H028,Marrowby Inn,Nice,France,5,Superior,23.0,1,Queen,City,Breakfast,Non-refundable,8.8,265.91
+R0339,H028,Marrowby Inn,Nice,France,5,Superior,23.5,2,Twin,Courtyard,Breakfast,Non-refundable,8.5,269.5
+R0340,H028,Marrowby Inn,Nice,France,5,Superior,28.3,2,Twin,Mountain,Room only,Refundable,8.9,328.32
+R0341,H028,Marrowby Inn,Nice,France,5,Executive,37.5,1,King,City,Breakfast,Non-refundable,8.8,429.06
+R0342,H028,Marrowby Inn,Nice,France,5,Standard,17.1,1,Queen,Pool,All inclusive,Refundable,8.8,225.57
+R0343,H028,Marrowby Inn,Nice,France,5,Family,46.5,4,Twin,Pool,Breakfast,Non-refundable,9.1,450.11
+R0344,H028,Marrowby Inn,Nice,France,5,Standard,26.2,2,Twin,Pool,Half board,Refundable,9.0,289.18
+R0345,H028,Marrowby Inn,Nice,France,5,Standard,20.9,1,Double,Mountain,Room only,Refundable,8.9,254.49
+R0346,H028,Marrowby Inn,Nice,France,5,Family,47.9,3,Twin,Sea,Room only,Refundable,8.7,514.45
+R0347,H028,Marrowby Inn,Nice,France,5,Standard,20.5,2,Twin,Mountain,All inclusive,Refundable,8.8,251.66
+R0348,H029,Zephyrine Hotel,Paris,France,5,Deluxe,34.8,1,Queen,City,Room only,Non-refundable,8.5,539.09
+R0349,H029,Zephyrine Hotel,Paris,France,5,Executive,32.9,1,King,Courtyard,Half board,Refundable,8.8,560.88
+R0350,H029,Zephyrine Hotel,Paris,France,5,Superior,25.9,1,Queen,City,Half board,Non-refundable,8.8,413.53
+R0351,H029,Zephyrine Hotel,Paris,France,5,Studio,39.4,1,Double,City,All inclusive,Refundable,8.8,530.75
+R0352,H029,Zephyrine Hotel,Paris,France,5,Deluxe,29.5,1,King,Garden,Room only,Refundable,9.0,477.82
+R0353,H029,Zephyrine Hotel,Paris,France,5,Junior Suite,45.7,2,Queen,Pool,Breakfast,Refundable,9.0,768.02
+R0354,H029,Zephyrine Hotel,Paris,France,5,Studio,28.0,2,Twin,Pool,Half board,Refundable,8.8,454.12
+R0355,H029,Zephyrine Hotel,Paris,France,5,Superior,30.6,2,Twin,Pool,Half board,Non-refundable,8.6,494.6
+R0356,H029,Zephyrine Hotel,Paris,France,5,Suite,63.5,1,King,Courtyard,Breakfast,Refundable,8.9,943.8
+R0357,H029,Zephyrine Hotel,Paris,France,5,Superior,26.8,2,Twin,City,Room only,Non-refundable,8.7,422.86
+R0358,H029,Zephyrine Hotel,Paris,France,5,Superior,23.0,1,Queen,Garden,Half board,Non-refundable,8.9,383.48
+R0359,H029,Zephyrine Hotel,Paris,France,5,Deluxe,31.1,1,King,Pool,Breakfast,Refundable,8.5,531.06
+R0360,H029,Zephyrine Hotel,Paris,France,5,Studio,37.8,1,Queen,City,Breakfast,Refundable,9.0,515.83
+R0361,H029,Zephyrine Hotel,Paris,France,5,Standard,23.4,1,Double,Garden,Breakfast,Non-refundable,8.8,363.38
+R0362,H029,Zephyrine Hotel,Paris,France,5,Studio,39.8,1,Double,Courtyard,Room only,Non-refundable,8.7,534.48
+R0363,H029,Zephyrine Hotel,Paris,France,5,Superior,30.4,1,King,Pool,Breakfast,Refundable,8.6,492.38
+R0364,H029,Zephyrine Hotel,Paris,France,5,Family,39.4,4,Twin,Courtyard,Room only,Refundable,8.8,547.78
+R0365,H030,Tavenor Grand Hotel,Berlin,Germany,4,Superior,23.0,1,King,Courtyard,Half board,Refundable,8.5,161.66
+R0366,H030,Tavenor Grand Hotel,Berlin,Germany,4,Suite,48.4,1,King,Garden,Breakfast,Non-refundable,8.3,347.94
+R0367,H030,Tavenor Grand Hotel,Berlin,Germany,4,Superior,22.0,2,Twin,Garden,Half board,Refundable,8.4,157.29
+R0368,H030,Tavenor Grand Hotel,Berlin,Germany,4,Junior Suite,35.0,2,Queen,Pool,Breakfast,Refundable,8.4,264.92
+R0369,H030,Tavenor Grand Hotel,Berlin,Germany,4,Deluxe,27.4,1,King,City,Breakfast,Refundable,8.2,191.2
+R0370,H030,Tavenor Grand Hotel,Berlin,Germany,4,Studio,27.6,1,Double,City,Breakfast,Non-refundable,8.2,177.34
+R0371,H030,Tavenor Grand Hotel,Berlin,Germany,4,Standard,21.5,1,Queen,Courtyard,Room only,Non-refundable,8.3,145.64
+R0372,H030,Tavenor Grand Hotel,Berlin,Germany,4,Standard,25.7,1,Double,Garden,Half board,Non-refundable,8.5,162.32
+R0373,H030,Tavenor Grand Hotel,Berlin,Germany,4,Deluxe,33.5,2,Queen,Courtyard,Room only,Refundable,8.6,220.92
+R0374,H030,Tavenor Grand Hotel,Berlin,Germany,4,Junior Suite,42.6,2,Queen,City,Half board,Non-refundable,8.5,286.65
+R0375,H030,Tavenor Grand Hotel,Berlin,Germany,4,Family,47.7,4,Twin,City,Half board,Refundable,8.4,259.94
+R0376,H030,Tavenor Grand Hotel,Berlin,Germany,4,Deluxe,28.4,1,King,Pool,Room only,Refundable,8.5,209.79
+R0377,H030,Tavenor Grand Hotel,Berlin,Germany,4,Superior,22.6,1,Queen,Courtyard,Breakfast,Refundable,8.3,159.91
+R0378,H030,Tavenor Grand Hotel,Berlin,Germany,4,Superior,30.0,1,King,Pool,Breakfast,Non-refundable,8.7,205.7
+R0379,H030,Tavenor Grand Hotel,Berlin,Germany,4,Deluxe,33.1,1,King,Courtyard,Breakfast,Non-refundable,8.8,218.97
+R0380,H030,Tavenor Grand Hotel,Berlin,Germany,4,Deluxe,25.8,1,Queen,Garden,Room only,Refundable,8.6,183.4
+R0381,H031,Solmira House,Brighton,United Kingdom,4,Family,33.7,2,Double,City,Room only,Non-refundable,8.0,267.42
+R0382,H031,Solmira House,Brighton,United Kingdom,4,Standard,16.3,2,Twin,Pool,Room only,Refundable,8.0,169.49
+R0383,H031,Solmira House,Brighton,United Kingdom,4,Junior Suite,39.9,2,Queen,Courtyard,Room only,Non-refundable,7.9,345.71
+R0384,H031,Solmira House,Brighton,United Kingdom,4,Family,39.3,2,Queen,Garden,Half board,Non-refundable,8.4,292.23
+R0385,H031,Solmira House,Brighton,United Kingdom,4,Deluxe,31.0,1,King,Sea,Breakfast,Non-refundable,8.1,317.46
+R0386,H031,Solmira House,Brighton,United Kingdom,4,Superior,24.5,2,Twin,City,Half board,Refundable,8.0,213.19
+R0387,H031,Solmira House,Brighton,United Kingdom,4,Superior,22.5,2,Twin,Pool,Room only,Refundable,8.2,216.26
+R0388,H031,Solmira House,Brighton,United Kingdom,4,Superior,24.6,1,Queen,Pool,Half board,Refundable,8.1,228.7
+R0389,H031,Solmira House,Brighton,United Kingdom,4,Junior Suite,46.2,2,Queen,Pool,Breakfast,Refundable,8.2,413.82
+R0390,H031,Solmira House,Brighton,United Kingdom,4,Deluxe,29.1,1,Queen,City,Breakfast,Refundable,8.3,252.82
+R0391,H031,Solmira House,Brighton,United Kingdom,4,Deluxe,37.1,1,King,City,Breakfast,Refundable,8.2,302.23
+R0392,H031,Solmira House,Brighton,United Kingdom,4,Superior,21.4,1,King,Garden,Room only,Refundable,8.1,196.02
+R0393,H031,Solmira House,Brighton,United Kingdom,4,Standard,17.8,1,Double,City,Breakfast,Refundable,8.3,165.95
+R0394,H032,Velorin Boutique Hotel,Rome,Italy,3,Standard,26.4,1,Double,Garden,Room only,Refundable,8.1,131.41
+R0395,H032,Velorin Boutique Hotel,Rome,Italy,3,Executive,36.5,1,King,Pool,Room only,Non-refundable,7.9,217.64
+R0396,H032,Velorin Boutique Hotel,Rome,Italy,3,Executive,33.9,2,Double,City,All inclusive,Refundable,8.0,192.42
+R0397,H032,Velorin Boutique Hotel,Rome,Italy,3,Superior,27.8,2,Twin,Garden,Room only,Non-refundable,7.7,145.37
+R0398,H032,Velorin Boutique Hotel,Rome,Italy,3,Family,33.0,2,Double,Pool,Breakfast,Refundable,7.8,177.62
+R0399,H032,Velorin Boutique Hotel,Rome,Italy,3,Superior,30.3,2,Twin,Courtyard,Breakfast,Non-refundable,7.8,154.06
+R0400,H032,Velorin Boutique Hotel,Rome,Italy,3,Standard,23.4,1,Double,Pool,Breakfast,Non-refundable,7.7,130.46
+R0401,H032,Velorin Boutique Hotel,Rome,Italy,3,Superior,28.4,1,Queen,Pool,Room only,Refundable,7.8,157.77
+R0402,H032,Velorin Boutique Hotel,Rome,Italy,3,Executive,34.6,2,Double,Pool,Room only,Refundable,7.8,209.05
+R0403,H032,Velorin Boutique Hotel,Rome,Italy,3,Suite,56.2,1,King,City,Room only,Refundable,7.8,297.47
+R0404,H032,Velorin Boutique Hotel,Rome,Italy,3,Superior,29.6,1,King,City,Full board,Refundable,7.9,151.62
+R0405,H033,Solmira Residence,Malaga,Spain,3,Standard,26.0,1,Queen,Courtyard,Room only,Refundable,7.7,78.19
+R0406,H033,Solmira Residence,Malaga,Spain,3,Superior,31.0,1,Queen,Sea,All inclusive,Refundable,7.9,112.82
+R0407,H033,Solmira Residence,Malaga,Spain,3,Superior,26.5,2,Twin,Garden,Room only,Refundable,7.9,84.62
+R0408,H033,Solmira Residence,Malaga,Spain,3,Deluxe,33.5,1,King,City,All inclusive,Refundable,7.5,105.64
+R0409,H033,Solmira Residence,Malaga,Spain,3,Executive,37.9,1,King,Sea,Full board,Non-refundable,7.8,150.9
+R0410,H033,Solmira Residence,Malaga,Spain,3,Standard,22.7,1,Double,City,Room only,Refundable,7.6,71.92
+R0411,H033,Solmira Residence,Malaga,Spain,3,Standard,22.7,2,Twin,Sea,Half board,Refundable,7.8,86.31
+R0412,H033,Solmira Residence,Malaga,Spain,3,Deluxe,31.1,2,Queen,Courtyard,Room only,Non-refundable,7.9,100.05
+R0413,H033,Solmira Residence,Malaga,Spain,3,Studio,33.9,1,Double,Garden,Breakfast,Refundable,7.7,96.65
+R0414,H033,Solmira Residence,Malaga,Spain,3,Deluxe,26.4,1,King,City,Half board,Refundable,7.7,89.1
+R0415,H033,Solmira Residence,Malaga,Spain,3,Family,44.0,4,Twin,Garden,Breakfast,Non-refundable,7.5,118.11
+R0416,H033,Solmira Residence,Malaga,Spain,3,Superior,22.8,2,Twin,Pool,Breakfast,Refundable,7.6,82.27
+R0417,H033,Solmira Residence,Malaga,Spain,3,Family,31.3,3,Twin,Garden,Room only,Non-refundable,7.6,96.89
+R0418,H033,Solmira Residence,Malaga,Spain,3,Executive,28.1,1,King,Garden,Breakfast,Refundable,7.6,100.89
+R0419,H033,Solmira Residence,Malaga,Spain,3,Family,38.9,3,Twin,Sea,All inclusive,Refundable,7.7,131.51
+R0420,H033,Solmira Residence,Malaga,Spain,3,Junior Suite,39.2,1,King,Mountain,Room only,Non-refundable,7.8,139.01
+R0421,H033,Solmira Residence,Malaga,Spain,3,Executive,34.9,1,King,Courtyard,Room only,Refundable,7.7,118.14
+R0422,H034,Velorin Suites,Eilat,Israel,5,Deluxe,28.2,1,Queen,City,Breakfast,Refundable,8.6,338.19
+R0423,H034,Velorin Suites,Eilat,Israel,5,Standard,24.0,1,Queen,City,Room only,Non-refundable,8.8,269.68
+R0424,H034,Velorin Suites,Eilat,Israel,5,Family,47.4,3,Twin,City,Room only,Non-refundable,8.9,448.78
+R0425,H034,Velorin Suites,Eilat,Israel,5,Superior,22.7,1,King,Garden,Breakfast,Non-refundable,8.7,277.96
+R0426,H034,Velorin Suites,Eilat,Israel,5,Superior,22.5,1,Queen,Pool,Breakfast,Non-refundable,8.4,295.8
+R0427,H034,Velorin Suites,Eilat,Israel,5,Suite,65.2,2,King,Mountain,Room only,Refundable,8.7,755.4
+R0428,H034,Velorin Suites,Eilat,Israel,5,Suite,55.2,1,King,City,Half board,Non-refundable,8.8,642.13
+R0429,H034,Velorin Suites,Eilat,Israel,5,Superior,27.8,1,King,Pool,All inclusive,Refundable,8.7,338.75
+R0430,H034,Velorin Suites,Eilat,Israel,5,Family,43.1,2,Queen,City,Breakfast,Refundable,8.6,422.72
+R0431,H034,Velorin Suites,Eilat,Israel,5,Superior,23.3,2,Twin,Courtyard,Room only,Refundable,8.9,282.51
+R0432,H035,Zephyrine Residence,Malaga,Spain,3,Standard,18.1,1,Double,Courtyard,Room only,Non-refundable,7.1,86.6
+R0433,H035,Zephyrine Residence,Malaga,Spain,3,Deluxe,36.7,1,Queen,City,Room only,Non-refundable,7.3,155.0
+R0434,H035,Zephyrine Residence,Malaga,Spain,3,Studio,25.9,1,Queen,Sea,Breakfast,Refundable,7.3,134.21
+R0435,H035,Zephyrine Residence,Malaga,Spain,3,Suite,50.4,1,King,Sea,Breakfast,Non-refundable,7.3,278.83
+R0436,H035,Zephyrine Residence,Malaga,Spain,3,Studio,27.8,1,Double,City,Breakfast,Refundable,7.4,116.74
+R0437,H035,Zephyrine Residence,Malaga,Spain,3,Standard,19.6,1,Double,City,Room only,Non-refundable,7.3,90.5
+R0438,H035,Zephyrine Residence,Malaga,Spain,3,Suite,83.7,3,Queen,City,Breakfast,Non-refundable,7.1,304.52
+R0439,H035,Zephyrine Residence,Malaga,Spain,3,Standard,18.1,2,Twin,City,Breakfast,Non-refundable,7.1,86.6
+R0440,H035,Zephyrine Residence,Malaga,Spain,3,Family,49.7,3,Twin,Sea,Room only,Non-refundable,7.4,209.92
+R0441,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Deluxe,37.2,1,King,Courtyard,Breakfast,Refundable,7.6,196.12
+R0442,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Standard,24.0,1,Double,City,Room only,Refundable,7.5,127.68
+R0443,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Standard,22.1,1,Queen,Pool,Breakfast,Refundable,7.7,129.99
+R0444,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Executive,41.0,2,Double,Sea,Room only,Refundable,7.5,275.19
+R0445,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Standard,19.9,2,Twin,City,Half board,Refundable,7.5,114.32
+R0446,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Family,37.1,4,Twin,Courtyard,Room only,Refundable,7.6,182.93
+R0447,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Studio,36.4,1,Queen,Garden,Room only,Non-refundable,7.4,173.95
+R0448,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Standard,23.1,1,Queen,Garden,Breakfast,Refundable,7.5,124.75
+R0449,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Superior,30.8,1,Queen,Sea,Full board,Refundable,7.4,192.78
+R0450,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Deluxe,29.5,1,Queen,Garden,Full board,Refundable,7.3,165.32
+R0451,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Deluxe,28.5,2,Queen,Sea,Room only,Non-refundable,7.3,193.58
+R0452,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Superior,26.8,2,Twin,City,Room only,Non-refundable,7.5,146.31
+R0453,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Deluxe,29.4,1,King,City,Room only,Non-refundable,7.4,164.92
+R0454,H036,Wrenfield Grand Hotel,Barcelona,Spain,4,Standard,26.6,1,Double,Garden,Breakfast,Non-refundable,7.5,136.16
+R0455,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Studio,32.3,1,Double,Pool,Room only,Refundable,7.5,202.53
+R0456,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Standard,19.0,1,Double,City,Room only,Non-refundable,7.5,131.18
+R0457,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Deluxe,26.2,1,King,Pool,Breakfast,Non-refundable,7.7,191.7
+R0458,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Deluxe,31.3,1,King,Sea,Half board,Refundable,7.3,243.82
+R0459,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Standard,26.4,2,Twin,Garden,Room only,Non-refundable,7.3,159.59
+R0460,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Junior Suite,44.3,2,Queen,Courtyard,Room only,Refundable,7.4,285.52
+R0461,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Standard,16.9,1,Queen,Garden,Room only,Refundable,7.6,123.11
+R0462,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Studio,34.1,1,Queen,Sea,Breakfast,Non-refundable,7.5,235.35
+R0463,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Superior,26.3,2,Twin,Sea,Room only,Refundable,7.8,204.23
+R0464,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Studio,27.4,1,Queen,City,Breakfast,Non-refundable,7.4,170.66
+R0465,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Deluxe,35.1,1,King,Garden,Room only,Refundable,7.4,221.08
+R0466,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Superior,25.9,1,Queen,Garden,Breakfast,Refundable,7.7,168.51
+R0467,H037,Marrowby Boutique Hotel,Porto,Portugal,4,Executive,32.5,1,King,Garden,Breakfast,Refundable,7.7,226.5
+R0468,H038,Corvane Inn,Madrid,Spain,4,Executive,37.1,1,King,Garden,Breakfast,Non-refundable,7.8,297.91
+R0469,H038,Corvane Inn,Madrid,Spain,4,Studio,27.4,1,Queen,Garden,Breakfast,Refundable,8.0,203.3
+R0470,H038,Corvane Inn,Madrid,Spain,4,Deluxe,37.4,1,Queen,City,Half board,Non-refundable,8.0,276.26
+R0471,H038,Corvane Inn,Madrid,Spain,4,Standard,23.5,1,Double,Courtyard,All inclusive,Refundable,7.9,176.84
+R0472,H038,Corvane Inn,Madrid,Spain,4,Standard,23.7,2,Twin,City,Room only,Non-refundable,8.1,177.76
+R0473,H038,Corvane Inn,Madrid,Spain,4,Standard,17.2,1,Queen,City,Breakfast,Refundable,8.0,148.03
+R0474,H038,Corvane Inn,Madrid,Spain,4,Deluxe,36.8,2,Queen,City,Half board,Refundable,7.9,272.9
+R0475,H038,Corvane Inn,Madrid,Spain,4,Deluxe,26.3,2,Queen,Courtyard,Room only,Refundable,7.8,213.98
+R0476,H038,Corvane Inn,Madrid,Spain,4,Superior,22.8,2,Twin,Garden,Half board,Refundable,8.1,185.13
+R0477,H038,Corvane Inn,Madrid,Spain,4,Studio,30.1,1,Double,Garden,Breakfast,Refundable,8.0,215.52
+R0478,H038,Corvane Inn,Madrid,Spain,4,Standard,25.7,2,Twin,Pool,Half board,Refundable,7.8,199.99
+R0479,H038,Corvane Inn,Madrid,Spain,4,Suite,57.2,3,Queen,Pool,Breakfast,Refundable,7.9,464.53
+R0480,H038,Corvane Inn,Madrid,Spain,4,Standard,22.6,1,Double,Garden,Room only,Refundable,7.7,172.72
+R0481,H038,Corvane Inn,Madrid,Spain,4,Studio,30.1,1,Queen,City,Half board,Refundable,7.7,215.52
+R0482,H039,Zephyrine Suites,Brighton,United Kingdom,5,Executive,35.8,2,Double,City,Room only,Non-refundable,8.6,396.64
+R0483,H039,Zephyrine Suites,Brighton,United Kingdom,5,Junior Suite,50.3,1,King,City,Half board,Refundable,8.5,513.83
+R0484,H039,Zephyrine Suites,Brighton,United Kingdom,5,Standard,19.2,1,Queen,Courtyard,Half board,Non-refundable,8.6,215.0
+R0485,H039,Zephyrine Suites,Brighton,United Kingdom,5,Superior,31.6,1,King,Pool,Breakfast,Refundable,8.7,335.77
+R0486,H039,Zephyrine Suites,Brighton,United Kingdom,5,Deluxe,30.6,2,Queen,Sea,Full board,Non-refundable,8.8,390.84
+R0487,H039,Zephyrine Suites,Brighton,United Kingdom,5,Deluxe,34.2,1,King,Sea,Breakfast,Non-refundable,8.9,424.0
+R0488,H039,Zephyrine Suites,Brighton,United Kingdom,5,Standard,21.5,1,Double,Pool,Room only,Non-refundable,8.3,245.44
+R0489,H039,Zephyrine Suites,Brighton,United Kingdom,5,Standard,25.0,1,Double,Courtyard,Half board,Refundable,8.8,251.28
+R0490,H039,Zephyrine Suites,Brighton,United Kingdom,5,Superior,26.8,2,Twin,City,Breakfast,Non-refundable,8.5,280.77
+R0491,H039,Zephyrine Suites,Brighton,United Kingdom,5,Deluxe,35.5,1,Queen,Courtyard,Room only,Non-refundable,8.8,363.31
+R0492,H039,Zephyrine Suites,Brighton,United Kingdom,5,Suite,83.9,2,King,Sea,Half board,Non-refundable,8.7,879.48
+R0493,H039,Zephyrine Suites,Brighton,United Kingdom,5,Deluxe,34.9,1,Queen,Pool,Half board,Refundable,8.7,383.82
+R0494,H039,Zephyrine Suites,Brighton,United Kingdom,5,Deluxe,30.6,2,Queen,City,Room only,Non-refundable,8.8,325.7
+R0495,H039,Zephyrine Suites,Brighton,United Kingdom,5,Standard,22.5,1,Queen,City,Room only,Non-refundable,8.8,235.64
+R0496,H040,Tavenor Suites,Madrid,Spain,4,Standard,19.6,1,Queen,Pool,Breakfast,Non-refundable,7.8,144.37
+R0497,H040,Tavenor Suites,Madrid,Spain,4,Studio,38.0,1,Double,Pool,Room only,Refundable,7.8,228.16
+R0498,H040,Tavenor Suites,Madrid,Spain,4,Family,40.0,4,Twin,Pool,Breakfast,Refundable,7.8,243.62
+R0499,H040,Tavenor Suites,Madrid,Spain,4,Deluxe,36.8,2,Queen,Courtyard,All inclusive,Non-refundable,7.8,231.57
+R0500,H040,Tavenor Suites,Madrid,Spain,4,Deluxe,35.9,1,King,City,Half board,Refundable,7.4,227.28
+R0501,H040,Tavenor Suites,Madrid,Spain,4,Deluxe,29.2,1,King,Pool,Half board,Refundable,7.8,209.06
+R0502,H040,Tavenor Suites,Madrid,Spain,4,Standard,24.4,2,Twin,Pool,Breakfast,Non-refundable,7.7,164.3
+R0503,H040,Tavenor Suites,Madrid,Spain,4,Studio,30.9,2,Twin,City,Half board,Refundable,7.7,185.96
+R0504,H040,Tavenor Suites,Madrid,Spain,4,Superior,29.7,2,Twin,Garden,Room only,Non-refundable,7.7,186.55
+R0505,H040,Tavenor Suites,Madrid,Spain,4,Deluxe,28.7,1,King,Garden,Breakfast,Refundable,7.5,193.0
+R0506,H040,Tavenor Suites,Madrid,Spain,4,Standard,17.6,1,Double,City,Room only,Refundable,7.7,127.16
+R0507,H040,Tavenor Suites,Madrid,Spain,4,Superior,27.4,1,Queen,City,Breakfast,Non-refundable,7.8,176.74
+R0508,H040,Tavenor Suites,Madrid,Spain,4,Standard,19.5,1,Queen,Garden,Breakfast,Refundable,7.7,134.54
+R0509,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Studio,35.0,1,Double,Pool,Full board,Non-refundable,9.3,338.2
+R0510,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Standard,17.2,1,Queen,Mountain,Breakfast,Refundable,9.2,212.58
+R0511,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Standard,25.0,1,Double,Garden,Half board,Refundable,9.3,244.27
+R0512,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Standard,25.0,2,Twin,City,Room only,Non-refundable,9.2,244.27
+R0513,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Superior,23.0,2,Twin,Mountain,Room only,Refundable,9.4,267.31
+R0514,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Standard,19.5,1,Queen,City,Room only,Refundable,9.4,210.82
+R0515,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Superior,22.5,2,Twin,City,Breakfast,Refundable,9.7,244.17
+R0516,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Executive,32.1,1,King,Garden,Half board,Non-refundable,9.6,355.52
+R0517,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Deluxe,28.6,2,Queen,City,Breakfast,Refundable,9.3,301.69
+R0518,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Superior,20.5,1,Queen,Courtyard,Room only,Refundable,9.4,230.79
+R0519,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Deluxe,28.9,1,Queen,City,Room only,Refundable,9.4,303.93
+R0520,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Superior,26.9,1,King,Courtyard,Room only,Refundable,9.3,273.6
+R0521,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Executive,34.1,2,Double,Courtyard,Half board,Non-refundable,9.7,371.76
+R0522,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Family,47.0,2,Double,Mountain,Breakfast,Non-refundable,9.5,425.77
+R0523,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Deluxe,33.3,1,Queen,Pool,Half board,Refundable,9.6,360.33
+R0524,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Family,49.2,4,Twin,Garden,Breakfast,Non-refundable,9.3,406.01
+R0525,H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,5,Junior Suite,44.7,2,Queen,Pool,Room only,Non-refundable,9.4,487.29
+R0526,H042,Quillhaven Hotel,Lisbon,Portugal,5,Family,38.8,4,Twin,Courtyard,Room only,Non-refundable,8.8,507.54
+R0527,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,23.9,1,Double,Garden,Full board,Refundable,8.7,344.17
+R0528,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,21.6,1,Double,Courtyard,Half board,Refundable,8.6,323.91
+R0529,H042,Quillhaven Hotel,Lisbon,Portugal,5,Superior,23.3,2,Twin,City,Room only,Non-refundable,8.6,361.47
+R0530,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,18.7,1,Queen,Sea,Half board,Refundable,8.7,358.03
+R0531,H042,Quillhaven Hotel,Lisbon,Portugal,5,Executive,36.8,1,King,Courtyard,All inclusive,Non-refundable,8.6,570.33
+R0532,H042,Quillhaven Hotel,Lisbon,Portugal,5,Family,39.8,2,Double,Pool,Room only,Non-refundable,8.5,551.36
+R0533,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,25.2,1,Queen,Garden,Room only,Refundable,8.7,355.62
+R0534,H042,Quillhaven Hotel,Lisbon,Portugal,5,Suite,52.7,3,Queen,Sea,Breakfast,Refundable,8.9,963.93
+R0535,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,17.7,2,Twin,City,Breakfast,Non-refundable,8.9,289.55
+R0536,H042,Quillhaven Hotel,Lisbon,Portugal,5,Standard,17.7,1,Double,Pool,Breakfast,Non-refundable,9.0,309.82
+R0537,H042,Quillhaven Hotel,Lisbon,Portugal,5,Deluxe,26.8,1,Queen,Sea,Room only,Refundable,8.9,501.1
+R0538,H043,Lumeska House,Lisbon,Portugal,5,Deluxe,28.6,1,King,Courtyard,Half board,Non-refundable,8.0,341.62
+R0539,H043,Lumeska House,Lisbon,Portugal,5,Deluxe,25.4,1,Queen,Courtyard,Breakfast,Refundable,7.7,314.58
+R0540,H043,Lumeska House,Lisbon,Portugal,5,Junior Suite,45.6,2,Queen,Pool,Breakfast,Refundable,7.7,560.37
+R0541,H043,Lumeska House,Lisbon,Portugal,5,Superior,25.3,1,King,Courtyard,Room only,Non-refundable,7.9,297.69
+R0542,H043,Lumeska House,Lisbon,Portugal,5,Executive,37.0,2,Double,Courtyard,Breakfast,Non-refundable,7.9,447.64
+R0543,H043,Lumeska House,Lisbon,Portugal,5,Family,44.1,4,Twin,Garden,Room only,Refundable,8.0,428.84
+R0544,H043,Lumeska House,Lisbon,Portugal,5,Superior,24.7,2,Twin,Courtyard,Room only,Non-refundable,8.1,293.15
+R0545,H043,Lumeska House,Lisbon,Portugal,5,Family,31.6,2,Queen,Pool,Room only,Non-refundable,8.1,377.81
+R0546,H043,Lumeska House,Lisbon,Portugal,5,Junior Suite,40.5,1,King,Pool,Room only,Non-refundable,8.0,511.74
+R0547,H043,Lumeska House,Lisbon,Portugal,5,Superior,22.4,1,Queen,City,Room only,Non-refundable,7.9,275.73
+R0548,H043,Lumeska House,Lisbon,Portugal,5,Standard,26.5,1,Double,City,Breakfast,Non-refundable,7.9,286.93
+R0549,H043,Lumeska House,Lisbon,Portugal,5,Family,39.3,3,Twin,Sea,Room only,Non-refundable,7.8,479.71
+R0550,H043,Lumeska House,Lisbon,Portugal,5,Junior Suite,39.3,2,Queen,City,Breakfast,Refundable,8.0,467.57
+R0551,H044,Marrowby Residence,Heraklion,Greece,4,Executive,32.4,2,Double,City,Room only,Refundable,7.9,191.93
+R0552,H044,Marrowby Residence,Heraklion,Greece,4,Studio,35.6,1,Double,Garden,Breakfast,Non-refundable,7.7,171.41
+R0553,H044,Marrowby Residence,Heraklion,Greece,4,Junior Suite,44.3,2,Queen,Sea,Breakfast,Refundable,8.0,290.99
+R0554,H044,Marrowby Residence,Heraklion,Greece,4,Superior,24.8,1,King,Garden,Breakfast,Refundable,7.8,139.17
+R0555,H044,Marrowby Residence,Heraklion,Greece,4,Deluxe,27.8,1,King,Mountain,Room only,Non-refundable,7.7,171.24
+R0556,H044,Marrowby Residence,Heraklion,Greece,4,Deluxe,32.0,2,Queen,Sea,Room only,Non-refundable,7.8,210.43
+R0557,H044,Marrowby Residence,Heraklion,Greece,4,Executive,35.0,1,King,Sea,Room only,Refundable,7.7,243.9
+R0558,H044,Marrowby Residence,Heraklion,Greece,4,Executive,30.5,1,King,Garden,Room only,Refundable,7.8,183.65
+R0559,H044,Marrowby Residence,Heraklion,Greece,4,Superior,25.1,1,King,Pool,All inclusive,Non-refundable,8.1,150.06
+R0560,H044,Marrowby Residence,Heraklion,Greece,4,Deluxe,37.9,2,Queen,City,Room only,Refundable,7.9,198.96
+R0561,H044,Marrowby Residence,Heraklion,Greece,4,Standard,23.6,1,Queen,Mountain,Room only,Refundable,7.9,136.52
+R0562,H044,Marrowby Residence,Heraklion,Greece,4,Deluxe,26.9,1,King,Courtyard,Room only,Refundable,8.0,154.96
+R0563,H044,Marrowby Residence,Heraklion,Greece,4,Standard,20.9,1,Double,City,Room only,Refundable,7.7,117.6
+R0564,H044,Marrowby Residence,Heraklion,Greece,4,Standard,21.1,2,Twin,City,All inclusive,Non-refundable,7.9,118.25
+R0565,H044,Marrowby Residence,Heraklion,Greece,4,Standard,19.6,1,Queen,City,Room only,Refundable,8.2,113.36
+R0566,H044,Marrowby Residence,Heraklion,Greece,4,Superior,22.2,1,Queen,Courtyard,Breakfast,Non-refundable,8.2,129.84
+R0567,H045,Solmira Suites,Heraklion,Greece,5,Deluxe,27.4,1,King,Pool,Room only,Refundable,8.1,535.81
+R0568,H045,Solmira Suites,Heraklion,Greece,5,Superior,22.1,1,Queen,Mountain,Room only,Refundable,8.3,446.14
+R0569,H045,Solmira Suites,Heraklion,Greece,5,Superior,25.4,1,King,City,Breakfast,Refundable,8.1,450.86
+R0570,H045,Solmira Suites,Heraklion,Greece,5,Superior,30.8,1,King,Sea,All inclusive,Non-refundable,8.2,615.18
+R0571,H045,Solmira Suites,Heraklion,Greece,5,Deluxe,36.8,1,Queen,Courtyard,Breakfast,Non-refundable,8.1,620.73
+R0572,H045,Solmira Suites,Heraklion,Greece,5,Standard,20.3,2,Twin,Garden,Half board,Refundable,8.4,368.95
+R0573,H045,Solmira Suites,Heraklion,Greece,5,Deluxe,34.8,2,Queen,City,All inclusive,Refundable,8.2,595.2
+R0574,H045,Solmira Suites,Heraklion,Greece,5,Superior,23.2,2,Twin,Pool,Breakfast,Non-refundable,8.3,455.48
+R0575,H045,Solmira Suites,Heraklion,Greece,5,Deluxe,30.8,1,Queen,Sea,Half board,Refundable,8.1,652.98
+R0576,H045,Solmira Suites,Heraklion,Greece,5,Superior,29.6,2,Twin,Mountain,Breakfast,Refundable,8.0,538.83
+R0577,H045,Solmira Suites,Heraklion,Greece,5,Executive,36.0,1,King,City,Breakfast,Refundable,8.3,662.34
+R0578,H045,Solmira Suites,Heraklion,Greece,5,Family,36.2,3,Twin,Courtyard,All inclusive,Refundable,8.1,575.51
+R0579,H045,Solmira Suites,Heraklion,Greece,5,Standard,18.0,2,Twin,City,Half board,Non-refundable,8.0,345.03
+R0580,H045,Solmira Suites,Heraklion,Greece,5,Standard,19.6,1,Double,Courtyard,Breakfast,Non-refundable,8.1,361.67
+R0581,H045,Solmira Suites,Heraklion,Greece,5,Superior,27.9,2,Twin,Courtyard,Room only,Non-refundable,8.2,479.47
+R0582,H046,Corvane Suites,Milan,Italy,5,Family,48.3,4,Twin,Garden,Room only,Non-refundable,9.7,378.85
+R0583,H046,Corvane Suites,Milan,Italy,5,Deluxe,35.0,1,Queen,Garden,Breakfast,Non-refundable,9.6,329.98
+R0584,H046,Corvane Suites,Milan,Italy,5,Deluxe,37.4,1,King,Pool,Full board,Refundable,9.5,371.17
+R0585,H046,Corvane Suites,Milan,Italy,5,Standard,21.7,1,Queen,Courtyard,Half board,Non-refundable,9.8,211.71
+R0586,H046,Corvane Suites,Milan,Italy,5,Executive,34.0,1,King,City,Breakfast,Refundable,9.7,350.29
+R0587,H046,Corvane Suites,Milan,Italy,5,Studio,35.6,1,Double,City,Breakfast,Refundable,9.7,301.89
+R0588,H046,Corvane Suites,Milan,Italy,5,Superior,25.7,1,King,Garden,Room only,Non-refundable,9.8,250.78
+R0589,H046,Corvane Suites,Milan,Italy,5,Superior,23.0,1,Queen,Garden,Breakfast,Refundable,9.8,233.73
+R0590,H046,Corvane Suites,Milan,Italy,5,Standard,26.0,2,Twin,City,Breakfast,Refundable,9.7,236.41
+R0591,H046,Corvane Suites,Milan,Italy,5,Superior,30.3,1,Queen,Garden,Breakfast,Refundable,9.7,279.84
+R0592,H046,Corvane Suites,Milan,Italy,5,Superior,26.4,2,Twin,Pool,All inclusive,Non-refundable,9.3,273.07
+R0593,H046,Corvane Suites,Milan,Italy,5,Superior,29.5,2,Twin,City,Breakfast,Non-refundable,9.7,274.79
+R0594,H046,Corvane Suites,Milan,Italy,5,Junior Suite,47.3,2,Queen,Courtyard,Breakfast,Refundable,9.7,449.37
+R0595,H046,Corvane Suites,Milan,Italy,5,Studio,26.6,1,Queen,Courtyard,Room only,Refundable,9.8,250.72
+R0596,H046,Corvane Suites,Milan,Italy,5,Family,41.0,2,Queen,Pool,Room only,Refundable,9.8,365.9
+R0597,H046,Corvane Suites,Milan,Italy,5,Junior Suite,38.0,2,Queen,Courtyard,Room only,Non-refundable,9.4,380.26
+R0598,H046,Corvane Suites,Milan,Italy,5,Executive,38.4,1,King,Courtyard,Room only,Refundable,9.6,384.04
+R0599,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,23.7,1,Double,Pool,Breakfast,Refundable,7.7,80.72
+R0600,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,23.5,2,Twin,City,All inclusive,Non-refundable,7.9,75.05
+R0601,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,22.1,2,Twin,Garden,All inclusive,Refundable,8.0,72.33
+R0602,H047,Quillhaven Residence,Heraklion,Greece,3,Family,31.3,4,Twin,Garden,Breakfast,Non-refundable,7.8,99.01
+R0603,H047,Quillhaven Residence,Heraklion,Greece,3,Executive,39.0,2,Double,Sea,Breakfast,Refundable,8.1,157.62
+R0604,H047,Quillhaven Residence,Heraklion,Greece,3,Superior,30.3,1,Queen,City,Room only,Non-refundable,7.7,94.58
+R0605,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,18.1,2,Twin,Courtyard,Half board,Refundable,7.9,64.57
+R0606,H047,Quillhaven Residence,Heraklion,Greece,3,Deluxe,37.4,2,Queen,Garden,All inclusive,Non-refundable,7.9,117.24
+R0607,H047,Quillhaven Residence,Heraklion,Greece,3,Studio,35.3,2,Twin,Courtyard,Breakfast,Non-refundable,7.9,101.45
+R0608,H047,Quillhaven Residence,Heraklion,Greece,3,Family,50.0,3,Twin,Pool,Half board,Non-refundable,7.7,140.11
+R0609,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,20.5,1,Queen,Mountain,Room only,Non-refundable,7.8,74.76
+R0610,H047,Quillhaven Residence,Heraklion,Greece,3,Superior,27.4,1,King,City,Full board,Refundable,7.7,88.39
+R0611,H047,Quillhaven Residence,Heraklion,Greece,3,Standard,26.9,1,Queen,Courtyard,Room only,Refundable,7.7,81.65
+R0612,H047,Quillhaven Residence,Heraklion,Greece,3,Deluxe,35.5,1,Queen,Pool,Breakfast,Refundable,7.9,120.61
+R0613,H047,Quillhaven Residence,Heraklion,Greece,3,Executive,34.6,1,King,Sea,All inclusive,Refundable,7.8,143.93
+R0614,H048,Ambrelle House,Malaga,Spain,3,Deluxe,29.5,1,King,Sea,Breakfast,Refundable,7.2,137.72
+R0615,H048,Ambrelle House,Malaga,Spain,3,Superior,29.8,1,King,Garden,Breakfast,Non-refundable,7.1,109.03
+R0616,H048,Ambrelle House,Malaga,Spain,3,Studio,31.0,1,Queen,Courtyard,Breakfast,Non-refundable,6.9,108.66
+R0617,H048,Ambrelle House,Malaga,Spain,3,Standard,22.1,1,Queen,Garden,Breakfast,Non-refundable,7.2,84.33
+R0618,H048,Ambrelle House,Malaga,Spain,3,Standard,26.3,1,Double,Garden,Breakfast,Non-refundable,7.2,93.84
+R0619,H048,Ambrelle House,Malaga,Spain,3,Standard,16.3,1,Double,Sea,Half board,Refundable,6.9,85.45
+R0620,H048,Ambrelle House,Malaga,Spain,3,Family,49.0,4,Twin,Mountain,Full board,Refundable,7.1,162.74
+R0621,H048,Ambrelle House,Malaga,Spain,3,Standard,16.8,1,Queen,Sea,Room only,Non-refundable,6.8,86.81
+R0622,H048,Ambrelle House,Malaga,Spain,3,Suite,59.6,2,King,Sea,Breakfast,Refundable,7.0,263.2
+R0623,H048,Ambrelle House,Malaga,Spain,3,Executive,41.7,1,King,Mountain,Room only,Refundable,7.0,174.22
+R0624,H049,Ostrava Lane Residence,Malaga,Spain,3,Standard,20.8,1,Double,Garden,Room only,Refundable,6.9,86.94
+R0625,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,27.2,1,Queen,Sea,Room only,Non-refundable,7.2,138.91
+R0626,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,29.2,1,King,Garden,Breakfast,Non-refundable,7.2,121.69
+R0627,H049,Ostrava Lane Residence,Malaga,Spain,3,Superior,21.9,1,King,Sea,Breakfast,Refundable,7.1,114.54
+R0628,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,33.5,1,King,Pool,Breakfast,Refundable,7.1,143.85
+R0629,H049,Ostrava Lane Residence,Malaga,Spain,3,Standard,24.6,1,Queen,Sea,Breakfast,Refundable,7.0,115.34
+R0630,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,32.7,1,Queen,Mountain,Breakfast,Non-refundable,7.1,142.63
+R0631,H049,Ostrava Lane Residence,Malaga,Spain,3,Standard,16.0,1,Queen,Courtyard,Room only,Refundable,7.0,75.33
+R0632,H049,Ostrava Lane Residence,Malaga,Spain,3,Standard,22.5,1,Double,Pool,Room only,Refundable,7.0,97.42
+R0633,H049,Ostrava Lane Residence,Malaga,Spain,3,Standard,19.4,1,Queen,Mountain,Half board,Refundable,7.4,90.24
+R0634,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,35.8,1,Queen,Garden,Room only,Refundable,7.1,141.26
+R0635,H049,Ostrava Lane Residence,Malaga,Spain,3,Superior,30.5,1,King,Mountain,Room only,Refundable,7.1,127.78
+R0636,H049,Ostrava Lane Residence,Malaga,Spain,3,Deluxe,32.2,2,Queen,City,Half board,Non-refundable,7.2,130.59
+R0637,H049,Ostrava Lane Residence,Malaga,Spain,3,Executive,35.4,1,King,Pool,Room only,Refundable,7.0,162.6
+R0638,H049,Ostrava Lane Residence,Malaga,Spain,3,Studio,31.3,1,Double,Pool,Room only,Non-refundable,7.2,124.95
+R0639,H050,Tavenor Hotel,Madrid,Spain,4,Standard,23.2,1,Double,Courtyard,Room only,Non-refundable,8.0,156.07
+R0640,H050,Tavenor Hotel,Madrid,Spain,4,Executive,28.6,2,Double,Courtyard,Breakfast,Refundable,8.3,218.78
+R0641,H050,Tavenor Hotel,Madrid,Spain,4,Studio,39.6,1,Double,Garden,Breakfast,Non-refundable,7.9,229.95
+R0642,H050,Tavenor Hotel,Madrid,Spain,4,Studio,29.2,1,Double,Garden,Room only,Refundable,8.0,188.06
+R0643,H050,Tavenor Hotel,Madrid,Spain,4,Deluxe,36.1,2,Queen,City,Room only,Refundable,8.2,239.23
+R0644,H050,Tavenor Hotel,Madrid,Spain,4,Executive,34.4,2,Double,City,Breakfast,Refundable,8.3,250.3
+R0645,H050,Tavenor Hotel,Madrid,Spain,4,Family,36.4,2,Queen,Courtyard,Breakfast,Non-refundable,7.8,225.75
+R0646,H050,Tavenor Hotel,Madrid,Spain,4,Standard,19.3,2,Twin,Pool,Room only,Non-refundable,7.9,150.02
+R0647,H050,Tavenor Hotel,Madrid,Spain,4,Standard,20.6,2,Twin,Courtyard,Half board,Non-refundable,8.2,145.49
+R0648,H050,Tavenor Hotel,Madrid,Spain,4,Family,43.6,2,Double,Courtyard,Breakfast,Non-refundable,7.8,251.53
+R0649,H050,Tavenor Hotel,Madrid,Spain,4,Executive,34.7,1,King,Pool,Room only,Non-refundable,8.1,269.56
+R0650,H050,Tavenor Hotel,Madrid,Spain,4,Superior,20.6,2,Twin,City,All inclusive,Refundable,7.9,154.82
+R0651,H050,Tavenor Hotel,Madrid,Spain,4,Superior,31.8,1,Queen,City,Breakfast,Refundable,7.9,204.93
+R0652,H050,Tavenor Hotel,Madrid,Spain,4,Executive,28.0,1,King,Garden,Room only,Non-refundable,8.0,215.52
+R0653,H050,Tavenor Hotel,Madrid,Spain,4,Family,30.5,4,Twin,Garden,All inclusive,Refundable,8.0,204.64
+R0654,H050,Tavenor Hotel,Madrid,Spain,4,Studio,27.4,2,Twin,Pool,Half board,Refundable,8.0,193.47
+R0655,H051,Corvane House,Nice,France,5,Deluxe,28.9,1,King,Mountain,Room only,Refundable,8.3,405.17
+R0656,H051,Corvane House,Nice,France,5,Standard,25.0,1,Queen,City,Breakfast,Refundable,8.5,301.52
+R0657,H051,Corvane House,Nice,France,5,Family,47.0,4,Twin,Mountain,Breakfast,Non-refundable,8.4,525.56
+R0658,H051,Corvane House,Nice,France,5,Junior Suite,45.9,1,King,Mountain,Room only,Refundable,8.3,619.7
+R0659,H051,Corvane House,Nice,France,5,Standard,18.3,1,Double,Mountain,Breakfast,Refundable,8.3,271.32
+R0660,H051,Corvane House,Nice,France,5,Superior,27.5,2,Twin,Mountain,All inclusive,Non-refundable,8.4,370.09
+R0661,H051,Corvane House,Nice,France,5,Superior,30.3,1,King,Garden,Room only,Non-refundable,8.7,365.8
+R0662,H051,Corvane House,Nice,France,5,Superior,28.1,1,King,Pool,Room only,Refundable,8.4,371.96
+R0663,H051,Corvane House,Nice,France,5,Deluxe,30.8,1,Queen,Courtyard,Room only,Non-refundable,8.4,392.65
+R0664,H051,Corvane House,Nice,France,5,Junior Suite,36.9,2,Queen,Courtyard,Half board,Refundable,8.5,486.37
+R0665,H051,Corvane House,Nice,France,5,Superior,23.3,1,Queen,Pool,Room only,Refundable,8.5,329.56
+R0666,H051,Corvane House,Nice,France,5,Standard,19.7,1,Double,Sea,Room only,Refundable,8.2,314.08
+R0667,H051,Corvane House,Nice,France,5,Standard,21.2,2,Twin,City,Room only,Non-refundable,8.6,272.99
+R0668,H051,Corvane House,Nice,France,5,Standard,19.4,1,Queen,Pool,Half board,Non-refundable,8.5,277.64
+R0669,H052,Quillhaven House,Milan,Italy,3,Superior,30.4,1,Queen,Garden,Room only,Refundable,7.6,121.36
+R0670,H052,Quillhaven House,Milan,Italy,3,Executive,40.8,2,Double,Garden,Room only,Refundable,7.8,174.14
+R0671,H052,Quillhaven House,Milan,Italy,3,Studio,30.1,1,Double,Garden,Room only,Refundable,7.6,117.1
+R0672,H052,Quillhaven House,Milan,Italy,3,Standard,19.1,1,Queen,City,Room only,Refundable,7.8,85.15
+R0673,H052,Quillhaven House,Milan,Italy,3,Standard,25.6,2,Twin,Pool,Room only,Non-refundable,8.0,108.39
+R0674,H052,Quillhaven House,Milan,Italy,3,Suite,60.9,3,Queen,City,Breakfast,Non-refundable,7.8,243.53
+R0675,H052,Quillhaven House,Milan,Italy,3,Deluxe,28.2,1,King,Garden,Half board,Refundable,7.9,122.05
+R0676,H052,Quillhaven House,Milan,Italy,3,Superior,25.7,1,King,City,Half board,Non-refundable,8.0,108.52
+R0677,H052,Quillhaven House,Milan,Italy,3,Superior,24.5,2,Twin,Garden,Room only,Refundable,7.8,105.24
+R0678,H052,Quillhaven House,Milan,Italy,3,Standard,19.8,1,Double,Garden,Room only,Non-refundable,7.7,86.89
+R0679,H052,Quillhaven House,Milan,Italy,3,Deluxe,27.5,2,Queen,Courtyard,Breakfast,Refundable,7.7,119.92
+R0680,H052,Quillhaven House,Milan,Italy,3,Deluxe,32.1,1,Queen,Pool,Breakfast,Refundable,7.6,143.32
+R0681,H052,Quillhaven House,Milan,Italy,3,Studio,28.9,1,Queen,City,Breakfast,Refundable,7.7,114.15
+R0682,H052,Quillhaven House,Milan,Italy,3,Superior,22.8,2,Twin,Courtyard,Breakfast,Non-refundable,7.6,100.59
+R0683,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,23.0,2,Twin,Garden,Room only,Non-refundable,8.0,119.28
+R0684,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,16.4,2,Twin,Pool,Breakfast,Non-refundable,8.0,105.56
+R0685,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,21.8,1,Double,Garden,Breakfast,Non-refundable,8.0,115.53
+R0686,H053,Quillhaven Inn,Barcelona,Spain,4,Superior,31.9,2,Twin,City,All inclusive,Refundable,8.1,157.8
+R0687,H053,Quillhaven Inn,Barcelona,Spain,4,Junior Suite,43.6,1,King,Pool,Room only,Non-refundable,7.9,245.67
+R0688,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,23.8,1,Double,Courtyard,Breakfast,Refundable,8.0,121.78
+R0689,H053,Quillhaven Inn,Barcelona,Spain,4,Superior,32.0,1,King,Sea,Breakfast,Non-refundable,8.4,189.77
+R0690,H053,Quillhaven Inn,Barcelona,Spain,4,Superior,31.5,2,Twin,Garden,Room only,Refundable,7.9,156.42
+R0691,H053,Quillhaven Inn,Barcelona,Spain,4,Studio,36.4,1,Double,Pool,Room only,Refundable,8.0,178.44
+R0692,H053,Quillhaven Inn,Barcelona,Spain,4,Studio,35.9,1,Queen,Pool,Breakfast,Refundable,8.1,176.79
+R0693,H053,Quillhaven Inn,Barcelona,Spain,4,Deluxe,33.9,2,Queen,Pool,All inclusive,Refundable,8.1,187.64
+R0694,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,21.5,1,Queen,Pool,Breakfast,Non-refundable,8.1,122.62
+R0695,H053,Quillhaven Inn,Barcelona,Spain,4,Executive,37.9,2,Double,Pool,Breakfast,Refundable,8.2,221.4
+R0696,H053,Quillhaven Inn,Barcelona,Spain,4,Family,48.2,2,Queen,Pool,Room only,Non-refundable,8.3,220.32
+R0697,H053,Quillhaven Inn,Barcelona,Spain,4,Superior,29.9,1,King,City,Room only,Refundable,8.0,150.92
+R0698,H053,Quillhaven Inn,Barcelona,Spain,4,Studio,31.4,1,Double,Garden,Breakfast,Refundable,7.9,151.3
+R0699,H053,Quillhaven Inn,Barcelona,Spain,4,Standard,23.2,2,Twin,City,Half board,Refundable,7.8,119.91
+R0700,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Standard,17.0,1,Queen,City,Breakfast,Non-refundable,8.0,269.53
+R0701,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Superior,26.1,1,King,City,Room only,Non-refundable,8.2,369.61
+R0702,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Standard,19.2,1,Queen,Garden,Breakfast,Non-refundable,8.2,287.97
+R0703,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Superior,28.4,1,Queen,City,Breakfast,Refundable,7.9,390.81
+R0704,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Executive,33.4,2,Double,Courtyard,Room only,Refundable,8.3,504.4
+R0705,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Superior,30.3,2,Twin,City,Room only,Non-refundable,8.1,408.32
+R0706,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Suite,56.3,3,Queen,Courtyard,Breakfast,Refundable,8.2,789.12
+R0707,H054,Quillhaven Grand Hotel,Berlin,Germany,5,Deluxe,27.9,1,King,Courtyard,Full board,Non-refundable,8.3,408.48
+R0708,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Superior,22.2,1,King,Courtyard,Breakfast,Refundable,8.5,296.09
+R0709,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Standard,23.5,2,Twin,City,Room only,Refundable,8.5,287.51
+R0710,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Junior Suite,40.5,1,King,Courtyard,Breakfast,Non-refundable,8.5,516.41
+R0711,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Superior,24.7,2,Twin,City,Room only,Non-refundable,8.7,316.53
+R0712,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Superior,22.6,2,Twin,Garden,Breakfast,Refundable,8.5,299.36
+R0713,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Executive,39.0,1,King,Garden,Breakfast,Refundable,8.2,503.21
+R0714,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Family,42.6,4,Twin,City,Half board,Refundable,8.4,453.24
+R0715,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Suite,67.7,2,King,Courtyard,Breakfast,Non-refundable,8.5,770.82
+R0716,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Executive,31.2,1,King,Pool,Room only,Non-refundable,8.4,455.55
+R0717,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Superior,20.4,2,Twin,Pool,Breakfast,Refundable,8.5,301.06
+R0718,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Studio,33.7,1,Double,Garden,Breakfast,Refundable,8.4,376.9
+R0719,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Junior Suite,50.5,2,Queen,City,Room only,Refundable,8.6,612.64
+R0720,H055,Tavenor Boutique Hotel,Vienna,Austria,5,Deluxe,29.6,1,Queen,Pool,Room only,Non-refundable,8.6,404.45
+R0721,H056,Marrowby House,Heraklion,Greece,3,Standard,20.8,1,Double,Courtyard,Breakfast,Non-refundable,7.1,85.7
+R0722,H056,Marrowby House,Heraklion,Greece,3,Standard,21.8,1,Queen,City,Breakfast,Refundable,7.0,88.08
+R0723,H056,Marrowby House,Heraklion,Greece,3,Deluxe,31.3,1,King,Pool,Breakfast,Non-refundable,6.8,134.92
+R0724,H056,Marrowby House,Heraklion,Greece,3,Studio,34.4,1,Double,Garden,Breakfast,Refundable,7.2,122.43
+R0725,H056,Marrowby House,Heraklion,Greece,3,Deluxe,25.3,1,Queen,City,Half board,Refundable,7.2,108.56
+R0726,H056,Marrowby House,Heraklion,Greece,3,Executive,30.8,1,King,Pool,Room only,Non-refundable,7.2,144.62
+R0727,H056,Marrowby House,Heraklion,Greece,3,Superior,21.8,1,King,Garden,Breakfast,Refundable,6.9,93.83
+R0728,H056,Marrowby House,Heraklion,Greece,3,Standard,25.1,1,Double,Mountain,All inclusive,Refundable,7.2,103.62
+R0729,H056,Marrowby House,Heraklion,Greece,3,Deluxe,26.6,1,King,Courtyard,Room only,Refundable,7.2,112.36
+R0730,H056,Marrowby House,Heraklion,Greece,3,Executive,28.8,2,Double,Courtyard,Room only,Refundable,7.1,128.79
+R0731,H056,Marrowby House,Heraklion,Greece,3,Junior Suite,43.7,1,King,Mountain,Breakfast,Refundable,7.1,189.38
+R0732,H056,Marrowby House,Heraklion,Greece,3,Superior,24.1,2,Twin,Garden,Breakfast,Non-refundable,7.3,99.86
+R0733,H056,Marrowby House,Heraklion,Greece,3,Superior,20.6,2,Twin,Mountain,Breakfast,Non-refundable,7.1,97.94
+R0734,H056,Marrowby House,Heraklion,Greece,3,Junior Suite,39.9,2,Queen,Sea,Half board,Refundable,7.3,196.36
+R0735,H057,Velorin Residence,Munich,Germany,4,Suite,68.6,1,King,Courtyard,Breakfast,Non-refundable,8.1,411.54
+R0736,H057,Velorin Residence,Munich,Germany,4,Deluxe,28.8,2,Queen,City,Breakfast,Non-refundable,7.7,196.5
+R0737,H057,Velorin Residence,Munich,Germany,4,Standard,19.2,2,Twin,Pool,Half board,Refundable,7.7,144.94
+R0738,H057,Velorin Residence,Munich,Germany,4,Family,48.7,2,Queen,City,All inclusive,Non-refundable,7.9,261.41
+R0739,H057,Velorin Residence,Munich,Germany,4,Standard,21.6,1,Queen,Courtyard,Room only,Refundable,7.8,144.91
+R0740,H057,Velorin Residence,Munich,Germany,4,Deluxe,25.5,1,Queen,Pool,Room only,Non-refundable,7.8,193.18
+R0741,H057,Velorin Residence,Munich,Germany,4,Superior,22.1,2,Twin,Garden,Breakfast,Non-refundable,7.9,156.51
+R0742,H057,Velorin Residence,Munich,Germany,4,Standard,16.4,1,Queen,Garden,Half board,Non-refundable,8.0,124.42
+R0743,H057,Velorin Residence,Munich,Germany,4,Superior,31.2,1,Queen,Garden,Half board,Non-refundable,7.5,195.97
+R0744,H057,Velorin Residence,Munich,Germany,4,Junior Suite,39.7,1,King,Courtyard,Room only,Refundable,8.0,269.66
+R0745,H057,Velorin Residence,Munich,Germany,4,Standard,16.0,2,Twin,Garden,Breakfast,Refundable,7.8,122.84
+R0746,H057,Velorin Residence,Munich,Germany,4,Suite,82.8,2,King,City,Breakfast,Non-refundable,7.6,458.13
+R0747,H058,Ostrava Lane Inn,Rome,Italy,4,Family,32.5,3,Twin,Courtyard,Breakfast,Non-refundable,8.3,271.3
+R0748,H058,Ostrava Lane Inn,Rome,Italy,4,Standard,17.9,1,Double,Courtyard,Room only,Refundable,8.1,172.3
+R0749,H058,Ostrava Lane Inn,Rome,Italy,4,Deluxe,33.6,1,King,Pool,Room only,Non-refundable,8.2,310.79
+R0750,H058,Ostrava Lane Inn,Rome,Italy,4,Studio,25.3,1,Double,Pool,Full board,Refundable,8.2,236.24
+R0751,H058,Ostrava Lane Inn,Rome,Italy,4,Executive,29.7,2,Double,City,Full board,Non-refundable,8.1,287.91
+R0752,H058,Ostrava Lane Inn,Rome,Italy,4,Superior,29.0,1,King,City,Room only,Refundable,8.0,246.46
+R0753,H058,Ostrava Lane Inn,Rome,Italy,4,Deluxe,27.2,1,Queen,Pool,Room only,Non-refundable,8.3,267.01
+R0754,H058,Ostrava Lane Inn,Rome,Italy,4,Deluxe,26.3,1,King,Garden,Breakfast,Refundable,8.1,243.79
+R0755,H058,Ostrava Lane Inn,Rome,Italy,4,Standard,18.1,1,Double,City,Half board,Non-refundable,8.2,173.34
+R0756,H058,Ostrava Lane Inn,Rome,Italy,4,Superior,28.5,1,Queen,Pool,Room only,Refundable,8.2,260.65
+R0757,H058,Ostrava Lane Inn,Rome,Italy,4,Deluxe,26.8,1,Queen,Courtyard,Room only,Refundable,7.9,246.98
+R0758,H058,Ostrava Lane Inn,Rome,Italy,4,Executive,35.1,1,King,Garden,Room only,Non-refundable,8.3,325.49
+R0759,H058,Ostrava Lane Inn,Rome,Italy,4,Deluxe,30.5,2,Queen,Pool,Breakfast,Refundable,8.2,289.58
+R0760,H059,Ostrava Lane House,Tel Aviv,Israel,4,Junior Suite,41.3,1,King,City,Room only,Non-refundable,7.9,266.17
+R0761,H059,Ostrava Lane House,Tel Aviv,Israel,4,Deluxe,37.4,1,Queen,Sea,Half board,Non-refundable,7.9,273.73
+R0762,H059,Ostrava Lane House,Tel Aviv,Israel,4,Family,41.5,2,Double,Courtyard,Room only,Non-refundable,8.0,226.53
+R0763,H059,Ostrava Lane House,Tel Aviv,Israel,4,Superior,31.8,1,Queen,Garden,Room only,Refundable,7.9,190.25
+R0764,H059,Ostrava Lane House,Tel Aviv,Israel,4,Deluxe,29.0,1,Queen,Courtyard,Room only,Refundable,8.2,189.19
+R0765,H059,Ostrava Lane House,Tel Aviv,Israel,4,Executive,38.7,2,Double,Pool,All inclusive,Refundable,7.9,271.83
+R0766,H059,Ostrava Lane House,Tel Aviv,Israel,4,Standard,22.1,1,Double,Courtyard,Breakfast,Refundable,7.9,140.73
+R0767,H059,Ostrava Lane House,Tel Aviv,Israel,4,Executive,42.0,2,Double,Garden,Room only,Refundable,8.0,270.7
+R0768,H059,Ostrava Lane House,Tel Aviv,Israel,4,Superior,24.2,1,Queen,Courtyard,Room only,Refundable,8.0,158.68
+R0769,H060,Tavenor House,London,United Kingdom,5,Superior,23.9,1,King,Garden,Breakfast,Non-refundable,8.8,403.79
+R0770,H060,Tavenor House,London,United Kingdom,5,Standard,17.6,1,Double,Courtyard,All inclusive,Refundable,8.7,317.36
+R0771,H060,Tavenor House,London,United Kingdom,5,Family,44.9,4,Twin,Garden,Room only,Refundable,9.0,609.98
+R0772,H060,Tavenor House,London,United Kingdom,5,Executive,37.3,1,King,Garden,Room only,Refundable,8.8,633.48
+R0773,H060,Tavenor House,London,United Kingdom,5,Studio,33.7,2,Twin,Courtyard,Room only,Non-refundable,9.1,490.94
+R0774,H060,Tavenor House,London,United Kingdom,5,Executive,30.9,1,King,Garden,Half board,Non-refundable,9.0,550.69
+R0775,H060,Tavenor House,London,United Kingdom,5,Junior Suite,50.8,2,Queen,Pool,Breakfast,Refundable,8.8,857.89
+R0776,H060,Tavenor House,London,United Kingdom,5,Executive,29.1,2,Double,Courtyard,Full board,Non-refundable,9.0,527.4
+R0777,H061,Ambrelle Residence,Tel Aviv,Israel,4,Deluxe,35.2,1,King,Sea,Room only,Refundable,9.1,286.14
+R0778,H061,Ambrelle Residence,Tel Aviv,Israel,4,Deluxe,33.5,1,Queen,Courtyard,Room only,Non-refundable,8.9,229.83
+R0779,H061,Ambrelle Residence,Tel Aviv,Israel,4,Studio,28.3,2,Twin,Courtyard,Half board,Refundable,8.4,187.36
+R0780,H061,Ambrelle Residence,Tel Aviv,Israel,4,Family,31.7,2,Queen,City,Breakfast,Non-refundable,8.5,212.24
+R0781,H061,Ambrelle Residence,Tel Aviv,Israel,4,Superior,31.7,1,Queen,Pool,Breakfast,Refundable,8.7,222.26
+R0782,H061,Ambrelle Residence,Tel Aviv,Israel,4,Superior,28.3,1,Queen,City,Breakfast,Refundable,8.6,192.27
+R0783,H061,Ambrelle Residence,Tel Aviv,Israel,4,Standard,22.1,2,Twin,Courtyard,Breakfast,Refundable,8.5,153.99
+R0784,H061,Ambrelle Residence,Tel Aviv,Israel,4,Studio,29.0,1,Queen,Courtyard,Room only,Refundable,8.7,190.22
+R0785,H061,Ambrelle Residence,Tel Aviv,Israel,4,Deluxe,25.4,1,King,Sea,Room only,Refundable,8.6,226.52
+R0786,H062,Zephyrine House,Porto,Portugal,4,Family,30.1,3,Twin,Sea,Breakfast,Non-refundable,7.6,273.51
+R0787,H062,Zephyrine House,Porto,Portugal,4,Junior Suite,45.2,2,Queen,City,Breakfast,Non-refundable,7.7,344.63
+R0788,H062,Zephyrine House,Porto,Portugal,4,Family,31.8,3,Twin,Pool,Room only,Non-refundable,7.7,251.18
+R0789,H062,Zephyrine House,Porto,Portugal,4,Standard,24.9,1,Queen,City,Breakfast,Non-refundable,7.8,182.81
+R0790,H062,Zephyrine House,Porto,Portugal,4,Studio,30.3,2,Twin,Courtyard,Breakfast,Refundable,8.0,215.91
+R0791,H062,Zephyrine House,Porto,Portugal,4,Family,33.5,4,Twin,Sea,Breakfast,Refundable,7.8,289.89
+R0792,H062,Zephyrine House,Porto,Portugal,4,Standard,16.7,1,Queen,Courtyard,Room only,Refundable,7.9,145.4
+R0793,H062,Zephyrine House,Porto,Portugal,4,Executive,28.9,2,Double,Courtyard,Room only,Non-refundable,7.8,247.23
+R0794,H062,Zephyrine House,Porto,Portugal,4,Standard,21.0,1,Queen,Pool,All inclusive,Refundable,7.8,176.57
+R0795,H062,Zephyrine House,Porto,Portugal,4,Superior,24.4,2,Twin,City,Full board,Non-refundable,7.7,192.73
+R0796,H062,Zephyrine House,Porto,Portugal,4,Superior,29.0,1,King,Pool,Breakfast,Refundable,7.7,230.92
+R0797,H062,Zephyrine House,Porto,Portugal,4,Studio,28.8,1,Queen,Sea,Room only,Refundable,7.7,250.96
+R0798,H062,Zephyrine House,Porto,Portugal,4,Standard,20.4,1,Double,Sea,Breakfast,Refundable,7.7,194.73
+R0799,H062,Zephyrine House,Porto,Portugal,4,Deluxe,29.3,2,Queen,Garden,All inclusive,Refundable,7.6,230.26
+R0800,H062,Zephyrine House,Porto,Portugal,4,Standard,22.3,1,Double,Courtyard,Room only,Refundable,7.6,170.95
+R0801,H062,Zephyrine House,Porto,Portugal,4,Superior,31.0,2,Twin,Sea,Room only,Non-refundable,7.9,271.02
+R0802,H062,Zephyrine House,Porto,Portugal,4,Superior,30.1,1,Queen,Sea,Room only,Non-refundable,7.8,265.6
+R0803,H063,Marrowby Suites,Naples,Italy,4,Superior,27.3,2,Twin,Pool,Room only,Non-refundable,8.0,229.16
+R0804,H063,Marrowby Suites,Naples,Italy,4,Deluxe,32.8,1,King,Courtyard,Room only,Non-refundable,7.7,258.16
+R0805,H063,Marrowby Suites,Naples,Italy,4,Executive,34.4,2,Double,Garden,Room only,Refundable,7.8,290.08
+R0806,H063,Marrowby Suites,Naples,Italy,4,Junior Suite,41.2,2,Queen,City,Room only,Non-refundable,8.1,331.68
+R0807,H063,Marrowby Suites,Naples,Italy,4,Deluxe,36.2,2,Queen,Garden,Room only,Non-refundable,7.8,277.83
+R0808,H063,Marrowby Suites,Naples,Italy,4,Studio,36.3,1,Double,Sea,Breakfast,Refundable,7.8,301.31
+R0809,H063,Marrowby Suites,Naples,Italy,4,Family,49.0,2,Queen,Courtyard,Room only,Refundable,8.1,313.91
+R0810,H063,Marrowby Suites,Naples,Italy,4,Junior Suite,42.0,1,King,Courtyard,Breakfast,Refundable,8.1,336.56
+R0811,H063,Marrowby Suites,Naples,Italy,4,Junior Suite,50.5,2,Queen,Courtyard,Breakfast,Refundable,7.8,388.42
+R0812,H063,Marrowby Suites,Naples,Italy,4,Deluxe,34.2,1,Queen,City,Breakfast,Refundable,7.9,266.26
+R0813,H063,Marrowby Suites,Naples,Italy,4,Executive,31.2,1,King,Pool,Half board,Non-refundable,7.8,288.82
+R0814,H063,Marrowby Suites,Naples,Italy,4,Deluxe,29.1,1,Queen,Courtyard,Breakfast,Refundable,7.9,236.76
+R0815,H063,Marrowby Suites,Naples,Italy,4,Family,45.4,2,Queen,City,Room only,Refundable,7.8,298.97
+R0816,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,17.2,2,Twin,Garden,Room only,Non-refundable,6.6,74.13
+R0817,H064,Solmira Boutique Hotel,Madrid,Spain,3,Deluxe,30.1,2,Queen,City,Half board,Refundable,6.4,117.84
+R0818,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,20.8,1,Queen,Garden,Full board,Refundable,6.8,82.38
+R0819,H064,Solmira Boutique Hotel,Madrid,Spain,3,Superior,23.5,1,Queen,Courtyard,Full board,Non-refundable,6.6,94.48
+R0820,H064,Solmira Boutique Hotel,Madrid,Spain,3,Family,38.4,2,Queen,Pool,Breakfast,Refundable,6.5,140.33
+R0821,H064,Solmira Boutique Hotel,Madrid,Spain,3,Executive,31.6,1,King,Pool,Breakfast,Non-refundable,6.5,141.63
+R0822,H064,Solmira Boutique Hotel,Madrid,Spain,3,Studio,30.4,2,Twin,Pool,Breakfast,Non-refundable,6.7,116.22
+R0823,H064,Solmira Boutique Hotel,Madrid,Spain,3,Deluxe,34.8,1,Queen,Garden,Half board,Refundable,6.7,131.05
+R0824,H064,Solmira Boutique Hotel,Madrid,Spain,3,Deluxe,30.5,1,Queen,Courtyard,Room only,Refundable,6.6,118.96
+R0825,H064,Solmira Boutique Hotel,Madrid,Spain,3,Junior Suite,44.3,1,King,City,Breakfast,Non-refundable,6.9,170.33
+R0826,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,25.9,1,Double,Pool,Room only,Non-refundable,6.9,100.64
+R0827,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,24.3,1,Queen,Pool,Breakfast,Non-refundable,6.4,96.72
+R0828,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,22.8,2,Twin,Pool,Breakfast,Non-refundable,6.5,93.05
+R0829,H064,Solmira Boutique Hotel,Madrid,Spain,3,Standard,18.2,1,Queen,Pool,All inclusive,Refundable,6.6,81.77
+R0830,H064,Solmira Boutique Hotel,Madrid,Spain,3,Family,31.3,2,Double,Garden,Full board,Non-refundable,6.7,116.84
+R0831,H064,Solmira Boutique Hotel,Madrid,Spain,3,Executive,32.5,1,King,Garden,Room only,Refundable,6.6,135.12
+R0832,H064,Solmira Boutique Hotel,Madrid,Spain,3,Executive,40.5,2,Double,Courtyard,All inclusive,Non-refundable,6.7,159.6
+R0833,H065,Solmira Hotel,Amsterdam,Netherlands,5,Junior Suite,41.5,1,King,Pool,Breakfast,Non-refundable,9.3,602.03
+R0834,H065,Solmira Hotel,Amsterdam,Netherlands,5,Executive,28.9,1,King,City,All inclusive,Non-refundable,9.3,430.95
+R0835,H065,Solmira Hotel,Amsterdam,Netherlands,5,Standard,20.2,1,Double,Courtyard,Half board,Refundable,9.6,281.28
+R0836,H065,Solmira Hotel,Amsterdam,Netherlands,5,Standard,21.4,2,Twin,City,Room only,Refundable,9.3,290.82
+R0837,H065,Solmira Hotel,Amsterdam,Netherlands,5,Family,48.6,2,Double,Garden,Breakfast,Refundable,8.9,526.78
+R0838,H065,Solmira Hotel,Amsterdam,Netherlands,5,Superior,29.0,1,King,Courtyard,Full board,Refundable,9.3,376.18
+R0839,H065,Solmira Hotel,Amsterdam,Netherlands,5,Standard,16.4,1,Queen,Pool,Breakfast,Non-refundable,9.3,268.63
+R0840,H065,Solmira Hotel,Amsterdam,Netherlands,5,Suite,84.8,1,King,Garden,Half board,Refundable,9.0,937.68
+R0841,H065,Solmira Hotel,Amsterdam,Netherlands,5,Studio,37.2,2,Twin,Courtyard,Breakfast,Non-refundable,9.1,430.69
+R0842,H066,Velorin Inn,Porto,Portugal,5,Standard,24.5,1,Double,City,Breakfast,Non-refundable,8.7,225.96
+R0843,H066,Velorin Inn,Porto,Portugal,5,Superior,25.0,2,Twin,Courtyard,Half board,Refundable,8.7,244.38
+R0844,H066,Velorin Inn,Porto,Portugal,5,Family,44.1,4,Twin,Courtyard,Room only,Non-refundable,8.7,354.74
+R0845,H066,Velorin Inn,Porto,Portugal,5,Standard,23.5,1,Queen,Pool,Breakfast,Non-refundable,8.8,235.68
+R0846,H066,Velorin Inn,Porto,Portugal,5,Standard,19.9,1,Queen,Garden,Breakfast,Non-refundable,8.5,199.75
+R0847,H066,Velorin Inn,Porto,Portugal,5,Standard,20.0,2,Twin,Pool,Breakfast,Refundable,8.7,214.35
+R0848,H066,Velorin Inn,Porto,Portugal,5,Family,43.4,2,Queen,Sea,Room only,Non-refundable,8.7,421.48
+R0849,H066,Velorin Inn,Porto,Portugal,5,Standard,25.6,1,Double,Sea,Breakfast,Refundable,8.7,278.67
+R0850,H066,Velorin Inn,Porto,Portugal,5,Standard,17.1,2,Twin,Sea,All inclusive,Non-refundable,8.7,220.56
+R0851,H066,Velorin Inn,Porto,Portugal,5,Superior,20.5,1,King,Courtyard,Breakfast,Refundable,8.8,216.18
+R0852,H066,Velorin Inn,Porto,Portugal,5,Superior,27.2,1,King,Pool,Breakfast,Non-refundable,8.6,276.23
+R0853,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Superior,29.9,2,Twin,Pool,Room only,Refundable,7.6,133.65
+R0854,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Superior,21.4,2,Twin,City,Room only,Refundable,7.8,100.72
+R0855,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Standard,23.8,1,Queen,Garden,Room only,Refundable,7.7,100.79
+R0856,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Suite,66.2,2,King,City,Room only,Refundable,7.7,264.92
+R0857,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Standard,26.6,1,Queen,Pool,Breakfast,Non-refundable,7.6,115.6
+R0858,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Family,32.3,2,Queen,Courtyard,Breakfast,Refundable,7.9,134.22
+R0859,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Standard,17.5,1,Queen,Courtyard,Breakfast,Non-refundable,7.6,84.5
+R0860,H067,Zephyrine Grand Hotel,Madrid,Spain,3,Executive,32.1,2,Double,City,All inclusive,Refundable,7.7,151.21
+R0861,H068,Ambrelle Grand Hotel,Nice,France,4,Superior,27.1,1,Queen,Courtyard,Half board,Non-refundable,7.8,185.97
+R0862,H068,Ambrelle Grand Hotel,Nice,France,4,Deluxe,25.1,2,Queen,City,Room only,Refundable,7.9,186.4
+R0863,H068,Ambrelle Grand Hotel,Nice,France,4,Studio,37.3,2,Twin,Courtyard,Room only,Non-refundable,7.9,223.17
+R0864,H068,Ambrelle Grand Hotel,Nice,France,4,Superior,23.0,1,King,City,Breakfast,Refundable,8.1,167.42
+R0865,H068,Ambrelle Grand Hotel,Nice,France,4,Executive,39.7,1,King,Garden,Breakfast,Refundable,8.0,282.23
+R0866,H068,Ambrelle Grand Hotel,Nice,France,4,Standard,18.9,1,Queen,Garden,Breakfast,Refundable,8.1,140.13
+R0867,H068,Ambrelle Grand Hotel,Nice,France,4,Deluxe,26.0,1,Queen,Pool,Room only,Refundable,8.0,204.31
+R0868,H068,Ambrelle Grand Hotel,Nice,France,4,Deluxe,29.0,2,Queen,Mountain,Room only,Non-refundable,7.9,222.57
+R0869,H068,Ambrelle Grand Hotel,Nice,France,4,Executive,39.2,2,Double,Garden,Room only,Refundable,7.7,279.48
+R0870,H068,Ambrelle Grand Hotel,Nice,France,4,Suite,56.2,2,King,Sea,Room only,Refundable,8.0,464.46
+R0871,H068,Ambrelle Grand Hotel,Nice,France,4,Deluxe,32.0,2,Queen,Garden,Room only,Non-refundable,8.2,221.22
+R0872,H068,Ambrelle Grand Hotel,Nice,France,4,Standard,20.2,1,Queen,Courtyard,Breakfast,Refundable,7.8,145.48
+R0873,H068,Ambrelle Grand Hotel,Nice,France,4,Suite,81.6,3,Queen,Mountain,Breakfast,Refundable,8.2,511.95
+R0874,H069,Wrenfield Inn,Paris,France,5,Studio,37.3,1,Double,Garden,Room only,Refundable,9.0,289.39
+R0875,H069,Wrenfield Inn,Paris,France,5,Standard,21.5,2,Twin,Pool,Half board,Non-refundable,9.2,209.28
+R0876,H069,Wrenfield Inn,Paris,France,5,Family,44.1,2,Double,City,Breakfast,Refundable,9.1,332.18
+R0877,H069,Wrenfield Inn,Paris,France,5,Standard,25.7,1,Double,Courtyard,Full board,Refundable,9.2,217.99
+R0878,H069,Wrenfield Inn,Paris,France,5,Junior Suite,38.0,1,King,Garden,Breakfast,Refundable,8.9,353.2
+R0879,H069,Wrenfield Inn,Paris,France,5,Suite,80.4,2,King,Courtyard,Room only,Refundable,9.0,609.36
+R0880,H069,Wrenfield Inn,Paris,France,5,Deluxe,25.1,2,Queen,Courtyard,All inclusive,Refundable,8.9,241.71
+R0881,H069,Wrenfield Inn,Paris,France,5,Superior,21.2,1,Queen,Garden,Breakfast,Refundable,9.0,206.54
+R0882,H069,Wrenfield Inn,Paris,France,5,Studio,28.4,1,Queen,City,Room only,Refundable,9.0,242.39
+R0883,H069,Wrenfield Inn,Paris,France,5,Studio,38.3,2,Twin,Pool,Breakfast,Refundable,8.9,315.3
+R0884,H069,Wrenfield Inn,Paris,France,5,Superior,30.4,1,Queen,Garden,Room only,Refundable,8.9,260.52
+R0885,H069,Wrenfield Inn,Paris,France,5,Junior Suite,35.9,1,King,City,Room only,Non-refundable,8.9,338.71
+R0886,H069,Wrenfield Inn,Paris,France,5,Executive,33.0,2,Double,City,Half board,Refundable,8.9,318.24
+R0887,H070,Peridale Inn,Madrid,Spain,4,Standard,17.1,2,Twin,Pool,Breakfast,Refundable,8.0,118.95
+R0888,H070,Peridale Inn,Madrid,Spain,4,Family,31.3,2,Double,City,Breakfast,Non-refundable,8.4,175.75
+R0889,H070,Peridale Inn,Madrid,Spain,4,Superior,20.8,1,Queen,City,Breakfast,Refundable,8.2,131.89
+R0890,H070,Peridale Inn,Madrid,Spain,4,Standard,25.3,2,Twin,Garden,Breakfast,Non-refundable,8.5,139.42
+R0891,H070,Peridale Inn,Madrid,Spain,4,Standard,20.0,1,Queen,Courtyard,Room only,Refundable,8.3,121.16
+R0892,H070,Peridale Inn,Madrid,Spain,4,Suite,63.2,2,King,City,Breakfast,Refundable,8.5,344.25
+R0893,H070,Peridale Inn,Madrid,Spain,4,Standard,16.6,1,Queen,Pool,Breakfast,Refundable,8.2,117.11
+R0894,H070,Peridale Inn,Madrid,Spain,4,Superior,22.9,2,Twin,Courtyard,Breakfast,Refundable,8.4,139.84
+R0895,H070,Peridale Inn,Madrid,Spain,4,Executive,38.2,1,King,Garden,Room only,Refundable,8.4,229.48
+R0896,H071,Lumeska Suites,Brighton,United Kingdom,5,Standard,18.0,1,Double,Pool,Room only,Refundable,9.0,264.19
+R0897,H071,Lumeska Suites,Brighton,United Kingdom,5,Executive,36.6,2,Double,Courtyard,Half board,Refundable,8.9,479.95
+R0898,H071,Lumeska Suites,Brighton,United Kingdom,5,Family,46.1,3,Twin,Courtyard,Breakfast,Refundable,8.8,476.71
+R0899,H071,Lumeska Suites,Brighton,United Kingdom,5,Standard,21.0,2,Twin,City,Room only,Non-refundable,8.6,269.24
+R0900,H071,Lumeska Suites,Brighton,United Kingdom,5,Deluxe,29.4,1,King,Pool,Full board,Non-refundable,8.5,402.98
+R0901,H071,Lumeska Suites,Brighton,United Kingdom,5,Deluxe,29.5,1,King,Courtyard,All inclusive,Refundable,8.8,377.53
+R0902,H071,Lumeska Suites,Brighton,United Kingdom,5,Deluxe,30.5,1,King,Sea,Breakfast,Refundable,9.0,464.0
+R0903,H071,Lumeska Suites,Brighton,United Kingdom,5,Deluxe,25.5,2,Queen,Pool,Half board,Non-refundable,8.7,364.87
+R0904,H071,Lumeska Suites,Brighton,United Kingdom,5,Family,44.4,2,Queen,Garden,Breakfast,Non-refundable,8.9,465.57
+R0905,H071,Lumeska Suites,Brighton,United Kingdom,5,Standard,18.1,2,Twin,Pool,Room only,Refundable,8.7,264.99
+R0906,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,37.9,1,King,City,Breakfast,Refundable,7.2,151.56
+R0907,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Standard,23.5,2,Twin,Garden,Room only,Refundable,7.0,96.04
+R0908,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,34.0,1,Queen,Garden,Breakfast,Refundable,6.9,139.67
+R0909,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,26.9,1,King,Pool,Room only,Refundable,7.0,126.3
+R0910,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,30.6,1,Queen,Pool,Breakfast,Non-refundable,7.0,138.37
+R0911,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Superior,20.9,1,King,Courtyard,Breakfast,Non-refundable,7.0,95.35
+R0912,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Executive,30.5,1,King,Pool,Half board,Refundable,7.3,149.69
+R0913,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Junior Suite,51.4,1,King,Garden,Breakfast,Non-refundable,7.0,207.54
+R0914,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,28.2,2,Queen,City,Room only,Refundable,7.0,122.0
+R0915,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,35.9,2,Queen,City,Half board,Refundable,7.1,145.46
+R0916,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Deluxe,27.9,1,King,Courtyard,Room only,Refundable,6.9,121.09
+R0917,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Standard,23.2,2,Twin,City,Room only,Non-refundable,7.1,95.3
+R0918,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Superior,21.0,1,King,Mountain,Breakfast,Refundable,7.0,103.28
+R0919,H072,Corvane Boutique Hotel,Jerusalem,Israel,3,Superior,30.7,1,King,Pool,All inclusive,Non-refundable,7.4,130.68
+R0920,H073,Peridale Hotel,Innsbruck,Austria,4,Standard,24.8,1,Double,Mountain,Breakfast,Refundable,8.2,144.16
+R0921,H073,Peridale Hotel,Innsbruck,Austria,4,Standard,21.5,1,Queen,Pool,Room only,Non-refundable,8.3,131.03
+R0922,H073,Peridale Hotel,Innsbruck,Austria,4,Executive,39.9,1,King,Garden,Breakfast,Refundable,8.4,230.04
+R0923,H073,Peridale Hotel,Innsbruck,Austria,4,Suite,53.6,1,King,Courtyard,Breakfast,Refundable,8.8,307.03
+R0924,H073,Peridale Hotel,Innsbruck,Austria,4,Deluxe,32.8,2,Queen,Garden,Breakfast,Non-refundable,8.7,182.9
+R0925,H073,Peridale Hotel,Innsbruck,Austria,4,Deluxe,27.4,2,Queen,Mountain,Breakfast,Refundable,8.4,173.63
+R0926,H073,Peridale Hotel,Innsbruck,Austria,4,Deluxe,31.1,2,Queen,Courtyard,Breakfast,Refundable,8.2,175.93
+R0927,H073,Peridale Hotel,Innsbruck,Austria,4,Standard,23.9,2,Twin,Mountain,Full board,Non-refundable,8.8,140.92
+R0928,H073,Peridale Hotel,Innsbruck,Austria,4,Superior,27.7,1,King,Mountain,Breakfast,Refundable,8.6,165.46
+R0929,H073,Peridale Hotel,Innsbruck,Austria,4,Family,48.4,2,Queen,Courtyard,Breakfast,Refundable,8.4,220.63
+R0930,H073,Peridale Hotel,Innsbruck,Austria,4,Deluxe,31.1,1,Queen,Garden,Breakfast,Refundable,8.5,175.93
+R0931,H073,Peridale Hotel,Innsbruck,Austria,4,Studio,30.4,1,Double,Pool,Room only,Refundable,8.4,169.47
+R0932,H073,Peridale Hotel,Innsbruck,Austria,4,Suite,74.0,3,Queen,Garden,Room only,Refundable,8.5,363.74
+R0933,H073,Peridale Hotel,Innsbruck,Austria,4,Superior,25.6,2,Twin,Courtyard,Full board,Non-refundable,8.5,145.48
+R0934,H073,Peridale Hotel,Innsbruck,Austria,4,Standard,25.7,2,Twin,Garden,Room only,Non-refundable,8.4,136.49
+R0935,H074,Wrenfield Suites,Vienna,Austria,5,Executive,32.5,1,King,City,Breakfast,Non-refundable,9.0,419.18
+R0936,H074,Wrenfield Suites,Vienna,Austria,5,Standard,22.1,1,Double,Pool,Room only,Refundable,9.0,283.33
+R0937,H074,Wrenfield Suites,Vienna,Austria,5,Deluxe,27.5,2,Queen,City,All inclusive,Refundable,8.9,342.9
+R0938,H074,Wrenfield Suites,Vienna,Austria,5,Standard,16.2,1,Queen,Garden,Breakfast,Non-refundable,8.9,222.88
+R0939,H074,Wrenfield Suites,Vienna,Austria,5,Deluxe,33.7,1,King,Garden,Room only,Refundable,8.8,396.96
+R0940,H074,Wrenfield Suites,Vienna,Austria,5,Superior,25.6,1,King,Courtyard,Breakfast,Refundable,8.7,309.52
+R0941,H074,Wrenfield Suites,Vienna,Austria,5,Junior Suite,45.2,1,King,Pool,Breakfast,Refundable,9.2,574.27
+R0942,H074,Wrenfield Suites,Vienna,Austria,5,Deluxe,31.4,1,Queen,Pool,Half board,Non-refundable,8.8,403.29
+R0943,H074,Wrenfield Suites,Vienna,Austria,5,Standard,23.6,1,Queen,Pool,Breakfast,Non-refundable,8.9,294.74
+R0944,H074,Wrenfield Suites,Vienna,Austria,5,Superior,25.9,2,Twin,Garden,Breakfast,Non-refundable,8.7,311.86
+R0945,H074,Wrenfield Suites,Vienna,Austria,5,Family,40.2,3,Twin,City,Room only,Non-refundable,8.9,418.11
+R0946,H074,Wrenfield Suites,Vienna,Austria,5,Superior,26.7,1,King,Garden,Room only,Non-refundable,9.3,318.11
+R0947,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Studio,31.0,1,Queen,Pool,All inclusive,Refundable,8.5,216.74
+R0948,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,24.7,1,Double,Garden,Room only,Refundable,8.3,168.18
+R0949,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Deluxe,36.3,2,Queen,Pool,All inclusive,Non-refundable,8.3,266.58
+R0950,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Executive,28.3,1,King,Courtyard,Room only,Non-refundable,8.4,225.21
+R0951,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,25.3,1,Double,City,Breakfast,Refundable,8.1,170.71
+R0952,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Deluxe,36.9,1,King,Garden,Breakfast,Non-refundable,8.3,252.24
+R0953,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,18.0,1,Double,Courtyard,Room only,Refundable,8.6,139.92
+R0954,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Executive,30.9,1,King,Garden,All inclusive,Refundable,8.5,239.86
+R0955,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,19.0,2,Twin,Courtyard,Breakfast,Refundable,8.5,144.14
+R0956,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,17.4,1,Queen,Pool,Breakfast,Non-refundable,8.3,147.0
+R0957,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Superior,31.1,1,King,Pool,Room only,Non-refundable,8.2,223.94
+R0958,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Deluxe,34.4,2,Queen,Garden,Half board,Refundable,8.1,239.3
+R0959,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,17.8,1,Double,Garden,Half board,Refundable,8.3,139.07
+R0960,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Standard,21.0,2,Twin,Garden,Room only,Non-refundable,8.4,152.57
+R0961,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Executive,36.1,2,Double,Pool,Breakfast,Non-refundable,8.4,288.0
+R0962,H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,4,Deluxe,33.4,1,King,Pool,Breakfast,Non-refundable,8.4,250.51
+R0963,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Suite,83.5,3,Queen,Garden,Breakfast,Non-refundable,7.7,249.39
+R0964,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Deluxe,28.3,2,Queen,Pool,All inclusive,Non-refundable,7.8,112.48
+R0965,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Superior,28.3,1,Queen,Pool,Half board,Non-refundable,7.5,106.29
+R0966,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Superior,23.2,2,Twin,Pool,Breakfast,Refundable,8.0,93.47
+R0967,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Superior,21.9,1,Queen,Mountain,Room only,Non-refundable,8.0,91.05
+R0968,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Standard,16.1,1,Queen,Pool,Room only,Refundable,8.0,71.42
+R0969,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Suite,52.6,3,Queen,Garden,Half board,Refundable,7.8,194.48
+R0970,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Studio,29.1,1,Double,Garden,Breakfast,Refundable,7.8,98.49
+R0971,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Executive,36.2,1,King,Garden,Breakfast,Non-refundable,7.9,136.49
+R0972,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Junior Suite,44.9,1,King,Garden,Room only,Refundable,8.0,160.42
+R0973,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Family,37.7,2,Double,Courtyard,Half board,Refundable,7.6,120.92
+R0974,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Executive,29.4,1,King,City,Room only,Non-refundable,7.7,117.1
+R0975,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Executive,41.8,1,King,Courtyard,Breakfast,Refundable,7.8,152.46
+R0976,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Deluxe,37.5,2,Queen,Pool,Breakfast,Refundable,7.8,138.26
+R0977,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Standard,25.3,1,Queen,Mountain,Breakfast,Non-refundable,8.1,93.3
+R0978,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Standard,25.3,1,Double,City,Room only,Refundable,7.9,86.39
+R0979,H076,Ambrelle Boutique Hotel,Munich,Germany,3,Executive,29.9,1,King,Garden,Full board,Refundable,7.7,118.53
+R0980,H077,Solmira Grand Hotel,Madrid,Spain,4,Executive,40.4,1,King,Pool,Half board,Refundable,7.3,226.81
+R0981,H077,Solmira Grand Hotel,Madrid,Spain,4,Junior Suite,50.1,1,King,Pool,Breakfast,Refundable,7.5,267.02
+R0982,H077,Solmira Grand Hotel,Madrid,Spain,4,Junior Suite,48.9,1,King,Garden,Room only,Refundable,7.1,244.82
+R0983,H077,Solmira Grand Hotel,Madrid,Spain,4,Family,41.1,2,Double,City,Breakfast,Non-refundable,7.7,181.77
+R0984,H077,Solmira Grand Hotel,Madrid,Spain,4,Deluxe,31.4,1,Queen,City,Breakfast,Non-refundable,7.5,161.68
+R0985,H077,Solmira Grand Hotel,Madrid,Spain,4,Standard,25.4,1,Queen,Garden,Breakfast,Non-refundable,7.7,123.65
+R0986,H077,Solmira Grand Hotel,Madrid,Spain,4,Family,46.8,4,Twin,Pool,Breakfast,Refundable,7.4,210.85
+R0987,H077,Solmira Grand Hotel,Madrid,Spain,4,Superior,21.6,1,Queen,Garden,Breakfast,Refundable,7.4,119.36
+R0988,H077,Solmira Grand Hotel,Madrid,Spain,4,Family,41.6,4,Twin,Courtyard,Breakfast,Non-refundable,7.5,183.11
+R0989,H077,Solmira Grand Hotel,Madrid,Spain,4,Standard,26.7,1,Double,City,Breakfast,Non-refundable,7.6,127.61
+R0990,H077,Solmira Grand Hotel,Madrid,Spain,4,Deluxe,29.7,1,King,City,Room only,Refundable,7.2,155.32
+R0991,H077,Solmira Grand Hotel,Madrid,Spain,4,Executive,35.4,2,Double,Garden,Breakfast,Refundable,7.5,191.62
+R0992,H078,Corvane Hotel,Paris,France,3,Junior Suite,42.5,2,Queen,Courtyard,Half board,Non-refundable,7.4,175.51
+R0993,H078,Corvane Hotel,Paris,France,3,Superior,20.5,1,Queen,Garden,Full board,Non-refundable,7.3,92.46
+R0994,H078,Corvane Hotel,Paris,France,3,Executive,39.6,2,Double,Garden,Half board,Refundable,7.5,166.84
+R0995,H078,Corvane Hotel,Paris,France,3,Deluxe,31.0,1,Queen,Courtyard,Breakfast,Refundable,7.5,128.04
+R0996,H078,Corvane Hotel,Paris,France,3,Deluxe,29.6,2,Queen,Pool,Breakfast,Refundable,7.6,132.52
+R0997,H078,Corvane Hotel,Paris,France,3,Standard,23.2,1,Queen,City,Breakfast,Non-refundable,7.4,93.48
+R0998,H078,Corvane Hotel,Paris,France,3,Studio,30.6,1,Double,Courtyard,Breakfast,Refundable,7.4,116.02
+R0999,H078,Corvane Hotel,Paris,France,3,Deluxe,35.0,1,King,Courtyard,Breakfast,Refundable,7.3,140.0
+R1000,H079,Ambrelle Inn,Madrid,Spain,5,Executive,34.9,2,Double,Garden,Full board,Non-refundable,8.7,405.15
+R1001,H079,Ambrelle Inn,Madrid,Spain,5,Suite,63.7,3,Queen,Courtyard,Room only,Refundable,8.6,653.55
+R1002,H079,Ambrelle Inn,Madrid,Spain,5,Standard,21.5,2,Twin,City,Breakfast,Refundable,8.5,238.83
+R1003,H079,Ambrelle Inn,Madrid,Spain,5,Suite,72.4,3,Queen,Courtyard,Breakfast,Refundable,8.9,700.72
+R1004,H079,Ambrelle Inn,Madrid,Spain,5,Deluxe,25.2,1,Queen,Courtyard,Breakfast,Non-refundable,9.1,295.96
+R1005,H079,Ambrelle Inn,Madrid,Spain,5,Executive,31.6,2,Double,Courtyard,Breakfast,Refundable,8.8,376.43
+R1006,H079,Ambrelle Inn,Madrid,Spain,5,Executive,41.8,2,Double,Courtyard,Breakfast,Non-refundable,8.5,465.18
+R1007,H079,Ambrelle Inn,Madrid,Spain,5,Superior,27.2,1,King,City,Room only,Refundable,8.8,295.2
+R1008,H079,Ambrelle Inn,Madrid,Spain,5,Suite,84.8,3,Queen,Garden,Breakfast,Refundable,8.7,767.96
+R1009,H080,Wrenfield Residence,Berlin,Germany,5,Standard,19.6,2,Twin,Pool,Room only,Refundable,8.5,270.43
+R1010,H080,Wrenfield Residence,Berlin,Germany,5,Standard,19.6,1,Double,Garden,Breakfast,Refundable,8.4,252.74
+R1011,H080,Wrenfield Residence,Berlin,Germany,5,Executive,35.9,2,Double,Pool,Breakfast,Refundable,8.7,494.21
+R1012,H080,Wrenfield Residence,Berlin,Germany,5,Standard,21.5,1,Queen,Courtyard,Room only,Non-refundable,8.7,266.55
+R1013,H080,Wrenfield Residence,Berlin,Germany,5,Deluxe,28.4,1,Queen,Courtyard,Breakfast,Non-refundable,8.6,358.85
+R1014,H080,Wrenfield Residence,Berlin,Germany,5,Standard,18.3,2,Twin,City,Room only,Non-refundable,8.4,243.29
+R1015,H080,Wrenfield Residence,Berlin,Germany,5,Executive,41.3,1,King,Garden,Breakfast,Non-refundable,8.3,514.31
+R1016,H080,Wrenfield Residence,Berlin,Germany,5,Deluxe,35.6,1,Queen,Garden,Half board,Non-refundable,8.3,423.07

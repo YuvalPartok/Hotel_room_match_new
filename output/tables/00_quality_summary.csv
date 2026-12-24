@@ -1,0 +1,5 @@
+check_name,listings
+Listings,3952
+With at least one missing attribute,3610
+With at least one impossible value,140
+Size given without a unit,136

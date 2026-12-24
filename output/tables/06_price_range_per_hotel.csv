@@ -1,0 +1,81 @@
+hotel_id,hotel_name,city,country,priced_listings,min_price,median_price,max_price
+H060,Tavenor House,London,United Kingdom,30,384.0,621.0,995.0
+H029,Zephyrine Hotel,Paris,France,67,368.0,613.0,1296.0
+H045,Solmira Suites,Heraklion,Greece,61,378.0,579.0,1049.0
+H065,Solmira Hotel,Amsterdam,Netherlands,35,273.0,548.0,1486.0
+H071,Lumeska Suites,Brighton,United Kingdom,36,252.0,548.0,781.0
+H042,Quillhaven Hotel,Lisbon,Portugal,52,312.0,498.0,1726.0
+H079,Ambrelle Inn,Madrid,Spain,33,264.0,494.0,1076.0
+H055,Tavenor Boutique Hotel,Vienna,Austria,51,291.0,465.0,962.0
+H020,Ostrava Lane Boutique Hotel,Athens,Greece,63,294.0,463.0,1021.0
+H034,Velorin Suites,Eilat,Israel,37,258.0,431.0,1227.0
+H039,Zephyrine Suites,Brighton,United Kingdom,48,221.0,424.0,1170.0
+H054,Quillhaven Grand Hotel,Berlin,Germany,26,274.0,406.0,992.0
+H080,Wrenfield Residence,Berlin,Germany,30,225.0,404.0,638.0
+H013,Lumeska Residence,Amsterdam,Netherlands,33,232.0,403.0,968.0
+H074,Wrenfield Suites,Vienna,Austria,41,215.0,402.0,736.0
+H028,Marrowby Inn,Nice,France,62,251.0,399.0,932.0
+H012,Peridale Boutique Hotel,Amsterdam,Netherlands,52,258.0,396.0,1285.0
+H043,Lumeska House,Lisbon,Portugal,48,278.0,394.0,746.0
+H014,Zephyrine Inn,Rome,Italy,44,204.0,393.0,598.0
+H051,Corvane House,Nice,France,48,259.0,391.0,740.0
+H007,Wrenfield Boutique Hotel,Lisbon,Portugal,55,207.0,386.0,842.0
+H046,Corvane Suites,Milan,Italy,71,223.0,376.0,647.0
+H019,Peridale House,Rome,Italy,45,180.0,363.0,520.0
+H069,Wrenfield Inn,Paris,France,54,235.0,355.0,728.0
+H041,Ostrava Lane Grand Hotel,Jerusalem,Israel,56,208.0,347.0,587.0
+H016,Peridale Residence,Lisbon,Portugal,43,225.0,317.0,519.0
+H063,Marrowby Suites,Naples,Italy,43,222.0,316.0,427.0
+H031,Solmira House,Brighton,United Kingdom,50,166.0,313.0,518.0
+H009,Peridale Grand Hotel,Innsbruck,Austria,34,217.0,295.0,468.0
+H058,Ostrava Lane Inn,Rome,Italy,54,178.0,295.0,451.0
+H066,Velorin Inn,Porto,Portugal,46,204.0,289.0,452.0
+H059,Ostrava Lane House,Tel Aviv,Israel,30,159.0,284.0,473.0
+H006,Lumeska Inn,London,United Kingdom,48,160.0,282.0,485.0
+H038,Corvane Inn,Madrid,Spain,44,147.0,276.0,575.0
+H062,Zephyrine House,Porto,Portugal,66,155.0,271.0,429.0
+H002,Wrenfield Hotel,Milan,Italy,34,172.0,255.0,456.0
+H075,Quillhaven Boutique Hotel,Amsterdam,Netherlands,57,134.0,253.0,450.0
+H050,Tavenor Hotel,Madrid,Spain,53,149.0,246.0,396.0
+H021,Ostrava Lane Suites,Barcelona,Spain,39,163.0,241.0,330.0
+H061,Ambrelle Residence,Tel Aviv,Israel,36,162.0,238.0,329.0
+H030,Tavenor Grand Hotel,Berlin,Germany,54,134.0,228.0,477.0
+H025,Lumeska Hotel,Brighton,United Kingdom,37,147.0,223.0,360.0
+H057,Velorin Residence,Munich,Germany,44,114.0,220.0,559.0
+H068,Ambrelle Grand Hotel,Nice,France,50,158.0,220.0,667.0
+H037,Marrowby Boutique Hotel,Porto,Portugal,50,128.0,218.0,502.0
+H032,Velorin Boutique Hotel,Rome,Italy,51,117.0,210.0,361.0
+H040,Tavenor Suites,Madrid,Spain,55,133.0,203.0,378.0
+H077,Solmira Grand Hotel,Madrid,Spain,44,121.0,203.0,384.0
+H026,Zephyrine Boutique Hotel,Rome,Italy,54,106.0,202.0,382.0
+H073,Peridale Hotel,Innsbruck,Austria,54,115.0,200.0,533.0
+H010,Lumeska Boutique Hotel,Amsterdam,Netherlands,58,135.0,197.0,357.0
+H001,Velorin Grand Hotel,Madrid,Spain,31,129.0,194.0,510.0
+H053,Quillhaven Inn,Barcelona,Spain,67,101.0,194.0,342.0
+H004,Tavenor Residence,Paris,France,43,109.0,193.0,318.0
+H011,Ostrava Lane Hotel,Athens,Greece,46,112.0,191.0,513.0
+H044,Marrowby Residence,Heraklion,Greece,60,116.0,189.0,349.0
+H003,Velorin House,Eilat,Israel,39,99.0,176.0,234.0
+H036,Wrenfield Grand Hotel,Barcelona,Spain,56,127.0,172.0,413.0
+H070,Peridale Inn,Madrid,Spain,37,126.0,169.0,597.0
+H005,Marrowby Grand Hotel,Heraklion,Greece,41,96.0,165.0,285.0
+H076,Ambrelle Boutique Hotel,Munich,Germany,68,71.0,160.0,354.0
+H027,Lumeska Grand Hotel,Lisbon,Portugal,58,89.0,158.0,280.0
+H072,Corvane Boutique Hotel,Jerusalem,Israel,49,95.0,156.0,238.0
+H015,Tavenor Inn,Rome,Italy,62,100.0,154.0,346.0
+H035,Zephyrine Residence,Malaga,Spain,33,79.0,153.0,398.0
+H008,Quillhaven Suites,Berlin,Germany,21,76.0,150.0,225.0
+H078,Corvane Hotel,Paris,France,29,105.0,150.0,237.0
+H049,Ostrava Lane Residence,Malaga,Spain,57,85.0,145.0,228.0
+H064,Solmira Boutique Hotel,Madrid,Spain,66,76.0,143.0,255.0
+H067,Zephyrine Grand Hotel,Madrid,Spain,32,92.0,143.0,316.0
+H056,Marrowby House,Heraklion,Greece,51,86.0,141.0,263.0
+H024,Solmira Inn,Barcelona,Spain,32,82.0,137.0,296.0
+H022,Corvane Residence,Heraklion,Greece,36,79.0,134.0,227.0
+H023,Ambrelle Hotel,Paris,France,63,86.0,132.0,332.0
+H017,Velorin Hotel,Heraklion,Greece,44,86.0,130.0,220.0
+H052,Quillhaven House,Milan,Italy,48,80.0,127.0,298.0
+H018,Corvane Grand Hotel,Paris,France,37,73.0,125.0,197.0
+H033,Solmira Residence,Malaga,Spain,67,79.0,124.0,244.0
+H047,Quillhaven Residence,Heraklion,Greece,64,67.0,118.0,245.0
+H048,Ambrelle House,Malaga,Spain,38,79.0,115.0,336.0

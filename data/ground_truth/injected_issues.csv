@@ -1,0 +1,643 @@
+listing_id,issue_type,field,true_value,injected_value
+L00006,impossible_value,price,117.54674758944635,-1.0
+L00032,impossible_value,room_size,21.38755529340499,492.9339765370932
+L00034,impossible_value,room_size,28.13918725682402,892.9960844576195
+L00041,impossible_value,num_beds,1,20
+L00066,contradiction,room_type,Standard,Junior Suite
+L00073,contradiction,meals,Room only,Breakfast
+L00076,contradiction,room_size,35.85068381254409,26.888012859408068
+L00079,contradiction,refundable,Refundable,Non-refundable
+L00081,contradiction,num_beds,3,1
+L00083,contradiction,room_type,Studio,Suite
+L00085,contradiction,meals,All inclusive,Full board
+L00085,impossible_value,price,586.8356464673105,-50.0
+L00091,contradiction,meals,Half board,Room only
+L00092,impossible_value,room_size,26.982390135277782,1.0148018781624009
+L00100,contradiction,bed_size,Twin,King
+L00102,impossible_value,price,217.29132869547905,0.0
+L00103,contradiction,room_size,17.886417973743246,23.25234336586622
+L00111,contradiction,bed_size,King,Twin
+L00115,contradiction,bed_size,Queen,King
+L00130,contradiction,room_size,19.083199819843543,14.312399864882657
+L00133,contradiction,meals,All inclusive,Breakfast
+L00148,contradiction,bed_size,Queen,Twin
+L00176,contradiction,room_type,Deluxe,Standard
+L00196,contradiction,room_type,Executive,Superior
+L00215,contradiction,room_size,34.70414932806942,50.32101652570066
+L00218,contradiction,bed_size,Double,King
+L00227,contradiction,room_size,39.36969695946812,25.59030302365428
+L00238,contradiction,refundable,Refundable,Non-refundable
+L00240,contradiction,refundable,Refundable,Non-refundable
+L00245,contradiction,bed_size,King,Queen
+L00245,contradiction,rating,9.2,7.7
+L00257,contradiction,room_size,34.81978760752782,45.26572388978617
+L00265,contradiction,room_type,Superior,Deluxe
+L00265,impossible_value,price,320.4597419958785,-50.0
+L00285,contradiction,view,City,Garden
+L00289,contradiction,room_type,Studio,Deluxe
+L00294,contradiction,bed_size,King,Queen
+L00301,contradiction,room_size,33.0048321056085,42.90628173729105
+L00302,contradiction,num_beds,1,3
+L00306,contradiction,meals,Breakfast,All inclusive
+L00324,contradiction,bed_size,Queen,King
+L00365,impossible_value,rating,7.0,45.0
+L00371,contradiction,view,City,Sea
+L00376,contradiction,view,City,Pool
+L00381,contradiction,rating,9.9,7.9
+L00386,contradiction,room_size,18.896492768019606,27.399914513628428
+L00401,impossible_value,price,398.7871370406136,0.0
+L00402,impossible_value,room_size,36.671538667882146,479.20135593612
+L00405,contradiction,view,Garden,Pool
+L00414,contradiction,bed_size,Twin,Double
+L00416,impossible_value,price,237.31770072564734,-120.0
+L00419,impossible_value,price,122.69109340038095,0.0
+L00424,contradiction,num_beds,2,1
+L00430,contradiction,meals,Room only,Half board
+L00435,contradiction,room_type,Executive,Deluxe
+L00436,contradiction,meals,Room only,All inclusive
+L00440,contradiction,num_beds,1,3
+L00440,impossible_value,price,186.36571297464974,-120.0
+L00449,contradiction,num_beds,1,3
+L00464,impossible_value,price,174.91833978371707,0.0
+L00466,contradiction,num_beds,2,3
+L00477,impossible_value,price,168.93204496986056,-1.0
+L00487,impossible_value,room_size,21.584407667452638,212.24387838372016
+L00487,impossible_value,rating,8.2,11.0
+L00489,contradiction,room_type,Standard,Junior Suite
+L00494,contradiction,rating,8.8,7.8
+L00496,contradiction,room_type,Superior,Suite
+L00507,contradiction,rating,8.5,7.0
+L00510,impossible_value,room_size,23.935987694669375,430.0683992060005
+L00511,impossible_value,price,184.214324267606,-1.0
+L00517,contradiction,rating,9.4,7.9
+L00519,contradiction,room_type,Standard,Studio
+L00524,contradiction,room_type,Family,Superior
+L00533,contradiction,room_type,Superior,Junior Suite
+L00541,contradiction,meals,Breakfast,Half board
+L00542,contradiction,bed_size,Twin,Queen
+L00550,contradiction,num_beds,1,3
+L00559,contradiction,refundable,Refundable,Non-refundable
+L00566,contradiction,bed_size,Queen,Double
+L00573,impossible_value,price,247.59480015641932,-120.0
+L00574,contradiction,rating,9.3,7.3
+L00581,contradiction,meals,Room only,Full board
+L00582,contradiction,room_size,38.65511546407931,25.125825051651553
+L00589,contradiction,room_size,32.0451025754096,46.46539873434392
+L00590,contradiction,meals,Room only,Breakfast
+L00593,contradiction,view,Garden,Pool
+L00605,contradiction,bed_size,King,Double
+L00618,contradiction,num_beds,1,2
+L00621,contradiction,view,Pool,Mountain
+L00627,contradiction,view,Mountain,Sea
+L00632,contradiction,num_beds,1,2
+L00635,contradiction,room_size,24.60222581595758,15.991446780372428
+L00639,impossible_value,price,185.76386826032513,-120.0
+L00657,contradiction,room_type,Superior,Deluxe
+L00672,impossible_value,rating,7.3,11.0
+L00674,impossible_value,room_size,28.75429425707923,631.457483004185
+L00675,contradiction,rating,7.8,6.8
+L00678,contradiction,num_beds,1,2
+L00679,contradiction,room_size,19.601202410588552,12.740781566882559
+L00684,contradiction,meals,Half board,All inclusive
+L00691,contradiction,room_type,Suite,Junior Suite
+L00698,contradiction,room_size,50.74473040036803,38.05854780027602
+L00699,contradiction,num_beds,2,1
+L00701,contradiction,num_beds,2,3
+L00705,impossible_value,rating,8.1,92.0
+L00711,contradiction,meals,Breakfast,Room only
+L00730,contradiction,room_size,25.31007566720903,16.45154918368587
+L00731,contradiction,bed_size,Queen,King
+L00733,contradiction,room_size,19.132600750655502,12.436190487926076
+L00740,contradiction,num_beds,4,3
+L00751,contradiction,num_beds,1,3
+L00760,contradiction,room_type,Superior,Family
+L00763,contradiction,room_size,41.28079268042258,59.85714938661274
+L00766,contradiction,rating,8.5,6.5
+L00777,impossible_value,price,238.97114257819598,0.0
+L00783,impossible_value,room_size,30.74649446751487,705.4581352503191
+L00785,contradiction,bed_size,King,Queen
+L00794,contradiction,room_size,26.733091424947318,17.37650942621576
+L00809,contradiction,room_type,Junior Suite,Deluxe
+L00809,contradiction,num_beds,2,1
+L00821,contradiction,meals,Breakfast,Room only
+L00834,contradiction,room_type,Standard,Deluxe
+L00834,impossible_value,room_size,18.980452099221665,494.12028230476704
+L00835,contradiction,room_type,Standard,Superior
+L00840,contradiction,refundable,Non-refundable,Refundable
+L00855,impossible_value,rating,7.7,45.0
+L00857,impossible_value,price,153.40616711435956,-1.0
+L00862,contradiction,room_size,39.27279285901668,25.527315358360845
+L00868,impossible_value,room_size,17.489763035479175,2.786808335263029
+L00870,contradiction,view,Sea,Courtyard
+L00899,contradiction,num_beds,1,3
+L00900,impossible_value,room_size,35.36418612935483,635.0807996602764
+L00903,impossible_value,num_beds,2,20
+L00910,contradiction,refundable,Non-refundable,Refundable
+L00915,contradiction,view,Courtyard,Mountain
+L00919,contradiction,bed_size,Queen,King
+L00933,impossible_value,price,138.57819466873664,0.0
+L00935,contradiction,bed_size,Queen,Twin
+L00943,impossible_value,room_size,22.072496183745525,485.8575601739437
+L00946,contradiction,meals,Breakfast,Full board
+L00964,contradiction,meals,Half board,All inclusive
+L00970,impossible_value,rating,8.0,11.0
+L00972,contradiction,num_beds,2,1
+L00977,contradiction,room_type,Suite,Deluxe
+L00994,contradiction,room_type,Standard,Studio
+L00994,contradiction,view,City,Mountain
+L01020,contradiction,room_type,Superior,Studio
+L01033,contradiction,meals,Room only,All inclusive
+L01039,contradiction,num_beds,1,2
+L01042,contradiction,room_type,Suite,Superior
+L01047,impossible_value,rating,9.0,-1.0
+L01061,impossible_value,num_beds,1,20
+L01062,contradiction,room_type,Superior,Standard
+L01062,contradiction,meals,Room only,All inclusive
+L01064,contradiction,view,City,Mountain
+L01064,contradiction,refundable,Non-refundable,Refundable
+L01078,contradiction,view,Garden,Pool
+L01078,contradiction,meals,Half board,Full board
+L01085,contradiction,num_beds,1,2
+L01085,contradiction,bed_size,Double,Queen
+L01085,contradiction,refundable,Non-refundable,Refundable
+L01087,contradiction,view,Courtyard,Pool
+L01089,contradiction,refundable,Refundable,Non-refundable
+L01093,contradiction,view,Garden,Courtyard
+L01093,contradiction,meals,Half board,Full board
+L01095,contradiction,bed_size,Queen,Twin
+L01096,contradiction,bed_size,Twin,Queen
+L01098,contradiction,room_type,Standard,Executive
+L01110,impossible_value,room_size,34.455736692635426,454.136540672967
+L01122,contradiction,room_size,36.29538188659941,27.221536414949554
+L01139,contradiction,room_type,Suite,Standard
+L01142,contradiction,refundable,Refundable,Non-refundable
+L01156,impossible_value,price,92.06378715723743,-1.0
+L01157,contradiction,room_type,Standard,Executive
+L01160,contradiction,room_type,Deluxe,Executive
+L01162,contradiction,room_size,20.92317735288458,13.600065279374977
+L01164,contradiction,num_beds,2,1
+L01164,contradiction,bed_size,Queen,Double
+L01165,contradiction,num_beds,1,3
+L01179,contradiction,bed_size,Double,King
+L01181,impossible_value,num_beds,2,99
+L01192,contradiction,view,Garden,Courtyard
+L01200,impossible_value,num_beds,1,22
+L01200,contradiction,bed_size,King,Queen
+L01203,contradiction,bed_size,Twin,Double
+L01210,contradiction,meals,Breakfast,Full board
+L01211,contradiction,room_type,Superior,Family
+L01211,contradiction,view,Courtyard,Garden
+L01211,contradiction,meals,Breakfast,All inclusive
+L01224,contradiction,num_beds,1,3
+L01230,contradiction,view,Pool,Courtyard
+L01241,contradiction,meals,Room only,All inclusive
+L01255,contradiction,rating,8.5,7.5
+L01258,impossible_value,price,213.37000896828533,0.0
+L01260,impossible_value,rating,8.2,87.0
+L01260,impossible_value,price,163.48839391275052,-50.0
+L01269,contradiction,bed_size,Queen,King
+L01285,contradiction,room_size,21.06021870592798,27.378284317706374
+L01287,contradiction,room_size,39.6508904811957,29.738167860896777
+L01298,contradiction,view,Courtyard,Garden
+L01305,impossible_value,price,363.938509082495,-120.0
+L01309,impossible_value,price,117.64492190831686,-1.0
+L01323,contradiction,refundable,Refundable,Non-refundable
+L01329,contradiction,room_size,38.10543431179033,28.57907573384275
+L01330,contradiction,bed_size,King,Double
+L01345,contradiction,num_beds,2,3
+L01347,contradiction,num_beds,3,2
+L01349,contradiction,num_beds,1,2
+L01355,contradiction,bed_size,Double,King
+L01362,contradiction,view,Pool,Garden
+L01363,contradiction,room_size,34.97314837210459,26.229861279078442
+L01375,contradiction,rating,6.9,5.9
+L01381,impossible_value,num_beds,1,22
+L01390,contradiction,bed_size,King,Queen
+L01398,contradiction,bed_size,Double,Queen
+L01401,impossible_value,price,512.9870613515102,-1.0
+L01408,impossible_value,rating,8.2,-1.0
+L01411,contradiction,room_type,Executive,Superior
+L01418,contradiction,refundable,Refundable,Non-refundable
+L01429,contradiction,num_beds,1,3
+L01432,impossible_value,room_size,29.983176648867893,444.6376526310156
+L01433,contradiction,room_size,31.242393046139693,45.301469916902555
+L01455,contradiction,meals,All inclusive,Breakfast
+L01459,contradiction,room_size,37.63021342946289,24.459638729150882
+L01461,impossible_value,price,354.35163182699864,-1.0
+L01475,contradiction,rating,8.7,7.2
+L01481,contradiction,bed_size,Queen,Double
+L01482,impossible_value,room_size,18.58496878011265,726.8088644234145
+L01489,contradiction,num_beds,1,3
+L01489,contradiction,refundable,Non-refundable,Refundable
+L01494,contradiction,num_beds,1,2
+L01505,contradiction,refundable,Non-refundable,Refundable
+L01510,impossible_value,price,146.89689434721862,-120.0
+L01511,impossible_value,room_size,27.901644926443502,433.86940472535036
+L01520,contradiction,refundable,Refundable,Non-refundable
+L01522,contradiction,rating,9.1,8.1
+L01526,contradiction,room_size,29.367616496352607,38.17790144525839
+L01529,contradiction,rating,8.1,6.6
+L01532,contradiction,rating,7.0,6.0
+L01541,contradiction,room_type,Junior Suite,Studio
+L01544,contradiction,room_type,Standard,Suite
+L01550,contradiction,bed_size,Queen,Double
+L01551,contradiction,room_type,Superior,Junior Suite
+L01556,contradiction,num_beds,2,1
+L01558,contradiction,rating,6.8,4.8
+L01564,contradiction,refundable,Non-refundable,Refundable
+L01571,impossible_value,rating,7.7,92.0
+L01588,impossible_value,rating,8.4,11.0
+L01600,contradiction,num_beds,2,1
+L01604,impossible_value,num_beds,2,12
+L01606,contradiction,num_beds,2,3
+L01614,contradiction,num_beds,2,1
+L01616,contradiction,rating,7.4,5.9
+L01618,impossible_value,num_beds,3,20
+L01620,contradiction,refundable,Non-refundable,Refundable
+L01621,contradiction,room_size,26.70419683182018,20.028147623865134
+L01635,contradiction,room_size,36.41499628120227,23.669747582781476
+L01635,impossible_value,num_beds,2,99
+L01641,contradiction,bed_size,King,Twin
+L01641,contradiction,view,Courtyard,Sea
+L01648,impossible_value,num_beds,1,20
+L01654,contradiction,meals,Room only,All inclusive
+L01674,contradiction,room_size,16.77854645851089,21.812110396064156
+L01677,contradiction,meals,Breakfast,Room only
+L01686,impossible_value,room_size,39.63250064295159,0.5889680714220981
+L01697,contradiction,meals,Breakfast,Full board
+L01712,impossible_value,price,885.7580162966347,0.0
+L01716,contradiction,room_type,Deluxe,Suite
+L01729,impossible_value,num_beds,2,11
+L01735,contradiction,room_size,46.21031313054248,60.073407069705226
+L01735,impossible_value,price,244.6382188631736,0.0
+L01750,impossible_value,price,178.57230652324262,0.0
+L01763,impossible_value,rating,7.0,11.0
+L01767,contradiction,bed_size,Twin,Queen
+L01771,impossible_value,price,331.42579722237366,-1.0
+L01776,contradiction,num_beds,2,1
+L01791,contradiction,num_beds,3,2
+L01800,impossible_value,price,177.44905501785087,-50.0
+L01802,contradiction,meals,Full board,All inclusive
+L01807,contradiction,meals,Room only,Breakfast
+L01812,contradiction,room_size,35.82505076385353,51.94632360758762
+L01813,contradiction,room_size,21.413936051983423,31.050207275375964
+L01833,contradiction,num_beds,1,2
+L01835,contradiction,view,City,Sea
+L01841,contradiction,refundable,Refundable,Non-refundable
+L01848,contradiction,bed_size,King,Queen
+L01853,impossible_value,room_size,24.182145559904964,547.0498695171092
+L01855,contradiction,meals,Breakfast,All inclusive
+L01856,contradiction,room_size,48.97595202603597,63.66873763384676
+L01858,contradiction,room_type,Junior Suite,Executive
+L01861,impossible_value,num_beds,2,12
+L01862,impossible_value,rating,8.3,87.0
+L01863,contradiction,bed_size,Queen,Double
+L01866,impossible_value,room_size,32.41212529820041,320.284024761644
+L01871,contradiction,refundable,Refundable,Non-refundable
+L01877,impossible_value,num_beds,2,20
+L01880,contradiction,meals,All inclusive,Full board
+L01901,contradiction,room_size,26.20578734673419,34.06752355075445
+L01902,contradiction,view,Courtyard,Pool
+L01905,contradiction,meals,All inclusive,Full board
+L01906,contradiction,rating,9.2,7.7
+L01913,contradiction,room_type,Standard,Superior
+L01919,contradiction,room_type,Deluxe,Junior Suite
+L01920,contradiction,bed_size,Twin,King
+L01924,impossible_value,num_beds,1,11
+L01928,impossible_value,rating,7.7,11.0
+L01931,impossible_value,room_size,29.58193859756879,368.6534470046114
+L01932,impossible_value,room_size,24.95921978065571,790.6480931678385
+L01935,contradiction,rating,7.9,5.9
+L01944,contradiction,refundable,Refundable,Non-refundable
+L01953,contradiction,room_type,Executive,Superior
+L01953,impossible_value,rating,8.8,-1.0
+L01966,contradiction,bed_size,Double,Queen
+L01970,impossible_value,price,293.72630600277984,-120.0
+L01981,contradiction,room_type,Studio,Superior
+L01993,contradiction,view,Garden,Pool
+L01994,contradiction,room_size,34.931291921431125,50.65037328607513
+L01994,contradiction,num_beds,1,3
+L01995,contradiction,room_size,23.217133035341526,17.412849776506143
+L01999,contradiction,room_type,Studio,Junior Suite
+L02009,contradiction,room_size,48.63506215257402,31.612790399173115
+L02011,contradiction,refundable,Refundable,Non-refundable
+L02020,impossible_value,rating,8.2,-1.0
+L02023,contradiction,bed_size,Queen,King
+L02024,contradiction,rating,9.9,8.4
+L02030,contradiction,room_size,29.857313025853795,38.814506933609934
+L02033,impossible_value,price,218.4283177456016,-1.0
+L02046,contradiction,num_beds,2,3
+L02052,impossible_value,price,474.3300773150203,-1.0
+L02061,contradiction,view,City,Mountain
+L02070,contradiction,num_beds,1,2
+L02071,contradiction,room_size,85.39015746553227,123.81572832502178
+L02077,contradiction,bed_size,Queen,King
+L02088,contradiction,room_size,25.851247746056153,19.388435809542116
+L02089,contradiction,num_beds,2,1
+L02096,contradiction,room_size,40.43541109201873,52.56603441962435
+L02115,contradiction,meals,All inclusive,Full board
+L02129,contradiction,room_type,Family,Executive
+L02133,contradiction,room_size,17.257930194409294,12.94344764580697
+L02143,contradiction,bed_size,King,Twin
+L02144,contradiction,room_type,Superior,Studio
+L02168,contradiction,refundable,Non-refundable,Refundable
+L02174,contradiction,refundable,Refundable,Non-refundable
+L02177,impossible_value,price,616.0140273561916,-1.0
+L02184,impossible_value,price,598.8369289143518,0.0
+L02190,contradiction,refundable,Refundable,Non-refundable
+L02200,contradiction,num_beds,1,3
+L02204,contradiction,bed_size,Double,King
+L02207,contradiction,meals,Breakfast,Room only
+L02211,contradiction,num_beds,2,1
+L02214,contradiction,room_size,31.156446653045005,23.367334989783753
+L02223,contradiction,meals,Full board,Room only
+L02228,contradiction,view,City,Pool
+L02233,contradiction,num_beds,3,2
+L02234,contradiction,room_size,38.44829519677436,24.991391877903336
+L02235,contradiction,meals,Breakfast,All inclusive
+L02253,contradiction,num_beds,2,1
+L02269,contradiction,refundable,Refundable,Non-refundable
+L02274,contradiction,meals,Breakfast,All inclusive
+L02292,impossible_value,rating,8.0,92.0
+L02296,contradiction,bed_size,Double,Twin
+L02303,contradiction,room_type,Deluxe,Superior
+L02316,contradiction,view,City,Mountain
+L02336,contradiction,bed_size,King,Twin
+L02337,contradiction,num_beds,1,3
+L02339,impossible_value,num_beds,1,11
+L02345,contradiction,bed_size,Double,Queen
+L02355,contradiction,view,Garden,City
+L02356,contradiction,num_beds,1,3
+L02362,contradiction,bed_size,Twin,Double
+L02371,contradiction,meals,Full board,Breakfast
+L02376,contradiction,room_size,30.957799014607065,44.88880857118024
+L02377,contradiction,room_type,Family,Executive
+L02377,impossible_value,room_size,31.66672041729235,421.2470993956854
+L02378,contradiction,meals,Breakfast,Half board
+L02379,contradiction,room_size,39.19240386734492,29.39430290050869
+L02389,contradiction,num_beds,1,2
+L02391,contradiction,rating,8.7,7.7
+L02395,contradiction,bed_size,King,Double
+L02396,contradiction,view,Mountain,Pool
+L02396,impossible_value,price,297.0471045848912,0.0
+L02402,impossible_value,num_beds,1,12
+L02402,impossible_value,price,202.5703568980907,0.0
+L02407,contradiction,meals,Half board,Breakfast
+L02413,impossible_value,rating,7.3,11.0
+L02419,contradiction,bed_size,King,Double
+L02439,contradiction,refundable,Non-refundable,Refundable
+L02439,impossible_value,rating,7.1,11.0
+L02441,impossible_value,price,156.92800383702377,-50.0
+L02445,impossible_value,price,301.6887926808665,-1.0
+L02449,contradiction,num_beds,2,3
+L02465,contradiction,meals,Room only,Breakfast
+L02471,contradiction,bed_size,Queen,King
+L02471,contradiction,meals,Breakfast,All inclusive
+L02472,contradiction,rating,7.7,5.7
+L02480,contradiction,room_type,Superior,Standard
+L02488,contradiction,bed_size,Double,King
+L02498,contradiction,room_type,Standard,Studio
+L02504,contradiction,refundable,Refundable,Non-refundable
+L02509,impossible_value,room_size,30.176963953398563,704.6256625328637
+L02513,contradiction,view,Pool,Sea
+L02514,contradiction,room_size,32.067285855941286,20.84373580636184
+L02519,contradiction,num_beds,1,3
+L02522,contradiction,bed_size,King,Double
+L02526,impossible_value,price,93.60294498834568,-1.0
+L02528,impossible_value,num_beds,1,99
+L02534,contradiction,meals,Room only,Breakfast
+L02535,impossible_value,room_size,34.15993950300312,2.1118776266886488
+L02538,contradiction,num_beds,1,2
+L02539,contradiction,num_beds,1,2
+L02549,contradiction,room_type,Junior Suite,Executive
+L02563,contradiction,rating,7.6,6.1
+L02575,contradiction,view,City,Sea
+L02598,contradiction,view,Sea,Mountain
+L02612,impossible_value,rating,8.7,11.0
+L02619,impossible_value,price,380.2929087918991,-50.0
+L02628,impossible_value,price,233.94581717987825,-120.0
+L02630,contradiction,view,Garden,Sea
+L02631,contradiction,refundable,Non-refundable,Refundable
+L02637,contradiction,room_size,30.607992334024445,22.955994250518334
+L02647,contradiction,view,City,Mountain
+L02651,contradiction,meals,Breakfast,Room only
+L02655,contradiction,num_beds,2,1
+L02660,contradiction,room_type,Standard,Studio
+L02665,impossible_value,num_beds,1,99
+L02667,contradiction,room_type,Junior Suite,Suite
+L02668,contradiction,room_size,24.82497643878163,18.61873232908622
+L02669,impossible_value,price,273.53620003090884,0.0
+L02676,contradiction,bed_size,Twin,Double
+L02679,contradiction,num_beds,1,3
+L02681,contradiction,refundable,Refundable,Non-refundable
+L02688,contradiction,bed_size,Twin,Double
+L02689,contradiction,room_size,19.317092670341797,14.487819502756349
+L02703,impossible_value,price,110.9844581828936,-120.0
+L02704,contradiction,num_beds,1,2
+L02709,contradiction,bed_size,King,Twin
+L02724,contradiction,num_beds,1,3
+L02730,contradiction,room_type,Junior Suite,Family
+L02731,impossible_value,price,143.67629703900985,0.0
+L02735,contradiction,rating,8.3,6.8
+L02742,contradiction,rating,8.7,6.7
+L02744,contradiction,num_beds,1,2
+L02751,contradiction,bed_size,Twin,King
+L02752,contradiction,view,Courtyard,Pool
+L02759,contradiction,room_type,Standard,Junior Suite
+L02765,impossible_value,rating,7.6,92.0
+L02770,impossible_value,rating,7.8,87.0
+L02775,impossible_value,room_size,31.9693871291094,2.556232871110911
+L02790,impossible_value,price,209.41778603558686,-50.0
+L02803,contradiction,room_type,Standard,Family
+L02809,impossible_value,room_size,30.94922439341739,488.9302199395355
+L02811,contradiction,num_beds,1,3
+L02831,impossible_value,num_beds,1,11
+L02833,impossible_value,rating,9.9,87.0
+L02834,impossible_value,price,179.2346489194256,-1.0
+L02849,impossible_value,num_beds,2,11
+L02862,contradiction,meals,Room only,All inclusive
+L02869,contradiction,view,Garden,City
+L02875,contradiction,view,Pool,City
+L02879,impossible_value,room_size,23.362321630807106,332.612205720059
+L02891,impossible_value,price,285.09995631492257,-50.0
+L02892,contradiction,room_size,26.112425950965545,19.58431946322416
+L02903,impossible_value,rating,9.3,45.0
+L02904,contradiction,rating,7.6,5.6
+L02920,contradiction,rating,7.5,5.5
+L02932,contradiction,room_type,Standard,Junior Suite
+L02946,impossible_value,num_beds,1,22
+L02953,contradiction,room_type,Deluxe,Standard
+L02955,contradiction,meals,Room only,All inclusive
+L02957,contradiction,room_size,26.293888529899075,17.0910275444344
+L02974,contradiction,num_beds,2,1
+L02979,contradiction,refundable,Refundable,Non-refundable
+L02981,contradiction,room_type,Standard,Superior
+L02982,contradiction,room_type,Standard,Junior Suite
+L02982,contradiction,room_size,24.12917074525824,34.98729758062444
+L02982,impossible_value,num_beds,1,12
+L02984,contradiction,meals,Room only,Breakfast
+L02988,contradiction,bed_size,Queen,Twin
+L02990,contradiction,bed_size,King,Queen
+L02996,impossible_value,rating,8.8,92.0
+L03002,contradiction,room_type,Studio,Superior
+L03006,contradiction,bed_size,King,Double
+L03025,contradiction,num_beds,1,3
+L03025,impossible_value,price,89.75266617778223,-50.0
+L03032,contradiction,bed_size,Twin,King
+L03039,contradiction,room_size,31.921353146681057,41.49775909068538
+L03042,contradiction,meals,All inclusive,Half board
+L03043,contradiction,view,Mountain,Garden
+L03056,contradiction,bed_size,Queen,Double
+L03057,contradiction,room_size,40.63850745013645,58.925835802697854
+L03078,contradiction,refundable,Refundable,Non-refundable
+L03082,contradiction,num_beds,1,3
+L03087,contradiction,meals,Breakfast,Full board
+L03095,contradiction,room_type,Deluxe,Suite
+L03095,contradiction,bed_size,King,Double
+L03105,contradiction,num_beds,2,3
+L03112,impossible_value,num_beds,1,22
+L03114,contradiction,bed_size,Double,Queen
+L03118,contradiction,room_type,Standard,Junior Suite
+L03118,contradiction,refundable,Non-refundable,Refundable
+L03119,contradiction,num_beds,2,3
+L03130,contradiction,meals,Full board,Half board
+L03138,contradiction,room_type,Junior Suite,Studio
+L03140,contradiction,num_beds,1,2
+L03148,contradiction,room_type,Deluxe,Family
+L03149,contradiction,view,Garden,Mountain
+L03151,contradiction,rating,7.7,6.7
+L03159,contradiction,refundable,Non-refundable,Refundable
+L03161,contradiction,view,Mountain,City
+L03169,contradiction,room_size,20.51650260890053,26.67145339157069
+L03170,contradiction,refundable,Non-refundable,Refundable
+L03192,contradiction,bed_size,Queen,Double
+L03199,contradiction,refundable,Non-refundable,Refundable
+L03201,contradiction,num_beds,1,2
+L03201,contradiction,meals,Half board,Breakfast
+L03211,contradiction,meals,Full board,Half board
+L03228,contradiction,room_type,Family,Junior Suite
+L03228,impossible_value,rating,8.4,87.0
+L03235,contradiction,meals,Breakfast,Half board
+L03236,contradiction,refundable,Non-refundable,Refundable
+L03240,impossible_value,price,174.75815659402593,-50.0
+L03246,contradiction,room_type,Deluxe,Studio
+L03265,contradiction,room_type,Deluxe,Junior Suite
+L03266,impossible_value,rating,8.8,45.0
+L03268,contradiction,bed_size,King,Twin
+L03269,contradiction,room_size,26.182764213321263,37.96500810931583
+L03271,contradiction,meals,Breakfast,Full board
+L03282,contradiction,meals,Breakfast,Full board
+L03282,contradiction,rating,8.4,6.4
+L03287,contradiction,refundable,Non-refundable,Refundable
+L03291,impossible_value,price,238.67073245773952,-120.0
+L03294,impossible_value,price,153.2395884429845,-1.0
+L03295,contradiction,rating,8.5,7.0
+L03306,contradiction,view,City,Courtyard
+L03314,contradiction,num_beds,2,3
+L03315,impossible_value,price,235.9562367349429,-50.0
+L03319,impossible_value,num_beds,2,0
+L03320,contradiction,meals,All inclusive,Half board
+L03322,contradiction,bed_size,King,Double
+L03324,contradiction,bed_size,Double,King
+L03334,contradiction,meals,Half board,Breakfast
+L03369,impossible_value,rating,8.4,11.0
+L03369,impossible_value,price,113.23357874532982,-50.0
+L03377,contradiction,rating,8.7,6.7
+L03378,contradiction,view,Mountain,Garden
+L03384,contradiction,view,Garden,Mountain
+L03391,contradiction,refundable,Refundable,Non-refundable
+L03396,contradiction,room_type,Superior,Family
+L03397,contradiction,room_size,26.47047994189983,34.41162392446978
+L03397,contradiction,meals,Breakfast,Room only
+L03400,contradiction,meals,Full board,Room only
+L03401,contradiction,refundable,Non-refundable,Refundable
+L03405,contradiction,bed_size,Queen,King
+L03414,impossible_value,price,254.88992554742524,0.0
+L03426,impossible_value,num_beds,1,0
+L03436,contradiction,bed_size,Double,Queen
+L03446,contradiction,room_size,29.20618595381306,37.96804173995698
+L03448,contradiction,view,Courtyard,Pool
+L03448,contradiction,meals,Room only,Half board
+L03453,contradiction,room_size,23.63289276732827,17.7246695754962
+L03459,impossible_value,rating,7.4,87.0
+L03462,contradiction,room_type,Executive,Suite
+L03467,contradiction,room_size,50.38697492224157,32.75153369945702
+L03481,contradiction,room_type,Studio,Standard
+L03487,contradiction,bed_size,Queen,King
+L03488,contradiction,room_size,21.0133573879574,27.31736460434462
+L03491,contradiction,rating,8.5,7.5
+L03506,contradiction,refundable,Refundable,Non-refundable
+L03509,contradiction,room_type,Deluxe,Suite
+L03512,contradiction,room_type,Superior,Junior Suite
+L03514,contradiction,room_type,Superior,Junior Suite
+L03517,contradiction,refundable,Refundable,Non-refundable
+L03519,contradiction,room_size,18.441501903902957,23.973952475073844
+L03522,contradiction,bed_size,Queen,Double
+L03524,contradiction,room_type,Executive,Suite
+L03525,contradiction,view,Courtyard,Sea
+L03531,impossible_value,rating,8.9,11.0
+L03555,impossible_value,rating,7.8,-1.0
+L03578,impossible_value,num_beds,1,12
+L03579,contradiction,view,Pool,City
+L03584,contradiction,room_type,Deluxe,Superior
+L03593,contradiction,room_type,Superior,Executive
+L03605,contradiction,num_beds,2,3
+L03611,contradiction,meals,Breakfast,Half board
+L03617,contradiction,refundable,Refundable,Non-refundable
+L03619,contradiction,room_type,Standard,Superior
+L03619,contradiction,room_size,20.169631203314495,13.110260282154423
+L03650,contradiction,room_type,Deluxe,Suite
+L03652,contradiction,num_beds,2,1
+L03655,contradiction,meals,Room only,All inclusive
+L03657,contradiction,room_size,28.254807343577127,40.969470648186835
+L03660,contradiction,num_beds,2,3
+L03687,impossible_value,price,194.58006276393164,-50.0
+L03688,contradiction,num_beds,3,2
+L03691,contradiction,room_type,Superior,Deluxe
+L03692,impossible_value,room_size,28.801443734805133,503.02839453158674
+L03701,contradiction,rating,7.2,5.7
+L03704,contradiction,view,Courtyard,Sea
+L03715,contradiction,num_beds,2,1
+L03723,contradiction,room_type,Superior,Studio
+L03739,contradiction,refundable,Refundable,Non-refundable
+L03743,contradiction,meals,Half board,Breakfast
+L03746,contradiction,room_type,Deluxe,Studio
+L03751,contradiction,num_beds,2,1
+L03776,contradiction,room_type,Standard,Studio
+L03789,contradiction,room_size,30.676287445637666,23.00721558422825
+L03802,contradiction,room_type,Deluxe,Suite
+L03815,contradiction,bed_size,Twin,Double
+L03819,contradiction,num_beds,2,3
+L03821,contradiction,room_type,Executive,Family
+L03825,contradiction,num_beds,2,3
+L03826,contradiction,view,Pool,Mountain
+L03826,impossible_value,rating,7.3,-1.0
+L03829,contradiction,view,City,Courtyard
+L03835,impossible_value,room_size,36.504932762812615,157.68893441034766
+L03835,contradiction,view,Courtyard,Pool
+L03841,contradiction,num_beds,1,2
+L03842,contradiction,num_beds,1,3
+L03844,impossible_value,price,173.23843891525053,-120.0
+L03848,contradiction,refundable,Non-refundable,Refundable
+L03851,contradiction,room_size,33.061673529489745,24.796255147117307
+L03862,contradiction,room_type,Junior Suite,Deluxe
+L03862,contradiction,room_size,36.007313349996764,52.210604357495306
+L03875,contradiction,num_beds,2,3
+L03876,contradiction,room_type,Standard,Junior Suite
+L03887,contradiction,num_beds,1,2
+L03888,impossible_value,num_beds,2,22
+L03890,contradiction,refundable,Non-refundable,Refundable
+L03899,contradiction,room_type,Executive,Studio
+L03904,contradiction,num_beds,4,3
+L03905,contradiction,bed_size,King,Queen
+L03908,contradiction,room_type,Standard,Junior Suite
+L03909,impossible_value,num_beds,1,20
+L03911,contradiction,room_type,Studio,Suite
+L03916,contradiction,meals,Half board,Breakfast
+L03921,contradiction,num_beds,2,3
+L03922,contradiction,refundable,Refundable,Non-refundable
+L03923,contradiction,refundable,Refundable,Non-refundable
+L03935,contradiction,refundable,Refundable,Non-refundable
+L03939,impossible_value,num_beds,2,12
+L03948,contradiction,bed_size,Twin,Queen
+L03949,contradiction,room_size,41.21353012789302,30.910147595919767
