@@ -1,0 +1,17 @@
+field,in_text,extracted,correct,wrong,invented,missed,precision,recall,method
+room_type,285,285,285,0,0,0,1.0,1.0,Rules
+room_size,223,223,223,0,0,0,1.0,1.0,Rules
+num_beds,256,256,256,0,0,0,1.0,1.0,Rules
+bed_size,279,279,279,0,0,0,1.0,1.0,Rules
+view,243,243,243,0,0,0,1.0,1.0,Rules
+meals,243,243,243,0,0,0,1.0,1.0,Rules
+refundable,224,224,224,0,0,0,1.0,1.0,Rules
+rating,131,131,131,0,0,0,1.0,1.0,Rules
+room_type,285,285,285,0,0,0,1.0,1.0,LLM
+room_size,223,223,223,0,0,0,1.0,1.0,LLM
+num_beds,256,257,256,0,1,0,0.996,1.0,LLM
+bed_size,279,280,279,0,1,0,0.996,1.0,LLM
+view,243,242,233,9,0,1,0.963,0.959,LLM
+meals,243,243,243,0,0,0,1.0,1.0,LLM
+refundable,224,224,224,0,0,0,1.0,1.0,LLM
+rating,131,131,131,0,0,0,1.0,1.0,LLM

@@ -60,9 +60,22 @@ Explore the generated data. Look for things like:
 Finally, create some graphs to demonstrate these findings and save them in the output folder
 
 
-## 3. Extracting attributes from text (LLM or fallback rules) and validation pipeline
+## 3. Extracting attributes from text (LLM or rules) and validation pipeline
+Use two methods to extract field values from the description text:
+- Use rules to extract the data, things like:
+    - finding units and the number that came before them (if not too far in the text and make sure to look for a few variants of the units)
+    - look for key words like beds, meals, payment, cost, rating, reviews etc.
+    - if you have other rule types, ask me
+
+- Use an trained local LLM (e.g. from ollama), make sure it can run on my machine easily (if compressed to 4-bit, make sure it's no more than 14B parameters). Use this model to extract the information from the descriptions to the fields.
+
+Create a notebook 02_description_information.ipynb.
+Mark values that are different between the field and the description and summarize them in a notebook.
+In the notebook Show an analysis of the two methods of extracting information from the description, how much information each method extracted, in which fields etc.
+Also write the amount of time it took each method
 
 ## 4. Feature engineering, baselines and ML model
+
 
 ## 5. Evaluation and error analysis
 

@@ -1,0 +1,9 @@
+field,listings,found_by_rules,found_by_llm,only_rules,only_llm
+room_type,400,285,285,0,0
+bed_size,400,279,280,0,1
+num_beds,400,256,257,0,1
+meals,400,243,243,0,0
+view,400,243,242,1,0
+refundable,400,224,224,0,0
+room_size,400,223,223,0,0
+rating,400,131,131,0,0

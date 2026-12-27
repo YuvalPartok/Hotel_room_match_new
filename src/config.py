@@ -21,6 +21,17 @@ CANONICAL_CSV = TRUTH_DIR / "canonical_rooms.csv"
 LABELS_CSV = TRUTH_DIR / "listing_labels.csv"
 ISSUES_CSV = TRUTH_DIR / "injected_issues.csv"
 
+# Step 3 outputs: extracted attributes and the cleaned listings.
+PROCESSED_DIR = ROOT / "data" / "processed"
+RULES_CSV = PROCESSED_DIR / "extracted_rules.csv"
+LLM_CSV = PROCESSED_DIR / "extracted_llm.csv"
+LLM_CACHE = PROCESSED_DIR / "llm_cache.jsonl"  # lets a stopped run resume
+COMPARISON_CSV = PROCESSED_DIR / "field_text_comparison.csv"
+CLEAN_CSV = PROCESSED_DIR / "listings_clean.csv"
+
+# Hand-written descriptions with wording that never appears in the dataset.
+UNSEEN_CSV = ROOT / "data" / "evaluation" / "unseen_wording.csv"
+
 # --------------------------------------------------------------------------
 # Dataset size
 # --------------------------------------------------------------------------
@@ -103,3 +114,17 @@ WORD_TYPO_RATE = 0.015
 SIZE_JITTER = 0.02              # suppliers measure rooms slightly differently
 RATING_NOISE = 0.25
 PRICE_NOISE = 0.05
+
+# --------------------------------------------------------------------------
+# Step 3: extracting attributes from descriptions
+# --------------------------------------------------------------------------
+LLM_MODEL = "qwen3.5:4b-q4_K_M"  # 4 billion parameters, 4-bit, about 3.3 GB
+LLM_WORKERS = 8                  # parallel requests; start Ollama with OLLAMA_NUM_PARALLEL=8
+LLM_CHUNK = 100                  # listings per saved chunk
+LLM_SAMPLE = 400                 # listings the LLM reads, split evenly by supplier
+# The prompt was tuned on the first listings, so they are left out of the sample.
+N_TUNING_LISTINGS = 100
+
+# Two values count as equal within these limits. Suppliers round sizes.
+SIZE_TOLERANCE = 0.05     # relative
+RATING_TOLERANCE = 0.05   # points

@@ -131,3 +131,52 @@ def supplier_rating_bias(table):
     ax.grid(axis="x")
     fig.legend(loc="outside lower left", frameon=False, ncols=2)
     return fig
+
+
+def paired_bars(ax, names, series, label):
+    """Draw one bar per method for each name. `series` maps method -> values."""
+    for i, ((method, values), color) in enumerate(zip(series.items(), (BLUE, ORANGE))):
+        rows = [row + (i - 0.5) * 0.38 for row in range(len(names))]
+        bars = ax.barh(rows, values, height=0.34, color=color, label=method)
+        ax.bar_label(bars, labels=[label.format(v) for v in values], padding=4, fontsize=9)
+    ax.set_yticks(range(len(names)), names)
+    ax.invert_yaxis()
+    ax.xaxis.set_visible(False)
+    ax.spines["bottom"].set_visible(False)
+
+
+def extraction_coverage(table):
+    fig, ax = new_figure(
+        "Values extracted from descriptions",
+        f"Number of values found in the same {table['listings'].iloc[0]} listings", 8, 5.5)
+    paired_bars(ax, [FIELD_NAMES[f] for f in table["field"]],
+                {"Rules": table["found_by_rules"], "LLM": table["found_by_llm"]}, "{:.0f}")
+    fig.legend(loc="outside lower left", frameon=False, ncols=2)
+    return fig
+
+
+def extraction_accuracy(dataset, unseen):
+    """Overall precision and recall, on the dataset and on unseen wording."""
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.4), layout="constrained", sharex=True)
+    fig.suptitle("Accuracy of each method", x=0.01, ha="left", fontsize=13, fontweight="bold")
+    for ax, table, title in zip(axes, (dataset, unseen),
+                                ("Descriptions in the dataset", "Wording new to the rules")):
+        total = table.groupby("method")[["correct", "extracted", "in_text"]].sum()
+        series = {m: [100 * total.loc[m, "correct"] / total.loc[m, "extracted"],
+                      100 * total.loc[m, "correct"] / total.loc[m, "in_text"]]
+                  for m in ("Rules", "LLM")}
+        ax.set_title(title, loc="left", fontsize=10, color=MUTED, pad=10)
+        paired_bars(ax, ["Precision", "Recall"], series, "{:.1f}%")
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside lower left", frameon=False, ncols=2)
+    return fig
+
+
+def conflicts(table):
+    totals = table.groupby("field")[["conflicts", "comparable"]].sum()
+    rate = (100 * totals["conflicts"] / totals["comparable"]).sort_values(ascending=False)
+    fig, ax = new_figure(
+        "Field and description disagree",
+        "Share of listings with a conflict, where both sources give a value", 8, 4.2)
+    horizontal_bars(ax, [FIELD_NAMES[f] for f in rate.index], rate, "{:.1f}%")
+    return fig

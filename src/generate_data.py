@@ -310,6 +310,8 @@ def make_listing(rng, room, supplier):
         "canonical_room_id": room["canonical_room_id"],
         "offer_meals": truth["meals"], "offer_refundable": truth["refundable"],
         **{f"placement_{f}": p for f, p in placement.items()},
+        # What the description really says (sizes in sqm), to score Step 3.
+        **{f"text_{f}": in_text.get(f) for f in placement},
     }
     return listing, label, issues
 

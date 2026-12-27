@@ -38,3 +38,17 @@ CANONICAL_ROOMS = {
     "rating": ("DOUBLE", "True rating, before supplier bias"),
     "base_price_usd": ("DOUBLE", "Price for room only, non-refundable, in USD"),
 }
+
+# Attributes that can appear in a description, with their standard values.
+# None means the attribute is a number (sizes always in square meters).
+ATTRIBUTES = {
+    "room_type": ["Standard", "Superior", "Deluxe", "Executive", "Family", "Studio",
+                  "Junior Suite", "Suite"],
+    "room_size": None,
+    "num_beds": None,
+    "bed_size": ["Twin", "Double", "Queen", "King"],
+    "view": ["Sea", "City", "Garden", "Pool", "Mountain", "Courtyard"],
+    "meals": ["Room only", "Breakfast", "Half board", "Full board", "All inclusive"],
+    "refundable": ["Refundable", "Non-refundable"],
+    "rating": None,
+}

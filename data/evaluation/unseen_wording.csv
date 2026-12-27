@@ -1,0 +1,21 @@
+listing_id,description,room_type,room_size,num_beds,bed_size,view,meals,refundable,rating
+U01,"Spacious suite facing the ocean, 55 sqm, with one king bed",Suite,55,1,King,Sea,,,
+U02,"Basic room with a pair of twin beds, breakfast is on us",Standard,,2,Twin,,Breakfast,,
+U03,"Wake up to the sea from your deluxe room, dinner and breakfast in the price",Deluxe,,,,Sea,Half board,,
+U04,"You can cancel at any time and get your money back. 24 square metres, queen bed",,24,,Queen,,,Refundable,
+U05,"Money will not be returned if you cancel. Room looks onto the garden",,,,,Garden,,Non-refundable,
+U06,"Family room, sleeps four in two double beds, scored 8.6 by guests",Family,,2,Double,,,,8.6
+U07,"Premium studio of 30 square meters, looks out over the city skyline",Studio,30,,,City,,,
+U08,"All meals and drinks are covered, king bed, view of the pool",,,,King,Pool,All inclusive,,
+U09,"Morning buffet included, 2 single beds, rooms face the inner yard",,,2,Twin,Courtyard,Breakfast,,
+U10,"Executive floor room, size 35 m2, guests give it 9.1 out of 10",Executive,35,,,,,,9.1
+U11,"Breakfast, lunch and dinner included, one queen bed",,,1,Queen,,Full board,,
+U12,"Food is not part of the price. Standard room, 20 sqm",Standard,20,,,,Room only,,
+U13,"Mountain-facing superior room with a double bed",Superior,,,Double,Mountain,,,
+U14,"Small suite, partly separate living area, sea-facing balcony, no refunds",Junior Suite,,,,Sea,,Non-refundable,
+U15,"Enjoy the Alps from your window. Three queen beds, full refund if plans change",,,3,Queen,Mountain,,Refundable,
+U16,"DELUXE TWIN ROOM, 28 SQM, BKFST INCL",Deluxe,28,,Twin,,Breakfast,,
+U17,"Kitchenette studio, approx. 32 sqm, two beds, self catering",Studio,32,2,,,Room only,,
+U18,"Our guests rate this room 7.9. It has a kingsize bed and garden outlook",,,,King,Garden,,,7.9
+U19,"Payment is final. Suite measuring 60 sqm with pool outlook",Suite,60,,,Pool,,Non-refundable,
+U20,"Room for the whole family: 4 single beds, 45 sqm, lunch and dinner with breakfast",Family,45,4,Twin,,Full board,,

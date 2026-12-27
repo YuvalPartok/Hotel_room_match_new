@@ -1,0 +1,401 @@
+listing_id,room_type,room_size,num_beds,bed_size,view,meals,refundable,rating,valid_answer,invented_numbers,seconds
+L00102,Deluxe,33.82,1.0,Queen,Courtyard,,,,True,0,1.5213
+L00135,,,,King,City,Breakfast,Non-refundable,,True,1,1.5213
+L00145,,31.22,,,City,Breakfast,Refundable,,True,0,1.5213
+L00151,Suite,60.94,1.0,,,Breakfast,Refundable,8.1,True,0,1.5213
+L00163,Junior Suite,35.58,2.0,,,,Refundable,,True,0,1.5213
+L00179,,25.0,,Queen,Courtyard,,,,True,1,1.5213
+L00181,Standard,18.0,,,City,Room only,Refundable,7.8,True,0,1.5213
+L00190,Standard,,,Double,Courtyard,Full board,Non-refundable,,True,0,1.5213
+L00206,Deluxe,,1.0,Queen,,All inclusive,Non-refundable,6.9,True,0,1.5213
+L00217,Deluxe,30.0,1.0,Queen,Sea,Breakfast,Non-refundable,6.3,True,0,1.5213
+L00219,Family,32.0,,,Garden,Breakfast,Non-refundable,,True,0,1.5213
+L00237,Superior,,1.0,,,Breakfast,Non-refundable,,True,0,1.5213
+L00246,Studio,36.42,,Queen,Garden,,,,True,1,1.5213
+L00269,,18.67,,Queen,Pool,,Refundable,8.2,True,0,1.5213
+L00270,Superior,23.0,,,Pool,,,,True,0,1.5213
+L00275,Family,,2.0,Queen,,,Refundable,,True,0,1.5213
+L00280,Deluxe,,,King,,Half board,Refundable,,True,0,1.5213
+L00291,Deluxe,,1.0,Queen,,,Refundable,,True,0,1.5213
+L00292,,82.96,3.0,Queen,Garden,,,,True,0,1.5213
+L00302,Executive,,3.0,King,Courtyard,Room only,Refundable,,True,0,1.5213
+L00313,Studio,,1.0,Double,Courtyard,Room only,,,True,0,1.5213
+L00319,,,2.0,Twin,Courtyard,Room only,Refundable,,True,0,1.5213
+L00320,Deluxe,,1.0,King,Pool,Breakfast,Refundable,,True,0,1.5213
+L00322,,24.25,,Double,,Room only,Refundable,,True,0,1.5213
+L00332,Superior,27.0,1.0,Queen,Courtyard,Half board,Non-refundable,7.5,True,0,1.5213
+L00337,Deluxe,,1.0,King,Garden,Breakfast,,,True,0,1.5213
+L00339,Deluxe,31.0,,,,Breakfast,Non-refundable,7.5,True,0,1.5213
+L00340,Standard,,,Double,City,All inclusive,,,True,0,1.5213
+L00341,Superior,23.0,1.0,Queen,Garden,Breakfast,,,True,0,1.5213
+L00354,,,,King,Garden,Breakfast,Refundable,,True,1,1.5213
+L00364,,,,King,Pool,All inclusive,Non-refundable,,True,1,1.5213
+L00369,Superior,,,Twin,,Half board,,,True,1,1.5213
+L00380,Superior,22.0,2.0,,,Breakfast,Refundable,8.3,True,0,1.5213
+L00394,Executive,28.06,,Double,Courtyard,Breakfast,,,True,0,1.5213
+L00400,,,,,,,Refundable,7.7,True,0,1.5213
+L00419,,24.06,1.0,,,Breakfast,Non-refundable,,True,0,1.5213
+L00427,Standard,17.0,1.0,Queen,Garden,Room only,,,True,0,1.5213
+L00432,Deluxe,,1.0,,Pool,Breakfast,,,True,0,1.5213
+L00439,Standard,23.23,,,,Half board,Refundable,,True,0,1.5213
+L00442,Standard,23.0,,Double,Garden,,,,True,0,1.5213
+L00443,Superior,,,King,Courtyard,Half board,,,True,0,1.5213
+L00475,,26.66,,Twin,,,,7.8,True,0,1.5213
+L00477,Standard,22.0,2.0,Twin,,,Refundable,7.3,True,0,1.5213
+L00479,Executive,28.0,,King,,Breakfast,Refundable,,True,0,1.5213
+L00500,Executive,36.0,,Double,,,Refundable,,True,0,1.5213
+L00510,Standard,,1.0,,Mountain,Room only,Refundable,,True,0,1.5213
+L00514,Standard,20.0,2.0,,Pool,,,,True,0,1.5213
+L00524,Superior,,2.0,Double,,Room only,Non-refundable,,True,0,1.5213
+L00531,Superior,,,,,,,,True,0,1.5213
+L00548,Deluxe,35.95,1.0,Queen,Garden,,Refundable,,True,0,1.5213
+L00558,Standard,26.01,1.0,Double,,Breakfast,,8.7,True,0,1.5213
+L00561,Executive,42.0,2.0,Double,Sea,,,,True,0,1.5213
+L00562,Executive,38.0,,King,,Room only,Refundable,,True,0,1.5213
+L00575,,,2.0,Twin,Garden,Breakfast,Refundable,,True,0,1.5213
+L00578,Superior,30.38,,,Garden,Room only,,,True,0,1.5213
+L00594,Family,,4.0,Twin,Pool,,Refundable,,True,0,1.5213
+L00623,,29.64,1.0,Twin,City,Breakfast,,,True,0,1.5213
+L00639,,35.0,1.0,,,,,,True,0,1.5213
+L00641,Standard,,1.0,Double,Garden,Room only,Refundable,7.9,True,0,1.5213
+L00661,Deluxe,,1.0,,Garden,Breakfast,Non-refundable,,True,0,1.5213
+L00684,Standard,,,Double,Courtyard,All inclusive,,,True,0,1.5213
+L00690,Junior Suite,,2.0,Queen,Courtyard,,Non-refundable,9.5,True,0,1.5213
+L00700,,,,King,Garden,,Refundable,,True,0,1.5213
+L00703,Superior,,,,,Half board,Refundable,8.6,True,0,1.5213
+L00720,Superior,22.0,,,Pool,Half board,Refundable,,True,0,1.5213
+L00736,Deluxe,26.94,1.0,King,Courtyard,,,,True,0,1.5213
+L00766,Suite,83.0,,Queen,Courtyard,Room only,Refundable,6.5,True,0,1.5213
+L00777,Deluxe,38.0,,,Courtyard,Breakfast,Refundable,7.3,True,0,1.5213
+L00780,Suite,76.09,1.0,King,City,Breakfast,,,True,0,1.5213
+L00795,Executive,,2.0,Double,,Room only,,,True,0,1.5213
+L00797,Family,40.97,2.0,Queen,City,Breakfast,,7.8,True,0,1.5213
+L00812,,21.0,1.0,Double,,Breakfast,,7.6,True,0,1.5213
+L00828,Standard,25.46,,,Courtyard,,,9.7,True,0,1.5213
+L00842,,,2.0,Twin,,Breakfast,Refundable,,True,0,1.5213
+L00845,Suite,,3.0,Queen,Garden,All inclusive,,,True,0,1.5213
+L00848,,31.59,1.0,Double,,Room only,,,True,0,1.5213
+L00850,Deluxe,34.0,1.0,King,,,Refundable,,True,0,1.5213
+L00860,Studio,38.37,2.0,Twin,Pool,,Non-refundable,,True,0,1.5213
+L00872,Deluxe,36.33,,Queen,City,Room only,,,True,0,1.5213
+L00892,,,2.0,Queen,Garden,Breakfast,,8.6,True,0,1.5213
+L00894,Standard,17.0,1.0,,Pool,,Refundable,,True,0,1.5213
+L00904,,,4.0,Twin,,Breakfast,Non-refundable,,True,0,1.5213
+L00908,Studio,30.94,2.0,Twin,,Half board,Refundable,,True,0,1.5213
+L00909,,,,,,,,,True,0,1.5213
+L00932,,,1.0,King,,Room only,,7.6,True,0,1.5213
+L00935,Standard,,1.0,Twin,Garden,,,,True,0,1.5213
+L00952,Deluxe,27.0,1.0,,,Room only,Refundable,7.2,True,0,1.5213
+L00956,Superior,25.0,1.0,Queen,,Breakfast,Non-refundable,,True,0,1.5213
+L00962,Superior,21.46,,Twin,City,Room only,,,True,0,1.5213
+L00987,Family,33.0,4.0,Twin,Sea,,,,True,0,1.5213
+L00995,Superior,,1.0,,,,Refundable,,True,0,1.5213
+L01034,Standard,21.0,1.0,Double,Courtyard,,,,True,0,1.5213
+L01035,Superior,,2.0,Twin,,Room only,,,True,0,1.5213
+L01036,Suite,,,King,,Breakfast,Refundable,,True,1,1.5213
+L01045,Executive,29.0,,King,Courtyard,,,,True,1,1.5213
+L01057,Superior,,1.0,King,Pool,,,,True,0,1.5213
+L01062,Standard,,1.0,King,,All inclusive,Refundable,,True,0,1.5213
+L01087,Studio,,1.0,Queen,Pool,,Non-refundable,,True,0,1.5213
+L01089,,22.2,1.0,Queen,Mountain,,Non-refundable,,True,0,1.5213
+L01095,Deluxe,32.0,,Twin,City,Breakfast,,7.7,True,0,1.5213
+L01098,Executive,22.0,2.0,Twin,,Breakfast,,8.4,True,0,1.2714
+L01131,Studio,34.0,1.0,,Garden,Breakfast,,7.0,True,0,1.2714
+L01138,Superior,20.0,2.0,Twin,,,,,True,0,1.2714
+L01139,Standard,56.0,,,,,,,True,0,1.2714
+L01140,Studio,,1.0,,Pool,Room only,Refundable,,True,0,1.2714
+L01146,,,,King,Mountain,Half board,Refundable,,True,0,1.2714
+L01152,Deluxe,,,,City,,Non-refundable,,True,0,1.2714
+L01153,,28.15,2.0,Queen,Sea,Room only,,7.1,True,0,1.2714
+L01159,Superior,29.0,1.0,,City,,,7.2,True,0,1.2714
+L01161,,,2.0,Double,,Breakfast,,,True,0,1.2714
+L01164,Deluxe,,1.0,Double,Mountain,Room only,Non-refundable,,True,0,1.2714
+L01181,Superior,,2.0,,Courtyard,Breakfast,,,True,0,1.2714
+L01199,Executive,31.0,1.0,King,Pool,Half board,Non-refundable,7.6,True,0,1.2714
+L01206,Deluxe,,,,Garden,,,8.1,True,0,1.2714
+L01212,Standard,,,Queen,,Half board,Non-refundable,,True,0,1.2714
+L01214,,23.0,,Queen,Pool,Breakfast,Refundable,,True,0,1.2714
+L01215,,28.0,1.0,King,Pool,,,8.3,True,0,1.2714
+L01224,,16.82,3.0,Queen,Sea,Room only,Non-refundable,,True,0,1.2714
+L01228,Superior,,1.0,,,,,8.2,True,0,1.2714
+L01272,Standard,23.0,1.0,Double,,,Refundable,7.0,True,0,1.2714
+L01274,Deluxe,29.82,2.0,Queen,,Breakfast,Refundable,7.9,True,0,1.2714
+L01290,Family,49.52,4.0,Twin,,Full board,,,True,0,1.2714
+L01293,,,,Queen,City,All inclusive,,8.5,True,0,1.2714
+L01300,Executive,36.0,,King,Courtyard,,Non-refundable,,True,0,1.2714
+L01320,,,,,Pool,Room only,,10.0,True,0,1.2714
+L01322,Standard,,1.0,Double,Garden,Breakfast,,,True,0,1.2714
+L01332,Deluxe,30.0,,,City,Breakfast,Refundable,,True,0,1.2714
+L01342,Standard,17.0,1.0,Queen,Courtyard,Breakfast,,7.4,True,0,1.2714
+L01344,,,1.0,Double,,Breakfast,,,True,0,1.2714
+L01351,,,1.0,,Garden,Breakfast,,,True,0,1.2714
+L01353,Standard,,1.0,Double,,,Refundable,,True,0,1.2714
+L01382,,25.08,,King,Pool,All inclusive,,,True,1,1.2714
+L01407,,29.0,2.0,Queen,City,Breakfast,,,True,0,1.2714
+L01411,Superior,38.0,1.0,King,,Full board,Non-refundable,,True,0,1.2714
+L01412,,25.92,,,,Room only,,,True,0,1.2714
+L01413,,29.73,2.0,Twin,,,,,True,0,1.2714
+L01422,Standard,,1.0,Double,,Room only,Refundable,8.0,True,0,1.2714
+L01427,Superior,31.0,1.0,,Garden,Breakfast,Refundable,9.6,True,0,1.2714
+L01432,Family,,,Twin,Pool,Breakfast,Non-refundable,,True,0,1.2714
+L01438,Superior,25.0,,Queen,,Breakfast,Refundable,8.3,True,0,1.2714
+L01439,,,2.0,,,,Refundable,,True,0,1.2714
+L01440,Executive,33.0,2.0,,Courtyard,,,,True,0,1.2714
+L01444,Standard,17.0,,,Sea,All inclusive,Non-refundable,,True,0,1.2714
+L01467,Standard,,,,Courtyard,,Refundable,7.5,True,0,1.2714
+L01468,Executive,41.34,2.0,,Courtyard,Breakfast,Refundable,,True,0,1.2714
+L01472,Standard,20.0,1.0,,Courtyard,,,8.2,True,0,1.2714
+L01476,Standard,,,Twin,Sea,,,,True,1,1.2714
+L01485,Studio,,,Twin,Pool,Half board,Refundable,,True,0,1.2714
+L01486,Executive,38.93,2.0,Double,Garden,,Refundable,,True,0,1.2714
+L01489,Superior,23.32,3.0,Queen,,,Refundable,7.2,True,0,1.2714
+L01494,Deluxe,,2.0,Queen,Pool,Room only,Non-refundable,,True,0,1.2714
+L01506,Family,,4.0,,Pool,Breakfast,Refundable,,True,0,1.2714
+L01507,Junior Suite,,1.0,King,,Breakfast,,7.0,True,0,1.2714
+L01510,,,1.0,Queen,,,Non-refundable,,True,0,1.2714
+L01516,,46.0,,King,Mountain,Room only,,8.0,True,0,1.2714
+L01533,Standard,22.0,1.0,,Pool,,,7.9,True,0,1.2714
+L01539,Family,39.67,4.0,Twin,Courtyard,Half board,Refundable,,True,0,1.2714
+L01553,Deluxe,,,Queen,,,,,True,0,1.2714
+L01571,Studio,37.0,2.0,Twin,,Room only,Non-refundable,7.7,True,0,1.2714
+L01576,Superior,31.59,,Queen,,Breakfast,Refundable,,True,1,1.2714
+L01584,,34.1,1.0,Queen,Courtyard,Full board,Non-refundable,,True,0,1.2714
+L01586,Studio,30.0,1.0,Double,Courtyard,,,,True,0,1.2714
+L01590,Standard,19.0,1.0,Queen,Pool,Full board,,,True,0,1.2714
+L01593,Superior,,1.0,King,,,,,True,0,1.2714
+L01605,Standard,23.5,1.0,Queen,Garden,Breakfast,Refundable,7.5,True,0,1.2714
+L01606,Family,,3.0,Queen,Pool,,,,True,0,1.2714
+L01613,,30.57,1.0,Queen,Garden,,Refundable,,True,0,1.2714
+L01620,Standard,21.46,1.0,Queen,,Room only,Refundable,8.8,True,0,1.2714
+L01625,Superior,,2.0,,Courtyard,Room only,Refundable,,True,0,1.2714
+L01657,Junior Suite,,2.0,,City,All inclusive,Refundable,,True,0,1.2714
+L01666,Standard,18.0,,Double,,Room only,Refundable,,True,0,1.2714
+L01670,Standard,,,,,Room only,,,True,0,1.2714
+L01686,Studio,,1.0,Double,City,All inclusive,Refundable,,True,0,1.2714
+L01703,Deluxe,27.0,,,Pool,,,,True,0,1.2714
+L01704,Deluxe,30.0,2.0,Queen,Sea,,,8.2,True,0,1.2714
+L01708,Superior,28.0,,Queen,,Room only,Refundable,,True,0,1.2714
+L01712,Deluxe,,1.0,,City,All inclusive,,,True,0,1.2714
+L01716,Suite,25.92,1.0,,Courtyard,,Refundable,,True,0,1.2714
+L01718,Superior,,,,Pool,Room only,Refundable,7.2,True,0,1.2714
+L01735,,60.0,4.0,,Pool,Breakfast,Refundable,7.3,True,0,1.2714
+L01767,Superior,,2.0,Queen,,Full board,,8.3,True,0,1.2714
+L01769,Standard,,,,,,,,True,0,1.2714
+L01771,Standard,,1.0,Queen,,,Non-refundable,,True,0,1.2714
+L01783,,,,,,Room only,Refundable,,True,0,1.2714
+L01788,Standard,25.0,1.0,,,Breakfast,,,True,0,1.2714
+L01795,Deluxe,33.82,1.0,King,Sea,,Non-refundable,9.2,True,0,1.2714
+L01798,Standard,17.0,1.0,Queen,Mountain,Breakfast,Refundable,9.0,True,0,1.2714
+L01802,Standard,18.0,,Queen,Courtyard,All inclusive,,,True,0,1.2714
+L01803,Standard,21.0,,,Courtyard,,Refundable,,True,0,1.2714
+L01809,Deluxe,26.2,2.0,,Courtyard,,Refundable,,True,0,1.2714
+L01812,Executive,52.0,,Double,City,Room only,Non-refundable,,True,0,1.2714
+L01824,,25.0,1.0,,,Room only,Refundable,,True,0,1.2714
+L01829,,37.0,1.0,King,,Half board,Non-refundable,7.8,True,0,1.2714
+L01833,Superior,,2.0,,Courtyard,Breakfast,,,True,0,1.2714
+L01883,Family,45.34,3.0,Twin,Courtyard,All inclusive,Refundable,8.5,True,0,1.2714
+L01887,Junior Suite,,,King,,Breakfast,Refundable,,True,1,1.2714
+L01897,Standard,,,Queen,Garden,,,8.4,True,0,1.2714
+L01915,Deluxe,36.0,2.0,Queen,,All inclusive,,8.4,True,0,1.2714
+L01917,Junior Suite,47.85,2.0,Queen,Garden,Half board,Refundable,7.0,True,0,1.2714
+L01938,Standard,,,,,Room only,Non-refundable,,True,0,1.2714
+L01990,Standard,,,Queen,Pool,Room only,Refundable,9.0,True,0,0.9851
+L01997,Studio,,,Queen,City,,,,True,1,0.9851
+L02004,Studio,28.0,1.0,,,Breakfast,Refundable,7.0,True,0,0.9851
+L02008,Superior,30.0,1.0,King,Pool,Breakfast,Non-refundable,,True,0,0.9851
+L02031,,,,,Mountain,Room only,Refundable,,True,0,0.9851
+L02041,Superior,24.53,,Queen,Pool,Half board,,,True,0,0.9851
+L02075,Studio,31.0,,Double,,Room only,,7.7,True,0,0.9851
+L02078,Deluxe,32.24,1.0,Queen,,,,,True,0,0.9851
+L02080,Studio,,1.0,,Garden,Breakfast,,,True,0,0.9851
+L02090,Junior Suite,44.04,1.0,King,Pool,,,7.8,True,0,0.9851
+L02124,Family,37.35,4.0,Twin,,Breakfast,,9.3,True,0,0.9851
+L02135,Deluxe,,2.0,Queen,,,,,True,0,0.9851
+L02140,,,,King,Garden,Breakfast,Non-refundable,,True,0,0.9851
+L02141,Deluxe,36.79,1.0,King,Pool,,Refundable,10.0,True,0,0.9851
+L02169,,,1.0,Queen,,,,,True,0,0.9851
+L02170,,25.83,,King,City,,Refundable,,True,1,0.9851
+L02184,Junior Suite,,1.0,King,City,,,9.1,True,0,0.9851
+L02204,,16.54,1.0,King,,,,,True,0,0.9851
+L02211,,,1.0,,Pool,Room only,,,True,0,0.9851
+L02217,Deluxe,,1.0,,,,,7.2,True,0,0.9851
+L02233,Family,41.0,2.0,Twin,City,,,,True,0,0.9851
+L02252,Executive,35.12,,Double,City,,Non-refundable,8.7,True,0,0.9851
+L02279,Standard,21.46,1.0,,,,,7.0,True,0,0.9851
+L02286,Executive,35.67,,Double,Pool,Breakfast,,8.1,True,0,0.9851
+L02292,,,,Twin,City,,Non-refundable,8.0,True,0,0.9851
+L02328,Junior Suite,,2.0,Queen,Pool,Room only,,10.0,True,0,0.9851
+L02330,,,,Twin,,Half board,,,True,1,0.9851
+L02348,,21.0,1.0,King,,,Refundable,,True,0,0.9851
+L02394,Deluxe,,,Queen,Garden,,,,True,0,0.9851
+L02395,Superior,,,Double,,Full board,,6.7,True,0,0.9851
+L02403,,26.0,2.0,,,,Refundable,,True,0,0.9851
+L02413,Standard,25.83,,Queen,Pool,,,,True,0,0.9851
+L02418,,40.69,,Twin,Mountain,,,,True,1,0.9851
+L02426,Deluxe,,,,Pool,All inclusive,Non-refundable,,True,0,0.9851
+L02431,Standard,25.46,1.0,Queen,,Room only,Refundable,,True,0,0.9851
+L02435,Junior Suite,40.88,2.0,Queen,,Room only,Non-refundable,,True,0,0.9851
+L02440,Superior,,,,,Full board,Refundable,,True,0,0.9851
+L02441,Standard,19.0,2.0,Twin,Courtyard,,,8.1,True,0,0.9851
+L02444,Standard,,,Double,Sea,Full board,Refundable,,True,0,0.9851
+L02445,Family,,,Queen,Pool,,,7.4,True,0,0.9851
+L02446,,32.89,4.0,Twin,Sea,Breakfast,Refundable,8.2,True,0,0.9851
+L02450,Standard,26.0,1.0,Double,Garden,,,,True,0,0.9851
+L02459,Suite,,3.0,Queen,City,Room only,Refundable,,True,0,0.9851
+L02462,,32.0,3.0,Twin,,Full board,Non-refundable,,True,0,0.9851
+L02473,Studio,38.37,1.0,,Garden,Breakfast,Refundable,,True,0,0.9851
+L02491,Family,,,Twin,City,Full board,,7.3,True,0,0.9851
+L02514,,21.0,,King,Courtyard,,Non-refundable,9.1,True,0,0.9851
+L02527,,,1.0,Double,Courtyard,,,,True,0,0.9851
+L02539,,31.0,2.0,Queen,Sea,,Refundable,6.6,True,0,0.9851
+L02543,Superior,,2.0,Twin,Garden,Breakfast,Non-refundable,,True,0,0.9851
+L02544,,24.0,,,Pool,Room only,Non-refundable,,True,0,0.9851
+L02545,Deluxe,,2.0,Queen,Courtyard,Half board,,7.2,True,0,0.9851
+L02552,,,2.0,Queen,Pool,Breakfast,Refundable,,True,0,0.9851
+L02553,Family,,,Twin,Sea,,,,True,0,0.9851
+L02574,Standard,19.32,1.0,Double,Courtyard,Half board,,8.6,True,0,0.9851
+L02575,Standard,,1.0,,Sea,Room only,,7.0,True,0,0.9851
+L02576,Superior,22.67,,Twin,City,Breakfast,,,True,1,0.9851
+L02595,,,2.0,,Courtyard,All inclusive,Refundable,9.0,True,0,0.9851
+L02596,Superior,30.0,2.0,,Courtyard,Breakfast,Refundable,,True,0,0.9851
+L02618,,,1.0,,Garden,,,,True,0,0.9851
+L02625,,,1.0,King,Courtyard,,Refundable,8.4,True,0,0.9851
+L02640,Superior,30.0,,Queen,Courtyard,,Refundable,,True,0,0.9851
+L02643,Standard,21.0,,Twin,,Room only,,,True,0,0.9851
+L02646,Deluxe,27.0,1.0,,Courtyard,,,,True,0,0.9851
+L02657,Junior Suite,45.15,,King,Courtyard,Breakfast,,7.8,True,0,0.9851
+L02659,Studio,28.0,,Twin,,,Refundable,,True,1,0.9851
+L02687,,34.47,1.0,King,City,All inclusive,,,True,0,0.9851
+L02712,,84.0,3.0,Queen,Garden,Breakfast,,,True,0,0.9851
+L02720,,18.86,2.0,Twin,Pool,Half board,Refundable,,True,0,0.9851
+L02726,Superior,21.09,2.0,Twin,,,Refundable,,True,0,0.9851
+L02731,,,1.0,,,Room only,Refundable,7.9,True,0,0.9851
+L02738,Deluxe,,1.0,Queen,Pool,,Refundable,,True,0,0.9851
+L02739,Superior,,,Queen,City,,,8.1,True,0,0.9851
+L02749,Deluxe,,1.0,Queen,,Breakfast,Refundable,,True,0,0.9851
+L02756,,19.32,1.0,Queen,,Breakfast,,8.1,True,0,0.9851
+L02765,,,1.0,Queen,Garden,,,,True,0,0.9851
+L02768,Standard,24.0,,,Mountain,Room only,,,True,0,0.9851
+L02770,Deluxe,,,,Courtyard,Room only,,7.8,True,0,0.9851
+L02778,Deluxe,,,,,,Non-refundable,,True,0,0.9851
+L02795,,39.0,2.0,,Garden,,Non-refundable,,True,0,0.9851
+L02797,,,1.0,,City,,,7.3,True,0,0.9851
+L02800,Deluxe,31.0,1.0,Queen,,Breakfast,Refundable,,True,0,0.9851
+L02808,Deluxe,,1.0,,Courtyard,Breakfast,Non-refundable,7.5,True,0,0.9851
+L02818,Standard,26.0,1.0,Queen,,,Non-refundable,7.4,True,0,0.9851
+L02842,,,,,Garden,Room only,,8.1,True,0,0.9851
+L02843,Deluxe,,,,Pool,Full board,Non-refundable,,True,0,0.9851
+L02844,Superior,25.55,1.0,Queen,,,Non-refundable,,True,0,0.9851
+L02847,,26.76,,Queen,Sea,Room only,,,True,0,0.9851
+L02860,Deluxe,,1.0,,City,Room only,Refundable,,True,0,0.9851
+L02885,,,1.0,King,,,Non-refundable,8.7,True,0,0.9851
+L02886,,,1.0,,Sea,Half board,Non-refundable,7.6,True,0,0.9851
+L02899,Family,47.94,2.0,Double,Sea,All inclusive,Non-refundable,8.2,True,0,0.9851
+L02901,,27.13,,Queen,,,Refundable,,True,1,0.9851
+L02902,,,2.0,Twin,,Half board,,8.6,True,0,0.9851
+L02911,Standard,,,Double,City,Room only,Refundable,,True,0,0.9851
+L02912,Standard,,,Double,,Breakfast,Refundable,8.0,True,0,0.9851
+L02928,Superior,32.0,1.0,,Pool,Breakfast,,7.5,True,0,0.9851
+L02936,,,1.0,Double,,Breakfast,,,True,0,0.9851
+L02941,Suite,,3.0,Queen,,Room only,Refundable,,True,0,0.9851
+L02942,Studio,27.0,1.0,Queen,Pool,Breakfast,Refundable,,True,0,0.9851
+L02946,Standard,19.32,1.0,Double,,,Non-refundable,,True,0,0.926
+L02955,Executive,,1.0,King,Courtyard,All inclusive,Non-refundable,,True,0,0.926
+L02964,Superior,,,King,,,,8.7,True,0,0.926
+L03002,Superior,,1.0,Double,,,Non-refundable,,True,0,0.926
+L03012,Family,,2.0,Double,Pool,,Refundable,,True,0,0.926
+L03028,Executive,,,King,,,Refundable,,True,0,0.926
+L03033,Standard,,,Double,City,Room only,Non-refundable,,True,0,0.926
+L03040,Suite,52.58,,Queen,Sea,Breakfast,Refundable,,True,0,0.926
+L03061,,24.0,,,,,Non-refundable,,True,0,0.926
+L03071,Family,,2.0,Double,,,,,True,0,0.926
+L03075,,36.0,1.0,Double,Pool,Room only,,8.1,True,0,0.926
+L03088,,,4.0,,Garden,,,,True,0,0.926
+L03092,,,1.0,King,,,Refundable,,True,0,0.926
+L03103,Superior,30.29,,Twin,,,Non-refundable,,True,1,0.926
+L03117,Superior,,2.0,Twin,,Half board,,,True,0,0.926
+L03128,,26.48,1.0,Queen,Courtyard,Half board,,,True,0,0.926
+L03131,,,2.0,Twin,,Room only,,8.3,True,0,0.926
+L03151,Family,43.48,2.0,Double,Courtyard,Breakfast,,6.7,True,0,0.926
+L03154,Deluxe,,1.0,Queen,,,,,True,0,0.926
+L03159,Standard,17.0,1.0,Queen,,Half board,Refundable,,True,0,0.926
+L03176,,26.48,2.0,,,Breakfast,Refundable,,True,0,0.926
+L03179,,16.0,2.0,Twin,City,Full board,Non-refundable,,True,0,0.926
+L03199,,80.0,2.0,,Courtyard,,Refundable,8.7,True,0,0.926
+L03217,,25.0,1.0,Queen,,,Refundable,,True,0,0.926
+L03218,Suite,55.18,3.0,,Courtyard,Room only,,8.8,True,0,0.926
+L03225,,21.0,1.0,Double,,,Non-refundable,,True,0,0.926
+L03231,Executive,,1.0,King,,All inclusive,Non-refundable,,True,0,0.926
+L03244,Standard,,1.0,Double,City,Breakfast,,7.3,True,0,0.926
+L03250,Superior,22.0,1.0,Queen,Mountain,Room only,Non-refundable,,True,0,0.926
+L03255,,41.16,2.0,Double,,Breakfast,Non-refundable,7.1,True,0,0.926
+L03258,Standard,,,Queen,Courtyard,All inclusive,,7.7,True,0,0.926
+L03262,Junior Suite,42.92,2.0,,,Half board,Non-refundable,,True,0,0.926
+L03263,,30.84,,Double,,Breakfast,Refundable,,True,0,0.926
+L03269,Standard,38.0,1.0,Queen,,,Refundable,,True,0,0.926
+L03284,Superior,,,King,Sea,Breakfast,Refundable,,True,1,0.926
+L03315,Deluxe,,1.0,Queen,Sea,Breakfast,,,True,0,0.926
+L03323,Standard,,,,,Breakfast,Refundable,,True,0,0.926
+L03325,Standard,22.0,,Queen,Pool,Breakfast,,7.7,True,0,0.926
+L03338,Deluxe,,1.0,Queen,,Room only,Refundable,7.6,True,0,0.926
+L03342,Deluxe,34.0,1.0,Queen,Garden,Breakfast,,,True,0,0.926
+L03344,,30.47,2.0,,Courtyard,,,,True,0,0.926
+L03350,Standard,25.92,,,,Full board,,,True,0,0.926
+L03373,Executive,39.76,2.0,Double,,,Refundable,,True,0,0.926
+L03381,Deluxe,29.0,,Queen,Sea,Breakfast,Refundable,,True,0,0.926
+L03392,Deluxe,,2.0,Queen,City,Breakfast,,,True,0,0.926
+L03399,Studio,,1.0,,Garden,Breakfast,Refundable,,True,0,0.926
+L03410,,35.67,,King,Courtyard,,,,True,0,0.926
+L03417,,73.0,,Queen,Pool,Room only,,8.0,True,0,0.926
+L03422,Standard,19.0,1.0,,,,,7.2,True,0,0.926
+L03432,,,,,,,Non-refundable,,True,0,0.926
+L03441,,28.61,,King,Courtyard,,Refundable,9.8,True,0,0.926
+L03450,Family,,,Twin,,,Refundable,,True,0,0.926
+L03456,Standard,22.0,2.0,,City,,Refundable,,True,0,0.926
+L03458,,20.0,1.0,King,City,,,6.9,True,0,0.926
+L03465,Standard,,,,,Full board,Refundable,,True,0,0.926
+L03479,,40.32,,Double,,,Refundable,7.6,True,0,0.926
+L03480,,,2.0,,City,Breakfast,,,True,0,0.926
+L03481,Standard,,2.0,Twin,Courtyard,,Refundable,,True,0,0.926
+L03506,Junior Suite,38.0,2.0,Queen,Courtyard,,Non-refundable,,True,0,0.926
+L03507,Superior,24.0,2.0,Twin,Courtyard,,,,True,0,0.926
+L03530,Superior,25.0,1.0,,Pool,All inclusive,,,True,0,0.926
+L03531,Superior,,2.0,,Courtyard,Half board,Non-refundable,8.9,True,0,0.926
+L03535,Deluxe,,2.0,Queen,,All inclusive,Non-refundable,7.4,True,0,0.926
+L03536,Superior,22.02,1.0,,,,,,True,0,0.926
+L03554,Family,35.0,4.0,Twin,Garden,Breakfast,,7.8,True,0,0.926
+L03559,Deluxe,37.63,,King,,Breakfast,Refundable,,True,0,0.926
+L03584,Superior,,,King,,Breakfast,Non-refundable,,True,1,0.926
+L03590,Standard,,1.0,Queen,,Room only,Non-refundable,,True,0,0.926
+L03598,,,2.0,,Courtyard,Room only,Refundable,,True,0,0.926
+L03614,,,,Queen,Sea,,Refundable,,True,1,0.926
+L03629,Standard,,1.0,Queen,,,,,True,0,0.926
+L03651,Standard,18.0,1.0,,Courtyard,Room only,Non-refundable,,True,0,0.926
+L03665,Standard,,1.0,,,,,8.1,True,0,0.926
+L03674,Executive,36.0,,King,Pool,,,,True,1,0.926
+L03690,Family,,2.0,Queen,,All inclusive,,,True,0,0.926
+L03698,Family,48.0,4.0,Twin,,Breakfast,Non-refundable,8.2,True,0,0.926
+L03721,Studio,31.68,1.0,,,,Refundable,8.0,True,0,0.926
+L03755,Standard,17.0,1.0,Queen,,Breakfast,,,True,0,0.926
+L03759,Studio,30.0,1.0,Double,Garden,,,8.2,True,0,0.926
+L03760,,28.0,,,Courtyard,Room only,Non-refundable,8.2,True,0,0.926
+L03767,,20.0,,Double,Garden,Room only,Refundable,,True,0,0.926
+L03781,,23.0,2.0,Twin,Pool,,Refundable,,True,0,0.926
+L03783,Superior,,1.0,,,Room only,Non-refundable,,True,0,0.926
+L03785,,,2.0,Twin,,,,,True,0,0.926
+L03788,,19.51,2.0,,Pool,,Refundable,,True,0,0.926
+L03790,,,2.0,Twin,Garden,,Refundable,8.3,True,0,0.926
+L03807,Suite,,1.0,King,City,Breakfast,Non-refundable,8.4,True,0,0.926
+L03811,Junior Suite,49.0,1.0,,,,,,True,0,0.926
+L03812,Family,42.55,,Queen,Sea,,,9.0,True,0,0.926
+L03835,Junior Suite,,1.0,King,Pool,Room only,Non-refundable,,True,0,0.926
+L03861,Standard,19.79,1.0,,,Half board,Refundable,,True,0,0.926
+L03865,,21.93,,Double,,,Refundable,,True,0,0.926
+L03871,Deluxe,,1.0,King,City,Breakfast,,,True,0,0.926
+L03885,Standard,25.27,1.0,,Mountain,,Non-refundable,7.8,True,0,0.926
+L03890,,33.63,1.0,Queen,Courtyard,,Refundable,8.3,True,0,0.926
+L03891,Executive,34.0,1.0,King,,Room only,,8.2,True,0,0.926
+L03914,,31.0,,Double,,Room only,Refundable,7.2,True,0,0.926
+L03931,Deluxe,26.0,,Queen,City,Breakfast,Refundable,,True,1,0.926
+L03934,Family,43.0,,Twin,Garden,Room only,Refundable,,True,0,0.926
+L03950,Deluxe,,2.0,Queen,,,,,True,0,0.926
