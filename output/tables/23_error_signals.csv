@@ -1,0 +1,5 @@
+outcome,pairs,room_type_differs,bed_type_differs,bed_count_differs,view_differs,size_differs_over_5pct,view_unknown,size_unknown
+true match,1605,0.0,0.0,0.0,0.0,0.0,27.7882,19.19
+true non-match,3897,28.6887,55.8378,42.8022,59.7126,42.9048,27.2517,15.2168
+false match,57,0.0,0.0,0.0,0.0,0.0,68.4211,42.1053
+missed match,49,0.0,0.0,0.0,0.0,0.0,85.7143,65.3061

@@ -74,11 +74,54 @@ Mark values that are different between the field and the description and summari
 In the notebook Show an analysis of the two methods of extracting information from the description, how much information each method extracted, in which fields etc.
 Also write the amount of time it took each method
 
-## 4. Feature engineering, baselines and ML model
+
+## 4. Standartize the fields and create blocking
+Standartize the fields. Each field should have a standard writing so that the rows will be comparable. e.g. raw room type can be STD, standard, classic etc. I want you to create a table were each field has a unified standard values.
+
+Then I want you to create blocking meaning that I want you to identify plausible candidates for duplicates by looking at the hotel ID and either room type or room size that are the same or very similar.
 
 
-## 5. Evaluation and error analysis
+## 5. Feature engineering, baselines and ML model
+Create the features to be used by the ML model:
+- Bed type agreement.
+- View agreement.
+- Occupancy difference.
+- Breakfast agreement (give this one a smaller weight because it my change by supplier and still be the same room).
+- Room size difference.
+- You can suggest other features as well
 
-## 6. Streamlit dashboard
+Train an XGBoost model, a logistic regression model and you can suggest another model or two that you think can preform well.
+The models should compare all pairs from each blocking and decide whether they are duplicates.
 
-## 7. README, visualizations and GitHub cleanup
+
+## 6. Evaluation and error analysis
+Test each model against the ground truth and look at:
+- Specificity
+- Precision 
+- Recall
+- F1
+- PR-AUC
+- Inference time
+
+Create a confusion matrix and bar plots of the other metrics comparing the models.
+
+
+## 7. Streamlit dashboard
+Create a dashboard with 3 tabs:
+- 'The Problem' tab
+    - A pie plot of the listings number by each supplier and beneath it the accutal truth number of the rooms
+    - Shows the parameters of each room (num of beds, view, price, etc.) and gives examples of the differences of the attributes on different suppliers. Can be a table where the title row shows the attributes and the rows beneath if shows the different ways they are written by different suppliers.
+
+- 'The Solution' tab
+    - Pipeline (normalization and LLM extraction from text) - Show the normalization of all the types of attributes writings into a single value, Show the extraction of values from the description text by rules and LLM and a single plot of a comparison between them.
+    - Models - Show the table of the metrics of each model
+
+- 'The Business Insights' tab
+    - Show the mean difference of prices for the same room in different suppliers
+    - Show the number of duplicated listings that the models found
+    - Show the estimated value (mean difference of price times the number of rooms that had more than one listing). Make this one in bold
+
+    
+
+## 8. README, visualizations and GitHub cleanup
+Create a README file for the git folder with an explanation of the steps that we go through in this project. Make sure it's not too long and understandable. Put about 4-5 plots in the file (Of the data generation, the normalization and value extraction from the description, the models training and the fianancial value of this work)

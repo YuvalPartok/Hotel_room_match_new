@@ -1,0 +1,37 @@
+model,feature,pr_auc_drop
+Rule baseline,room_type_agree,0.0522
+Rule baseline,bed_type_agree,0.0727
+Rule baseline,view_agree,0.1074
+Rule baseline,bed_count_diff,0.0491
+Rule baseline,room_size_diff,0.0715
+Rule baseline,price_diff,0.0102
+Rule baseline,rating_diff,0.0032
+Rule baseline,breakfast_agree,0.0027
+Rule baseline,refund_agree,0.0045
+Logistic regression,room_type_agree,0.063
+Logistic regression,bed_type_agree,0.0723
+Logistic regression,view_agree,0.1273
+Logistic regression,bed_count_diff,0.0369
+Logistic regression,room_size_diff,0.1389
+Logistic regression,price_diff,0.0026
+Logistic regression,rating_diff,0.0001
+Logistic regression,breakfast_agree,0.001
+Logistic regression,refund_agree,0.0016
+Random forest,room_type_agree,0.0466
+Random forest,bed_type_agree,0.0993
+Random forest,view_agree,0.1984
+Random forest,bed_count_diff,0.0307
+Random forest,room_size_diff,0.1291
+Random forest,price_diff,0.0037
+Random forest,rating_diff,0.0002
+Random forest,breakfast_agree,0.0022
+Random forest,refund_agree,0.0019
+XGBoost,room_type_agree,0.0518
+XGBoost,bed_type_agree,0.0685
+XGBoost,view_agree,0.1382
+XGBoost,bed_count_diff,0.025
+XGBoost,room_size_diff,0.1316
+XGBoost,price_diff,0.0024
+XGBoost,rating_diff,0.0001
+XGBoost,breakfast_agree,0.0009
+XGBoost,refund_agree,0.0011

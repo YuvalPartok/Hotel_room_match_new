@@ -7,3 +7,5 @@ pytest==9.2.0
 ollama==0.6.5
 pydantic==2.14.4
 RapidFuzz==4.0.1
+scikit-learn==1.10.0
+xgboost==3.5.0

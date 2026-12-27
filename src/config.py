@@ -29,6 +29,13 @@ LLM_CACHE = PROCESSED_DIR / "llm_cache.jsonl"  # lets a stopped run resume
 COMPARISON_CSV = PROCESSED_DIR / "field_text_comparison.csv"
 CLEAN_CSV = PROCESSED_DIR / "listings_clean.csv"
 
+# Steps 4-6 outputs: standard wording, candidate pairs, features and predictions.
+STANDARD_VALUES_CSV = PROCESSED_DIR / "standard_values.csv"
+PAIRS_CSV = PROCESSED_DIR / "candidate_pairs.csv"
+FEATURES_CSV = PROCESSED_DIR / "pair_features.csv"
+PREDICTIONS_CSV = PROCESSED_DIR / "test_predictions.csv"
+MODELS_FILE = ROOT / "models" / "matchers.joblib"  # rebuilt by src.train, not in git
+
 # Hand-written descriptions with wording that never appears in the dataset.
 UNSEEN_CSV = ROOT / "data" / "evaluation" / "unseen_wording.csv"
 
@@ -128,3 +135,20 @@ N_TUNING_LISTINGS = 100
 # Two values count as equal within these limits. Suppliers round sizes.
 SIZE_TOLERANCE = 0.05     # relative
 RATING_TOLERANCE = 0.05   # points
+
+# --------------------------------------------------------------------------
+# Step 4: blocking
+# --------------------------------------------------------------------------
+# Two sizes are "very similar" within this relative difference (same as Step 3).
+BLOCKING_SIZE_TOLERANCE = SIZE_TOLERANCE
+
+# --------------------------------------------------------------------------
+# Steps 5-6: features, models and evaluation
+# --------------------------------------------------------------------------
+TEST_SHARE = 0.25     # share of hotels kept aside for the final test
+CV_FOLDS = 5          # folds of whole hotels, inside the training part
+N_JOBS = 4            # parallel workers, leaves the laptop usable
+
+# Meal plan and refund rule belong to the offer, not to the room: suppliers may
+# differ on them and still sell the same room. They get this relative weight.
+OFFER_WEIGHT = 0.3

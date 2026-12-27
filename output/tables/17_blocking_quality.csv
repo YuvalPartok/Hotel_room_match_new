@@ -1,0 +1,5 @@
+blocking_rule,pairs,true_matches,matches_kept_pct,pairs_removed_pct,match_share_pct
+Same hotel only,82204,6172,100.0,0.0,7.5
+Same room type,17308,5923,96.0,78.9,34.2
+Similar size,10321,4656,75.4,87.4,45.1
+Same type or similar size,21349,6118,99.1,74.0,28.7

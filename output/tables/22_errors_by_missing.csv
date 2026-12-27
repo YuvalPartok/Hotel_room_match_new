@@ -1,0 +1,5 @@
+unknown_room_attributes,true match,true non-match,false match,missed match,recall,precision
+0,598,1636,0,0,1.0,1.0
+1,682,1580,20,10,0.9855,0.9715
+2,292,592,29,25,0.9211,0.9097
+3 or more,33,89,8,14,0.7021,0.8049

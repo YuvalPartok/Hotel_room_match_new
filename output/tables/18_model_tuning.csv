@@ -1,0 +1,5 @@
+model,cv_pr_auc,threshold,best_settings
+Rule baseline,0.971,0.7108,none
+Logistic regression,0.9892,0.5579,alpha=1
+Random forest,0.9878,0.5185,"max_features=3, min_samples_leaf=5"
+XGBoost,0.9878,0.5457,"learning_rate=0.03, max_depth=3"

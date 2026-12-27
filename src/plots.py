@@ -1,4 +1,4 @@
-"""Step 2: one function per figure. Each takes a query result and returns a figure."""
+"""One function per figure. Each takes a query result and returns a figure."""
 
 import matplotlib
 
@@ -179,4 +179,64 @@ def conflicts(table):
         "Field and description disagree",
         "Share of listings with a conflict, where both sources give a value", 8, 4.2)
     horizontal_bars(ax, [FIELD_NAMES[f] for f in rate.index], rate, "{:.1f}%")
+    return fig
+
+
+# --------------------------------------------------------------------------
+# Step 6: model comparison
+# --------------------------------------------------------------------------
+FEATURE_NAMES = {
+    "room_type_agree": "Room type", "bed_type_agree": "Bed size", "view_agree": "View",
+    "bed_count_diff": "Number of beds", "room_size_diff": "Room size", "price_diff": "Price",
+    "rating_diff": "Rating", "breakfast_agree": "Breakfast", "refund_agree": "Refund rule",
+}
+
+
+def confusion_matrices(metrics):
+    """One matrix per model. Color shows the share of each true class (row)."""
+    fig, axes = plt.subplots(1, len(metrics), figsize=(11, 3.5), layout="constrained")
+    fig.suptitle("Confusion matrix of each model", x=0.01, ha="left", fontsize=13,
+                 fontweight="bold")
+    for ax, row in zip(axes, metrics.itertuples()):
+        counts = [[row.true_match, row.missed_match], [row.false_match, row.true_non_match]]
+        shares = [[value / sum(line) for value in line] for line in counts]
+        ax.pcolormesh(shares, cmap=BLUES, vmin=0, vmax=1, edgecolors="white", linewidth=2)
+        for i in range(2):
+            for j in range(2):
+                ax.text(j + 0.5, i + 0.5, f"{counts[i][j]:,}\n{shares[i][j]:.1%}", ha="center",
+                        va="center", color="white" if shares[i][j] > 0.5 else INK)
+        ax.set_title(row.model, loc="left", fontsize=10, color=MUTED, pad=8)
+        ax.set_xticks([0.5, 1.5], ["Match", "No match"])
+        ax.set_yticks([0.5, 1.5], ["Match", "No match"] if ax is axes[0] else ["", ""])
+        ax.set_xlabel("Predicted")
+        ax.set_aspect("equal")
+        ax.invert_yaxis()
+        ax.spines[:].set_visible(False)
+    axes[0].set_ylabel("Truth")
+    return fig
+
+
+def model_metrics(metrics):
+    """One panel per metric, every panel starting at zero."""
+    panels = {"specificity": "Specificity", "precision": "Precision", "recall": "Recall",
+              "f1": "F1", "pr_auc": "PR-AUC",
+              "ms_per_1000_pairs": "Inference time (ms per 1,000 pairs)"}
+    fig, axes = plt.subplots(2, 3, figsize=(12, 5), layout="constrained")
+    fig.suptitle("Model comparison on unseen hotels", x=0.01, ha="left", fontsize=13,
+                 fontweight="bold")
+    for ax, (column, title) in zip(axes.flat, panels.items()):
+        is_time = column == "ms_per_1000_pairs"
+        horizontal_bars(ax, metrics["model"], metrics[column], "{:.2f}" if is_time else "{:.3f}")
+        ax.set_xlim(0, metrics[column].max() * 1.2 if is_time else 1.15)
+        ax.set_title(title, loc="left", fontsize=10, color=MUTED, pad=8)
+        if ax not in axes[:, 0]:
+            ax.set_yticklabels([])
+    return fig
+
+
+def feature_importance(table, model):
+    drops = table[table["model"] == model].sort_values("pr_auc_drop", ascending=False)
+    fig, ax = new_figure(f"{model}: which features matter",
+                         "Drop in PR-AUC when the feature is shuffled", 8, 4.5)
+    horizontal_bars(ax, drops["feature"].map(FEATURE_NAMES), drops["pr_auc_drop"], "{:.3f}")
     return fig
