@@ -59,6 +59,9 @@ REFUND_PRICE = {"Refundable": 1.10, "Non-refundable": 1.00}
 # or nobody could tell which one a listing refers to.
 MIN_SIZE_GAP_SQM = 6
 
+# Attributes of the room itself. Suppliers sometimes get them wrong in the field.
+ROOM_ATTRIBUTES = ("room_type", "room_size", "num_beds", "bed_size", "view")
+
 NUMBER_WORDS = {1: "one", 2: "two", 3: "three", 4: "four"}
 
 
@@ -186,6 +189,30 @@ def contradicting_value(rng, field, value):
     return pick_other(rng, list(VOCABULARY[field]), value)
 
 
+def add_wrong_values(rng, listing, room, style, issues):
+    """Replace some structured values by plausible but false ones.
+
+    Unlike an impossible value, nothing in the field itself gives the error away.
+    """
+    already_changed = {field for issue, field, *_ in issues if issue == "impossible_value"}
+    for field in ROOM_ATTRIBUTES:
+        if field not in listing or field in already_changed:
+            continue
+        if rng.random() >= cfg.WRONG_VALUE_RATE:
+            continue
+        true_value = room["room_size_sqm"] if field == "room_size" else room[field]
+        wrong = contradicting_value(rng, field, true_value)
+        while field == "room_size" and wrong > cfg.VALID_RANGES["room_size_sqm"][1]:
+            wrong = contradicting_value(rng, field, true_value)  # must stay plausible
+        if field in VOCABULARY:
+            listing[field] = pick(rng, VOCABULARY[field][wrong][style])
+        elif field == "room_size":  # scale the listed number, whatever its unit
+            listing[field] = round(listing[field] * wrong / true_value, 1)
+        else:
+            listing[field] = wrong
+        issues.append(("wrong_value", field, true_value, wrong))
+
+
 def impossible_value(rng, field):
     """Return a value outside the valid range (sizes are in sqm)."""
     if field == "room_size":
@@ -246,7 +273,7 @@ def write_description(rng, values, style, unit):
 # Supplier listings: assembly
 # --------------------------------------------------------------------------
 
-def make_listing(rng, room, supplier):
+def make_listing(rng, error_rng, room, supplier):
     """Create one supplier version of a room.
 
     Returns the public listing, its private label, and the injected issues.
@@ -305,6 +332,7 @@ def make_listing(rng, room, supplier):
         else:
             listing[field] = value
     listing["description"] = write_description(rng, in_text, style, unit)
+    add_wrong_values(error_rng, listing, room, style, issues)
 
     label = {
         "canonical_room_id": room["canonical_room_id"],
@@ -325,13 +353,13 @@ def choose_suppliers(rng, stars):
     return [names[i] for i in chosen]
 
 
-def make_listings(rng, rooms):
+def make_listings(rng, error_rng, rooms):
     """Create all listings, plus labels and an issue log (both private)."""
     records = []
     for room in rooms.to_dict("records"):
         for supplier in choose_suppliers(rng, room["stars"]):
             copies = 2 if rng.random() < cfg.DUPLICATE_RATE else 1
-            records += [make_listing(rng, room, supplier) for _ in range(copies)]
+            records += [make_listing(rng, error_rng, room, supplier) for _ in range(copies)]
 
     # Shuffle BEFORE assigning IDs: otherwise neighbouring IDs would reveal
     # which listings describe the same room.
@@ -355,8 +383,11 @@ def make_listings(rng, rooms):
 def generate(seed=cfg.SEED):
     """Generate every table in memory: rooms, listings, labels, issues."""
     rng = np.random.default_rng(seed)
+    # Wrong values have their own random stream. Changing their rate leaves the
+    # descriptions as they are, so the saved LLM answers stay valid.
+    error_rng = np.random.default_rng([seed, 1])
     rooms = make_canonical_rooms(rng, make_hotels(rng))
-    return (rooms, *make_listings(rng, rooms))
+    return (rooms, *make_listings(rng, error_rng, rooms))
 
 
 def main():

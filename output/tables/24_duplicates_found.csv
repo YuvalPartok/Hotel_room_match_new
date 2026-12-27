@@ -1,0 +1,5 @@
+model,listings,rooms_found,rooms_with_several_listings,duplicate_listings,matched_pairs,pairs_correct_pct,true_pairs_found_pct
+Rule baseline,3952,1393,1057,2559,4958,98.49,79.12
+Logistic regression,3952,1308,1010,2644,5348,97.44,84.43
+Random forest,3952,1185,991,2767,5762,97.05,90.6
+XGBoost,3952,1222,1005,2730,5631,97.53,88.98

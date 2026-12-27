@@ -1,9 +1,9 @@
 field,agree,conflict,field_only,filled_from_text,impossible_replaced,impossible_removed,missing
-room_type,2271,85,1302,215,0,0,79
-num_beds,1890,78,1066,580,19,10,309
-bed_size,1880,72,868,730,0,0,402
-room_size,1489,69,1154,700,16,13,511
+room_type,2205,151,1302,215,0,0,79
+bed_size,1819,133,868,730,0,0,402
+num_beds,1838,130,1066,580,19,10,309
+room_size,1447,111,1154,700,16,13,511
+view,1298,93,901,962,0,0,698
 meals,1573,63,1178,736,0,0,402
-view,1342,49,901,962,0,0,698
 refundable,1414,48,1405,670,0,0,415
 rating,756,32,2131,412,12,20,589

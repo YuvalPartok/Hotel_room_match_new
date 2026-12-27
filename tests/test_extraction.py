@@ -80,16 +80,27 @@ def test_llm_sample_is_balanced_and_unseen(data):
 
 # ---------------------------------------------------------------- validation
 
-def test_conflicts_are_the_injected_contradictions(comparison, data):
-    found = comparison[comparison["status"] == "conflict"]
-    injected = data.issues[data.issues["issue_type"] == "contradiction"]
-    # A text size above the limit is impossible itself, so it is ignored
-    # instead of being reported as a conflict.
-    too_large = (injected["field"] == "room_size") & (
-        injected["injected_value"].astype(str).str.fullmatch(r"\d{3,}.*"))
-    injected = injected[~too_large]
-    assert set(zip(found["listing_id"], found["field"])) == set(
-        zip(injected["listing_id"], injected["field"]))
+def test_conflicts_are_the_injected_errors(comparison, data):
+    """A conflict appears when the text or the field was changed, and only then."""
+    conflicts = comparison[comparison["status"] == "conflict"]
+    found = set(zip(conflicts["listing_id"], conflicts["field"]))
+
+    def injected(issue_type):
+        issues = data.issues[data.issues["issue_type"] == issue_type]
+        # A text size above the limit is impossible itself, so it is ignored
+        # instead of being reported as a conflict.
+        too_large = (issue_type == "contradiction") & (issues["field"] == "room_size") & (
+            issues["injected_value"].astype(str).str.fullmatch(r"\d{3,}.*"))
+        issues = issues[~too_large]
+        return set(zip(issues["listing_id"], issues["field"]))
+
+    placement = data.labels.set_index("listing_id")
+    text_wrong = injected("contradiction")
+    # A wrong field can only be noticed when the text also gives the value.
+    field_wrong = {(listing, field) for listing, field in injected("wrong_value")
+                   if placement.at[listing, f"placement_{field}"] == "both"}
+    both_wrong = text_wrong & field_wrong  # these may agree by chance
+    assert found - both_wrong == (text_wrong | field_wrong) - both_wrong
 
 
 def test_clean_listings_are_valid(comparison, data):

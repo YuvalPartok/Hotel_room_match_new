@@ -1,4 +1,4 @@
 selected_model,compared_with,f1_difference,ci_low,ci_high
-Logistic regression,Rule baseline,0.0438,0.0354,0.0527
-Logistic regression,Random forest,-0.0046,-0.0079,-0.001
-Logistic regression,XGBoost,-0.007,-0.0105,-0.0034
+XGBoost,Rule baseline,0.0285,0.0176,0.0399
+XGBoost,Logistic regression,0.0299,0.0163,0.0438
+XGBoost,Random forest,0.0018,-0.0019,0.0052

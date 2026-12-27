@@ -57,6 +57,20 @@ def train_models(train):
     return fitted, pd.DataFrame(summary)
 
 
+def score_all_hotels(table, fitted):
+    """Score every candidate pair with models that never saw its hotel.
+
+    Used for the business numbers, which cover all hotels. The final test of the
+    models stays on the test hotels (src.evaluate).
+    """
+    scores = table[["listing_a", "listing_b", "hotel_id"]].copy()
+    for name, item in fitted.items():
+        scores[name] = cross_val_predict(
+            item["model"], table[list(FEATURES)], table["is_match"], groups=table["hotel_id"],
+            cv=GroupKFold(n_splits=cfg.CV_FOLDS), method="predict_proba", n_jobs=cfg.N_JOBS)[:, 1]
+    return scores
+
+
 def main():
     cfg.TABLES_DIR.mkdir(parents=True, exist_ok=True)
     cfg.MODELS_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -70,6 +84,7 @@ def main():
     fitted, summary = train_models(table[table["split"] == "train"])
 
     table.round(4).to_csv(cfg.FEATURES_CSV, index=False)
+    score_all_hotels(table, fitted).round(4).to_csv(cfg.SCORES_CSV, index=False)
     joblib.dump(fitted, cfg.MODELS_FILE)
     summary.round(4).to_csv(cfg.TABLES_DIR / "18_model_tuning.csv", index=False)
     print(table.groupby("split").agg(hotels=("hotel_id", "nunique"), pairs=("is_match", "size"),

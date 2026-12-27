@@ -1,22 +1,22 @@
 field,standard_value,raw_value,suppliers,listings
-bed_size,Double,DBL,2,217
-bed_size,Double,Double,3,213
-bed_size,Double,Full,2,100
+bed_size,Double,DBL,2,221
+bed_size,Double,Double,3,212
+bed_size,Double,Full,2,101
 bed_size,Double,Duoble,2,2
 bed_size,Double,Doulbe,1,1
-bed_size,King,King,3,271
-bed_size,King,K,2,137
+bed_size,King,King,3,268
 bed_size,King,KG,2,137
-bed_size,King,King-size,2,128
+bed_size,King,K,2,135
+bed_size,King,King-size,2,129
 bed_size,Queen,Queen,3,392
-bed_size,Queen,QN,2,206
-bed_size,Queen,Q,2,203
-bed_size,Queen,Queen-size,2,191
+bed_size,Queen,QN,2,202
+bed_size,Queen,Q,2,197
+bed_size,Queen,Queen-size,2,187
 bed_size,Queen,Qeuen,3,4
-bed_size,Twin,Twin,3,266
-bed_size,Twin,TWN,2,145
-bed_size,Twin,Single,2,109
-bed_size,Twin,TW,2,98
+bed_size,Twin,Twin,3,267
+bed_size,Twin,TWN,2,146
+bed_size,Twin,Single,2,114
+bed_size,Twin,TW,2,105
 meals,All inclusive,All inclusive,1,56
 meals,All inclusive,All-inclusive,2,55
 meals,All inclusive,AI,2,53
@@ -83,49 +83,49 @@ refundable,Refundable,Fully reufndable,1,1
 refundable,Refundable,Refnudable,1,1
 refundable,Refundable,Rfeundable,1,1
 room_type,Deluxe,DLX RM,2,152
-room_type,Deluxe,De Luxe Room,2,145
-room_type,Deluxe,DLX,2,138
-room_type,Deluxe,Deluxe Room,1,136
-room_type,Deluxe,"Room, Deluxe",2,130
+room_type,Deluxe,De Luxe Room,2,143
+room_type,Deluxe,Deluxe Room,1,137
+room_type,Deluxe,DLX,2,135
+room_type,Deluxe,"Room, Deluxe",2,128
 room_type,Deluxe,Dleuxe Room,1,2
 room_type,Deluxe,Deulxe Room,1,1
 room_type,Deluxe,"Room, Delxue",1,1
 room_type,Deluxe,"Room, Deulxe",1,1
-room_type,Executive,Business Room,2,88
-room_type,Executive,EXEC RM,2,78
-room_type,Executive,Executive Room,1,77
-room_type,Executive,EXEC,2,73
-room_type,Executive,Exec. Room,2,69
+room_type,Executive,Business Room,2,85
+room_type,Executive,EXEC RM,2,79
+room_type,Executive,Executive Room,1,79
+room_type,Executive,EXEC,2,71
+room_type,Executive,Exec. Room,2,68
 room_type,Executive,Eexcutive Room,1,1
-room_type,Family,FAM RM,2,73
-room_type,Family,Room for Families,2,73
-room_type,Family,Family Room,1,71
-room_type,Family,Family,2,66
-room_type,Family,FAM,2,64
+room_type,Family,Room for Families,2,78
+room_type,Family,Family Room,1,73
+room_type,Family,FAM RM,2,72
+room_type,Family,Family,2,68
+room_type,Family,FAM,2,65
 room_type,Family,Fmaily Room,1,1
 room_type,Family,Room for Fmailies,1,1
-room_type,Junior Suite,Mini Suite,2,54
-room_type,Junior Suite,Jr. Suite,2,51
-room_type,Junior Suite,JR STE,2,47
-room_type,Junior Suite,JS,2,47
-room_type,Junior Suite,Junior Suite,1,47
+room_type,Junior Suite,Mini Suite,2,60
+room_type,Junior Suite,JS,2,54
+room_type,Junior Suite,Jr. Suite,2,54
+room_type,Junior Suite,Junior Suite,1,50
+room_type,Junior Suite,JR STE,2,49
 room_type,Junior Suite,Jnuior Suite,1,1
 room_type,Junior Suite,Jr. Sutie,1,1
 room_type,Junior Suite,Junoir Suite,1,1
-room_type,Standard,STD,2,194
-room_type,Standard,Std. Room,2,184
-room_type,Standard,Standard Room,1,181
-room_type,Standard,Classic Room,2,177
-room_type,Standard,STD RM,2,157
+room_type,Standard,STD,2,190
+room_type,Standard,Std. Room,2,180
+room_type,Standard,Standard Room,1,172
+room_type,Standard,Classic Room,2,170
+room_type,Standard,STD RM,2,154
 room_type,Standard,Clasisc Room,1,2
 room_type,Standard,Stanadrd Room,1,2
 room_type,Standard,Clsasic Room,1,1
 room_type,Standard,Satndard Room,1,1
-room_type,Studio,STU,2,63
-room_type,Studio,Studio,1,53
-room_type,Studio,Studio w/ Kitchenette,2,52
-room_type,Studio,Studio Apartment,2,49
-room_type,Studio,STUDIO,2,45
+room_type,Studio,STU,2,67
+room_type,Studio,Studio w/ Kitchenette,2,54
+room_type,Studio,Studio,1,51
+room_type,Studio,Studio Apartment,2,51
+room_type,Studio,STUDIO,2,43
 room_type,Studio,Studio Apratment,2,2
 room_type,Studio,STUIDO,1,1
 room_type,Studio,SUTDIO,1,1
@@ -133,37 +133,37 @@ room_type,Studio,Stduio,1,1
 room_type,Studio,Studio w/ Kitchneette,1,1
 room_type,Studio,Sutdio w/ Kitchenette,1,1
 room_type,Suite,STE,2,37
-room_type,Suite,Full Suite,2,34
-room_type,Suite,Suite w/ Living Room,2,25
-room_type,Suite,1BR STE,2,23
-room_type,Suite,Suite,1,18
+room_type,Suite,Full Suite,2,36
+room_type,Suite,1BR STE,2,26
+room_type,Suite,Suite w/ Living Room,2,26
+room_type,Suite,Suite,1,19
 room_type,Suite,One Bedroom Suite,1,14
 room_type,Suite,Siute w/ Living Room,2,2
 room_type,Suite,One Bedroom Sutie,1,1
-room_type,Superior,SUP RM,2,133
-room_type,Superior,Superior Room,1,131
-room_type,Superior,SUP,2,130
-room_type,Superior,Superior,2,127
-room_type,Superior,Room - Superior,2,118
+room_type,Superior,Superior Room,1,133
+room_type,Superior,SUP,2,131
+room_type,Superior,SUP RM,2,129
+room_type,Superior,Superior,2,125
+room_type,Superior,Room - Superior,2,116
 room_type,Superior,Supeiror,2,2
 room_type,Superior,Room - Sueprior,1,1
 room_type,Superior,Spuerior Room,1,1
 room_type,Superior,Superoir Room,1,1
 room_type,Superior,Supreior,1,1
 room_type,Superior,Supreior Room,1,1
-view,City,City View,1,130
-view,City,CV,2,121
-view,City,CTY VW,2,106
+view,City,City View,1,132
+view,City,CV,2,120
+view,City,CTY VW,2,104
 view,City,Urban View,2,101
-view,City,Overlooking the City,2,100
+view,City,Overlooking the City,2,99
 view,City,Urabn View,1,3
 view,City,Overlooikng the City,2,2
 view,City,Ubran View,1,1
-view,Courtyard,CTYD VW,2,108
-view,Courtyard,Courtyard View,1,96
-view,Courtyard,CYV,2,90
-view,Courtyard,Patio View,2,84
-view,Courtyard,Inner Courtyard,2,75
+view,Courtyard,CTYD VW,2,109
+view,Courtyard,Courtyard View,1,95
+view,Courtyard,CYV,2,92
+view,Courtyard,Patio View,2,82
+view,Courtyard,Inner Courtyard,2,77
 view,Courtyard,Ptaio View,2,2
 view,Courtyard,Corutyard View,1,1
 view,Courtyard,Courtayrd View,1,1
@@ -171,27 +171,26 @@ view,Courtyard,Courtyrad View,1,1
 view,Courtyard,Inenr Courtyard,1,1
 view,Courtyard,Inner Courytard,1,1
 view,Courtyard,Paito View,1,1
-view,Garden,Garden View,1,116
-view,Garden,GV,2,107
-view,Garden,GDN VW,2,97
-view,Garden,Overlooking the Garden,2,90
-view,Garden,Gardens View,2,87
+view,Garden,Garden View,1,118
+view,Garden,GV,2,106
+view,Garden,GDN VW,2,91
+view,Garden,Overlooking the Garden,2,89
+view,Garden,Gardens View,2,85
 view,Garden,Overlooking the Gadren,2,2
 view,Garden,Gadren View,1,1
-view,Garden,Garedn View,1,1
 view,Garden,Garedns View,1,1
 view,Garden,Graden View,1,1
-view,Mountain,MTN VW,2,30
-view,Mountain,Mountain View,1,28
-view,Mountain,Overlooking the Mountains,2,27
-view,Mountain,MV,2,23
-view,Mountain,Hills View,2,19
+view,Mountain,MTN VW,2,33
+view,Mountain,Overlooking the Mountains,2,31
+view,Mountain,Mountain View,1,27
+view,Mountain,MV,2,22
+view,Mountain,Hills View,2,20
 view,Mountain,Mountian View,1,1
-view,Pool,PV,2,113
-view,Pool,Pool View,1,102
-view,Pool,Poolside,2,90
-view,Pool,POOL VW,2,89
-view,Pool,Overlooking the Pool,2,70
+view,Pool,PV,2,114
+view,Pool,Pool View,1,101
+view,Pool,POOL VW,2,90
+view,Pool,Poolside,2,85
+view,Pool,Overlooking the Pool,2,72
 view,Pool,Overlooikng the Pool,1,1
 view,Pool,Overlooknig the Pool,1,1
 view,Pool,Overoloking the Pool,1,1
@@ -199,7 +198,7 @@ view,Pool,Pooslide,1,1
 view,Sea,SV,2,40
 view,Sea,Ocean View,2,36
 view,Sea,Sea View,1,36
-view,Sea,Overlooking the Sea,2,27
-view,Sea,SEA VW,2,27
+view,Sea,SEA VW,2,30
+view,Sea,Overlooking the Sea,2,29
 view,Sea,Ocaen View,1,1
 view,Sea,Oecan View,1,1

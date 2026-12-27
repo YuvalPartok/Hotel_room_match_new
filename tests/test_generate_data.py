@@ -7,7 +7,7 @@ from pandas.testing import assert_frame_equal
 
 from src import config as cfg
 from src import schema
-from src.generate_data import MIN_SIZE_GAP_SQM, generate
+from src.generate_data import MIN_SIZE_GAP_SQM, ROOM_ATTRIBUTES, generate
 
 
 def test_dataset_size(data):
@@ -62,3 +62,13 @@ def test_rooms_in_a_hotel_are_distinguishable(data):
     for _, group in data.rooms.groupby(keys):
         for a, b in combinations(group["room_size_sqm"], 2):
             assert abs(a - b) >= MIN_SIZE_GAP_SQM - 1e-6
+
+
+def test_wrong_values_look_plausible(data):
+    """About 3% of the room attributes are false, but never out of range."""
+    wrong = data.issues[data.issues["issue_type"] == "wrong_value"]
+    filled = data.listings[list(ROOM_ATTRIBUTES)].notna().sum().sum()
+    assert len(wrong) / filled == pytest.approx(cfg.WRONG_VALUE_RATE, abs=0.006)
+    assert (wrong["true_value"].astype(str) != wrong["injected_value"].astype(str)).all()
+    sizes = wrong.loc[wrong["field"] == "room_size", "injected_value"].astype(float)
+    assert sizes.between(*cfg.VALID_RANGES["room_size_sqm"]).all()

@@ -29,11 +29,13 @@ LLM_CACHE = PROCESSED_DIR / "llm_cache.jsonl"  # lets a stopped run resume
 COMPARISON_CSV = PROCESSED_DIR / "field_text_comparison.csv"
 CLEAN_CSV = PROCESSED_DIR / "listings_clean.csv"
 
-# Steps 4-6 outputs: standard wording, candidate pairs, features and predictions.
+# Steps 4-7 outputs: standard wording, candidate pairs, features, predictions, rooms.
 STANDARD_VALUES_CSV = PROCESSED_DIR / "standard_values.csv"
 PAIRS_CSV = PROCESSED_DIR / "candidate_pairs.csv"
 FEATURES_CSV = PROCESSED_DIR / "pair_features.csv"
 PREDICTIONS_CSV = PROCESSED_DIR / "test_predictions.csv"
+SCORES_CSV = PROCESSED_DIR / "pair_scores.csv"
+MATCHES_CSV = PROCESSED_DIR / "matched_rooms.csv"
 MODELS_FILE = ROOT / "models" / "matchers.joblib"  # rebuilt by src.train, not in git
 
 # Hand-written descriptions with wording that never appears in the dataset.
@@ -115,6 +117,7 @@ FIELD_PLACEMENT = {
 PRICE_MISSING_RATE = 0.03
 UNIT_MISSING_RATE = 0.05        # size is given, its unit is not
 CONTRADICTION_RATE = 0.04       # description disagrees with the field
+WRONG_VALUE_RATE = 0.03         # per room attribute: plausible, but not true
 IMPOSSIBLE_RATE = 0.012         # per numeric field that has a value
 OFFER_DEVIATION_RATE = 0.12     # supplier sells another meal plan / refund rule
 WORD_TYPO_RATE = 0.015

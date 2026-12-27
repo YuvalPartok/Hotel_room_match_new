@@ -240,3 +240,30 @@ def feature_importance(table, model):
                          "Drop in PR-AUC when the feature is shuffled", 8, 4.5)
     horizontal_bars(ax, drops["feature"].map(FEATURE_NAMES), drops["pr_auc_drop"], "{:.3f}")
     return fig
+
+
+# --------------------------------------------------------------------------
+# Step 7: business insights
+# --------------------------------------------------------------------------
+
+def wording(table):
+    table = table.sort_values("raw_wordings", ascending=False)
+    fig, ax = new_figure("Many wordings, few meanings",
+                         "Different spellings in the listings, before and after normalization", 8, 4)
+    paired_bars(ax, [FIELD_NAMES.get(f, f) for f in table["field"]],
+                {"Raw wordings": table["raw_wordings"],
+                 "Standard values": table["standard_values"]}, "{:.0f}")
+    fig.legend(loc="outside lower left", frameon=False, ncols=2)
+    return fig
+
+
+def price_gaps(table, value):
+    fig, ax = new_figure(
+        "Price gap for the same room and offer",
+        "Mean difference between two suppliers, USD per night.\n"
+        f"Average room: \\${value['mean_gap_usd']:.2f}. Across "
+        f"{value['rooms_with_several_listings']:,.0f} rooms: "
+        f"\\${value['estimated_value_usd']:,.0f} per night.", 8, 5)
+    horizontal_bars(ax, table["supplier_1"] + " / " + table["supplier_2"],
+                    table["mean_gap_usd"], "${:.0f}".replace("$", r"\$"))
+    return fig

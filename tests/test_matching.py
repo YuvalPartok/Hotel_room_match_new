@@ -66,7 +66,7 @@ def test_pairs_match_a_brute_force_search(clean, pairs):
 def test_blocking_keeps_nearly_all_matches(con, data, pairs):
     quality = blocking.blocking_quality(con, data.labels).set_index("blocking_rule")
     chosen = quality.loc["Same type or similar size"]
-    assert chosen["matches_kept_pct"] > 98
+    assert chosen["matches_kept_pct"] > 96
     assert chosen["pairs"] == len(pairs)
     assert chosen["true_matches"] == pair_labels(pairs, data.labels).sum()
 
