@@ -14,6 +14,7 @@ from src import config as cfg
 from src import rules
 from src.plots import BLUE, FEATURE_NAMES, FIELD_NAMES, ORANGE
 
+REPO_URL = "https://github.com/YuvalPartok/Hotel_room_match_new"
 SUPPLIER_COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"]
 RAW_COLUMNS = {"room_type": "Room type", "room_size": "Size", "num_beds": "Beds",
                "bed_size": "Bed size", "view": "View", "meals": "Meals",
@@ -342,6 +343,7 @@ def insights_tab():
 # --------------------------------------------------------------------------
 
 st.title("Hotel room matching")
+st.markdown(f"[View the code on GitHub]({REPO_URL})")
 st.caption("Semi-synthetic data: hotels, rooms and suppliers are fictional.")
 problem, solution, insights = st.tabs(["The Problem", "The Solution", "The Business Insights"])
 with problem:
